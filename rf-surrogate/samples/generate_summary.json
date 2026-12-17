@@ -1,0 +1,711 @@
+{
+  "summary": {
+    "n": 78,
+    "drc_pass": 55,
+    "drc_fail": 23
+  },
+  "items": [
+    {
+      "id": "M17-Project_LinHT-hw__uhf_fe__anchor_0__02e648c6",
+      "drc_ok": true,
+      "drc_msg": "violations=609 baseline=609 slack=30",
+      "repo": "M17-Project/LinHT-hw",
+      "chain": "uhf_fe",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "M17-Project_LinHT-hw__uhf_fe__bad_0__a1b9248d",
+      "drc_ok": false,
+      "drc_msg": "violations=643 baseline=609 slack=0",
+      "repo": "M17-Project/LinHT-hw",
+      "chain": "uhf_fe",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "M17-Project_LinHT-hw__uhf_fe__pert_0__13abf7e8",
+      "drc_ok": true,
+      "drc_msg": "violations=611 baseline=609 slack=30",
+      "repo": "M17-Project/LinHT-hw",
+      "chain": "uhf_fe",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "M17-Project_LinHT-hw__uhf_fe__rule_0__6c169d01",
+      "drc_ok": true,
+      "drc_msg": "violations=612 baseline=609 slack=30",
+      "repo": "M17-Project/LinHT-hw",
+      "chain": "uhf_fe",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "M17-Project_LinHT-hw__uhf_fe__rule_1__60a1f8c3",
+      "drc_ok": true,
+      "drc_msg": "violations=617 baseline=609 slack=30",
+      "repo": "M17-Project/LinHT-hw",
+      "chain": "uhf_fe",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__anchor_0__cd553f0d",
+      "drc_ok": true,
+      "drc_msg": "violations=13 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__anchor_0__d74f9469",
+      "drc_ok": true,
+      "drc_msg": "violations=13 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__bad_0__7180e2aa",
+      "drc_ok": false,
+      "drc_msg": "violations=40 baseline=13 slack=0",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__bad_0__c67d4a0f",
+      "drc_ok": false,
+      "drc_msg": "violations=39 baseline=13 slack=0",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__pert_0__d118bf36",
+      "drc_ok": true,
+      "drc_msg": "violations=14 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__pert_0__d77475b0",
+      "drc_ok": true,
+      "drc_msg": "violations=14 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__pert_1__1ef75f53",
+      "drc_ok": true,
+      "drc_msg": "violations=14 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__pert_1__f68a7316",
+      "drc_ok": true,
+      "drc_msg": "violations=15 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__pert_2__19e04d95",
+      "drc_ok": true,
+      "drc_msg": "violations=14 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "pert",
+      "tag": "pert_2"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__rule_0__2188f4f9",
+      "drc_ok": false,
+      "drc_msg": "violations=22 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__rule_0__e62dbed2",
+      "drc_ok": false,
+      "drc_msg": "violations=22 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__rule_1__6aba56fb",
+      "drc_ok": true,
+      "drc_msg": "violations=15 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__rule_1__e646a0dd",
+      "drc_ok": true,
+      "drc_msg": "violations=15 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "do1xx_sawfilter-mini-open__saw__rule_2__e50733d7",
+      "drc_ok": true,
+      "drc_msg": "violations=15 baseline=13 slack=2",
+      "repo": "do1xx/sawfilter-mini-open",
+      "chain": "saw",
+      "generator": "rule",
+      "tag": "rule_2"
+    },
+    {
+      "id": "mangobanaani_cirradio__uhf_fe__anchor_0__105c35cb",
+      "drc_ok": true,
+      "drc_msg": "violations=1325 baseline=1325 slack=66",
+      "repo": "mangobanaani/cirradio",
+      "chain": "uhf_fe",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "mangobanaani_cirradio__uhf_fe__bad_0__5b370712",
+      "drc_ok": false,
+      "drc_msg": "violations=1328 baseline=1325 slack=0",
+      "repo": "mangobanaani/cirradio",
+      "chain": "uhf_fe",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "mangobanaani_cirradio__uhf_fe__pert_0__b84b3b3d",
+      "drc_ok": true,
+      "drc_msg": "violations=1328 baseline=1325 slack=66",
+      "repo": "mangobanaani/cirradio",
+      "chain": "uhf_fe",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "mangobanaani_cirradio__uhf_fe__rule_0__6b063d88",
+      "drc_ok": true,
+      "drc_msg": "violations=1326 baseline=1325 slack=66",
+      "repo": "mangobanaani/cirradio",
+      "chain": "uhf_fe",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "mangobanaani_cirradio__uhf_fe__rule_1__dbb53bd7",
+      "drc_ok": true,
+      "drc_msg": "violations=1326 baseline=1325 slack=66",
+      "repo": "mangobanaani/cirradio",
+      "chain": "uhf_fe",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__anchor_0__a0247110",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__anchor_0__bc08b3f3",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__bad_0__1fd07835",
+      "drc_ok": false,
+      "drc_msg": "violations=84 baseline=64 slack=0",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__bad_0__9c997165",
+      "drc_ok": false,
+      "drc_msg": "violations=76 baseline=64 slack=0",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__pert_0__770a185b",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__pert_0__85b443b5",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__pert_1__2b80f468",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__pert_1__9958cd25",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__rule_0__99e61e58",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__rule_0__c6d37312",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__rule_1__64bf132c",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "mlab-modules_RFSWITCH01__rf_switch__rule_1__7bc4c065",
+      "drc_ok": true,
+      "drc_msg": "violations=66 baseline=64 slack=3",
+      "repo": "mlab-modules/RFSWITCH01",
+      "chain": "rf_switch",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__anchor_0__0053f6a3",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__anchor_0__65a68299",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__anchor_0__e4da3eff",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__bad_0__cd329fc6",
+      "drc_ok": false,
+      "drc_msg": "violations=45 baseline=43 slack=0",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__bad_0__d5918d8d",
+      "drc_ok": false,
+      "drc_msg": "violations=46 baseline=43 slack=0",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__bad_0__e129a740",
+      "drc_ok": false,
+      "drc_msg": "violations=46 baseline=43 slack=0",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_0__0f69813c",
+      "drc_ok": true,
+      "drc_msg": "violations=42 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_0__cfa0e83f",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_0__fe81cdc4",
+      "drc_ok": true,
+      "drc_msg": "violations=44 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_1__158284e3",
+      "drc_ok": true,
+      "drc_msg": "violations=44 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_1__6f25c558",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__pert_2__6748d971",
+      "drc_ok": true,
+      "drc_msg": "violations=43 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "pert",
+      "tag": "pert_2"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_0__10533360",
+      "drc_ok": false,
+      "drc_msg": "violations=50 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_0__6b7afa5e",
+      "drc_ok": false,
+      "drc_msg": "violations=50 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_0__f4ca24e2",
+      "drc_ok": false,
+      "drc_msg": "violations=50 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_1__25be4014",
+      "drc_ok": false,
+      "drc_msg": "violations=48 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_1__81f28b81",
+      "drc_ok": false,
+      "drc_msg": "violations=48 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "simonyiszk_70cm_preamp__uhf_lna__rule_2__e40b5686",
+      "drc_ok": false,
+      "drc_msg": "violations=51 baseline=43 slack=2",
+      "repo": "simonyiszk/70cm_preamp",
+      "chain": "uhf_lna",
+      "generator": "rule",
+      "tag": "rule_2"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__anchor_0__51e938de",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__anchor_0__d878d965",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__bad_0__4188c768",
+      "drc_ok": false,
+      "drc_msg": "violations=31 baseline=19 slack=0",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__bad_0__69dfcecb",
+      "drc_ok": false,
+      "drc_msg": "violations=32 baseline=19 slack=0",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__pert_0__6ca54124",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__pert_0__db3a69ff",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__pert_1__409f1ab8",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__pert_1__5bf3d5cd",
+      "drc_ok": true,
+      "drc_msg": "violations=20 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__rule_0__0cd4708b",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__rule_0__702b8199",
+      "drc_ok": true,
+      "drc_msg": "violations=19 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__rule_1__5d343924",
+      "drc_ok": false,
+      "drc_msg": "violations=27 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__rule_1__cd7eee8f",
+      "drc_ok": false,
+      "drc_msg": "violations=27 baseline=19 slack=2",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "chain": "lna",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__anchor_0__627fdb04",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__anchor_0__b55fecb6",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "anchor",
+      "tag": "anchor_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__bad_0__992c42f1",
+      "drc_ok": false,
+      "drc_msg": "violations=72 baseline=64 slack=0",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__bad_0__dac39ed8",
+      "drc_ok": false,
+      "drc_msg": "violations=73 baseline=64 slack=0",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "bad",
+      "tag": "bad_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__pert_0__13c3b0be",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__pert_0__179db593",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "pert",
+      "tag": "pert_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__pert_1__364aa6a5",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__pert_1__a30f9e43",
+      "drc_ok": true,
+      "drc_msg": "violations=65 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "pert",
+      "tag": "pert_1"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__rule_0__4105ce75",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__rule_0__5dbf06b0",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "rule",
+      "tag": "rule_0"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__rule_1__0894d238",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "rule",
+      "tag": "rule_1"
+    },
+    {
+      "id": "zeroerrata_wideband-lna-433__lna_433__rule_1__8d55b58c",
+      "drc_ok": true,
+      "drc_msg": "violations=64 baseline=64 slack=3",
+      "repo": "zeroerrata/wideband-lna-433",
+      "chain": "lna_433",
+      "generator": "rule",
+      "tag": "rule_1"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mlab-modules_RFSWITCH01__rf_switch__bad_0__9c997165",
+  "drc_ok": false,
+  "drc_msg": "violations=76 baseline=64 slack=0",
+  "repo": "mlab-modules/RFSWITCH01",
+  "chain": "rf_switch",
+  "generator": "bad",
+  "tag": "bad_0"
+}

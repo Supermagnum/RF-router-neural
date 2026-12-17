@@ -1,0 +1,183 @@
+{
+  "chain": "tx_rx_fe",
+  "n_parts": 21,
+  "proposals": [
+    {
+      "ref": "U1",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "U2",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "U5",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "U6",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "U7",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "U8",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "FL1",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "J1",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "hold",
+      "score": null
+    },
+    {
+      "ref": "L1",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L2",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L3",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L4",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L5",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L6",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L7",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L8",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L9",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L10",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L11",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L12",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 90.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    },
+    {
+      "ref": "L13",
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "drot_deg": 0.0,
+      "rule": "alternate_L_orientation",
+      "score": null
+    }
+  ],
+  "note": "Scaffold only; apply via tools/target_route.py after user approval",
+  "models_dir": "/home/haaken/RF-router-neural/rf-surrogate/train/out",
+  "models_present": [
+    "lgbm_H2_rej_dB.txt",
+    "lgbm_H3_rej_dB.txt",
+    "lgbm_S11_dB.txt",
+    "lgbm_S21_dB.txt",
+    "lgbm_isolation_dB.txt"
+  ]
+}

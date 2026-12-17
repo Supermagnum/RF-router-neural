@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "mlab-modules/RFSWITCH01",
+    "chain": "rf_switch",
+    "generator": "pert",
+    "tag": "pert_1"
+  },
+  "moves_mm_deg": {
+    "R5": {
+      "dx": 0.07644596635172761,
+      "dy": 0.015906078160526027,
+      "drot": 0.9438832396866212
+    },
+    "C6": {
+      "dx": 0.03840149216648218,
+      "dy": 0.11137165525579808,
+      "drot": -1.8675768440320004
+    },
+    "R3": {
+      "dx": 0.06775498866865437,
+      "dy": -0.1060226319198975,
+      "drot": -1.386397373117397
+    }
+  },
+  "license": "GPL-3.0",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb",
+  "drc_baseline": 64,
+  "drc_baseline_msg": "violations=64"
+}

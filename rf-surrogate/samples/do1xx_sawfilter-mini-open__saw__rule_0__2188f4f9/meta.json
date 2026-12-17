@@ -1,0 +1,9 @@
+{
+  "id": "do1xx_sawfilter-mini-open__saw__rule_0__2188f4f9",
+  "drc_ok": false,
+  "drc_msg": "violations=22 baseline=13 slack=2",
+  "repo": "do1xx/sawfilter-mini-open",
+  "chain": "saw",
+  "generator": "rule",
+  "tag": "rule_0"
+}

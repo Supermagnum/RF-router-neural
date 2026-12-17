@@ -1,0 +1,5081 @@
+{
+  "repo": "mlab-modules/RFSWITCH01",
+  "chain_id": "rf_switch",
+  "band": "UHF",
+  "license": "GPL-3.0",
+  "board_path": "refs/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb",
+  "kicad_version": "20221018",
+  "stackup_thickness_mm": 1.6,
+  "ordered_refs": [
+    "J2",
+    "J3",
+    "C1",
+    "C8",
+    "J1",
+    "U4",
+    "D1",
+    "U1",
+    "FL1",
+    "R1",
+    "C9",
+    "L3",
+    "C2",
+    "R5",
+    "J9",
+    "L6",
+    "C5",
+    "L1",
+    "R4",
+    "J10",
+    "U3",
+    "C10",
+    "L2",
+    "R2",
+    "J4",
+    "U2",
+    "C4",
+    "C3",
+    "R6",
+    "C6",
+    "C7",
+    "R3",
+    "J5",
+    "L4",
+    "L5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "parts": [
+    {
+      "ref": "J2",
+      "value": "SMA",
+      "footprint": "Connector_Coaxial:SMB_Jack_Vertical",
+      "x": 140.475,
+      "y": 86.83,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 140.475,
+          "y": 86.83,
+          "rot": 0.0,
+          "net": 11,
+          "size": "2.24"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.935,
+          "y": 84.28999999999999,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.935,
+          "y": 89.37,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 143.015,
+          "y": 84.28999999999999,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 143.015,
+          "y": 89.37,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 141.745,
+        "y": 87.719,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.5502325631981861
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "SMA",
+      "footprint": "Connector_Coaxial:SMB_Jack_Vertical",
+      "x": 140.475,
+      "y": 98.26,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 140.475,
+          "y": 98.26,
+          "rot": 0.0,
+          "net": 10,
+          "size": "2.24"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.935,
+          "y": 95.72,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.935,
+          "y": 100.80000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 143.015,
+          "y": 95.72,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 143.015,
+          "y": 100.80000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 141.745,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.5502325631981861
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "10uF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 144.6406,
+      "y": 104.8894,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 143.68810000000002,
+          "y": 104.8894,
+          "rot": 180.0,
+          "net": 1,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 145.5931,
+          "y": 104.8894,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 146.19,
+        "y": 105.88,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 1.839002098965625
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "1nF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 147.7394,
+      "y": 96.2026,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 146.7869,
+          "y": 96.2026,
+          "rot": 270.0,
+          "net": 9,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 148.69189999999998,
+          "y": 96.2026,
+          "rot": 270.0,
+          "net": 18,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 147.6378,
+        "y": 96.355,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.1831620047935655
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "HEADER_2x03_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x03",
+      "x": 148.095,
+      "y": 77.305,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 146.825,
+          "y": 74.765,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 149.365,
+          "y": 74.765,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.524"
+        },
+        {
+          "number": "3",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 146.825,
+          "y": 77.305,
+          "rot": 180.0,
+          "net": 1,
+          "size": "1.524"
+        },
+        {
+          "number": "4",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 149.365,
+          "y": 77.305,
+          "rot": 180.0,
+          "net": 1,
+          "size": "1.524"
+        },
+        {
+          "number": "5",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 146.825,
+          "y": 79.84500000000001,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.524"
+        },
+        {
+          "number": "6",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 149.365,
+          "y": 79.84500000000001,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "U4",
+      "value": "PE4259",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "x": 148.095,
+      "y": 92.545,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.145,
+          "y": 93.19500000000001,
+          "rot": 0.0,
+          "net": 18,
+          "size": "0.65"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.145,
+          "y": 92.545,
+          "rot": 0.0,
+          "net": 2,
+          "size": "0.65"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.145,
+          "y": 91.895,
+          "rot": 0.0,
+          "net": 11,
+          "size": "0.65"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 149.045,
+          "y": 91.895,
+          "rot": 0.0,
+          "net": 12,
+          "size": "0.65"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 149.045,
+          "y": 92.545,
+          "rot": 0.0,
+          "net": 20,
+          "size": "0.65"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 149.045,
+          "y": 93.19500000000001,
+          "rot": 0.0,
+          "net": 13,
+          "size": "0.65"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 147.9934,
+        "y": 92.545,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.10159999999999059
+      }
+    },
+    {
+      "ref": "D1",
+      "value": "M4",
+      "footprint": "Diode_SMD:D_SMA",
+      "x": 148.4633,
+      "y": 81.980673,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 146.4633,
+          "y": 81.980673,
+          "rot": 0.0,
+          "net": 1,
+          "size": "2.5"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.4633,
+          "y": 81.980673,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.5"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 150.381,
+        "y": 84.1122,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 2.8672252513063934
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "TPS22945DCKR",
+      "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+      "x": 148.73,
+      "y": 106.515,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.78,
+          "y": 107.165,
+          "rot": 360.0,
+          "net": 3,
+          "size": "0.65"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.78,
+          "y": 106.515,
+          "rot": 360.0,
+          "net": 2,
+          "size": "0.65"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.78,
+          "y": 105.865,
+          "rot": 360.0,
+          "net": 22,
+          "size": "0.65"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 149.67999999999998,
+          "y": 105.865,
+          "rot": 360.0,
+          "net": 12,
+          "size": "0.65"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 149.67999999999998,
+          "y": 107.165,
+          "rot": 360.0,
+          "net": 1,
+          "size": "0.65"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 146.7742,
+        "y": 107.1754,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 12,
+        "distance_mm": 2.064287237765114
+      }
+    },
+    {
+      "ref": "FL1",
+      "value": "SAW_AFS434S3-T_AFS869S3-T",
+      "footprint": "MLAB_SAW:ABRACON_AFS",
+      "x": 149.365,
+      "y": 101.435,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.715,
+          "y": 102.705,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.5"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.715,
+          "y": 101.435,
+          "rot": 360.0,
+          "net": 5,
+          "size": "1.5"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 147.715,
+          "y": 100.165,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.5"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 151.01500000000001,
+          "y": 100.165,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.5"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 151.01500000000001,
+          "y": 101.435,
+          "rot": 360.0,
+          "net": 10,
+          "size": "1.5"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 151.01500000000001,
+          "y": 102.705,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.5"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 149.3142,
+        "y": 101.8414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.40956269361355835
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "10k",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 149.626299,
+      "y": 109.6138,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 148.673799,
+          "y": 109.6138,
+          "rot": 0.0,
+          "net": 1,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.57879899999998,
+          "y": 109.6138,
+          "rot": 0.0,
+          "net": 22,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 147.587,
+        "y": 109.563,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 2.0399316290996126
+      }
+    },
+    {
+      "ref": "C9",
+      "value": "2p2",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 151.27,
+      "y": 93.4975,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.31750000000002,
+          "y": 93.4975,
+          "rot": 180.0,
+          "net": 20,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 152.2225,
+          "y": 93.4975,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 151.3462,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.08519418994274204
+      }
+    },
+    {
+      "ref": "L3",
+      "value": "1n5H",
+      "footprint": "Inductor_SMD:L_0805_2012Metric",
+      "x": 151.8077,
+      "y": 96.863,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 150.7452,
+          "y": 96.863,
+          "rot": 360.0,
+          "net": 19,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 152.8702,
+          "y": 96.863,
+          "rot": 360.0,
+          "net": 9,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 151.8077,
+        "y": 96.863,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.0
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "100pF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 151.905,
+      "y": 106.8325,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.95250000000001,
+          "y": 106.8325,
+          "rot": 180.0,
+          "net": 3,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 152.8575,
+          "y": 106.8325,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 152.54,
+        "y": 104.229,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 2.6798203764431623
+      }
+    },
+    {
+      "ref": "R5",
+      "value": "10k",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 153.81,
+      "y": 75.0825,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 152.85750000000002,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 12,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 154.7625,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.35,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 2.7127211891383087
+      }
+    },
+    {
+      "ref": "J9",
+      "value": "HEADER_2x01_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x01",
+      "x": 153.81,
+      "y": 79.21,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 152.54,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 12,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 155.08,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 12,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L6",
+      "value": "6n8",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 154.1275,
+      "y": 92.545,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 153.175,
+          "y": 92.545,
+          "rot": 0.0,
+          "net": 20,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 155.07999999999998,
+          "y": 92.545,
+          "rot": 0.0,
+          "net": 21,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 154.0894,
+        "y": 93.1038,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.5600973576084828
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "1nF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 154.318,
+      "y": 102.7685,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 153.36550000000003,
+          "y": 102.7685,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 155.2705,
+          "y": 102.7685,
+          "rot": 0.0,
+          "net": 6,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 154.2926,
+        "y": 102.7685,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.025400000000018963
+      }
+    },
+    {
+      "ref": "L1",
+      "value": "74279204",
+      "footprint": "Inductor_SMD:L_0805_2012Metric",
+      "x": 155.2875,
+      "y": 105.88,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 154.225,
+          "y": 105.88,
+          "rot": 0.0,
+          "net": 3,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 156.35,
+          "y": 105.88,
+          "rot": 0.0,
+          "net": 4,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 155.2578,
+        "y": 104.0258,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.854437847435165
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "10k",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 156.35,
+      "y": 75.0825,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 155.3975,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 1,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 157.30249999999998,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 13,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.35,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 0.9525000000000006
+      }
+    },
+    {
+      "ref": "J10",
+      "value": "HEADER_2x01_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x01",
+      "x": 156.35,
+      "y": 79.21,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 155.07999999999998,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 13,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 157.62,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 13,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.9342,
+        "y": 83.5026,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 4.332170864589724
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "SPF5189Z",
+      "footprint": "Package_TO_SOT_SMD:SOT-89-3",
+      "x": 156.35,
+      "y": 98.895,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 154.7,
+          "y": 100.395,
+          "rot": 360.0,
+          "net": 19,
+          "size": "1.3"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "custom",
+          "x": 154.7875,
+          "y": 98.895,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.475"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 154.7,
+          "y": 97.395,
+          "rot": 360.0,
+          "net": 6,
+          "size": "1.3"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 155.969,
+        "y": 97.7774,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.1807585527956133
+      }
+    },
+    {
+      "ref": "C10",
+      "value": "2p2",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 156.985,
+      "y": 93.4975,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 156.03250000000003,
+          "y": 93.4975,
+          "rot": 180.0,
+          "net": 21,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 157.9375,
+          "y": 93.4975,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.731,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.2568416048852088
+      }
+    },
+    {
+      "ref": "L2",
+      "value": "100nH",
+      "footprint": "Inductor_SMD:L_0805_2012Metric",
+      "x": 158.4074,
+      "y": 103.266508,
+      "rotation": 135.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 157.3449,
+          "y": 103.266508,
+          "rot": 270.0,
+          "net": 4,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 159.4699,
+          "y": 103.266508,
+          "rot": 270.0,
+          "net": 6,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 158.3058,
+        "y": 103.213,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.11482885553726872
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "10k",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 158.89,
+      "y": 75.0825,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 157.9375,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 14,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.84249999999997,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.35,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 2.7127211891383087
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "HEADER_2x01_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x01",
+      "x": 158.89,
+      "y": 79.21,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 157.61999999999998,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 14,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 160.16,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 14,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 156.9342,
+        "y": 83.5026,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 4.717156813166167
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "PE4259",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "x": 160.16,
+      "y": 92.545,
+      "rotation": 180.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.21,
+          "y": 93.19500000000001,
+          "rot": 360.0,
+          "net": 7,
+          "size": "0.65"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.21,
+          "y": 92.545,
+          "rot": 360.0,
+          "net": 2,
+          "size": "0.65"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.21,
+          "y": 91.895,
+          "rot": 360.0,
+          "net": 8,
+          "size": "0.65"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.10999999999999,
+          "y": 91.895,
+          "rot": 360.0,
+          "net": 14,
+          "size": "0.65"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.10999999999999,
+          "y": 92.545,
+          "rot": 360.0,
+          "net": 21,
+          "size": "0.65"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.10999999999999,
+          "y": 93.19500000000001,
+          "rot": 360.0,
+          "net": 15,
+          "size": "0.65"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 160.0838,
+        "y": 92.4942,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.09158100239678275
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "100pF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 160.6045,
+      "y": 106.134,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.65200000000002,
+          "y": 106.134,
+          "rot": 0.0,
+          "net": 4,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.557,
+          "y": 106.134,
+          "rot": 0.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 158.3058,
+        "y": 103.213,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 3.717023364198835
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 160.6045,
+      "y": 108.166,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.65200000000002,
+          "y": 108.166,
+          "rot": 0.0,
+          "net": 4,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.557,
+          "y": 108.166,
+          "rot": 0.0,
+          "net": 2,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "R6",
+      "value": "330R",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 160.6045,
+      "y": 110.325,
+      "rotation": 0.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 159.65200000000002,
+          "y": 110.325,
+          "rot": 0.0,
+          "net": 23,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 161.557,
+          "y": 110.325,
+          "rot": 0.0,
+          "net": 22,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "C6",
+      "value": "1nF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 161.054992,
+      "y": 89.123329,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 160.102492,
+          "y": 89.123329,
+          "rot": 180.0,
+          "net": 7,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 162.00749199999998,
+          "y": 89.123329,
+          "rot": 180.0,
+          "net": 16,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 161.054992,
+        "y": 89.123329,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.0
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "1nF",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 161.066905,
+      "y": 96.024117,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 160.114405,
+          "y": 96.024117,
+          "rot": 180.0,
+          "net": 8,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 162.01940499999998,
+          "y": 96.024117,
+          "rot": 180.0,
+          "net": 17,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 160.9982,
+        "y": 95.9994,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.07301580044072438
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "10k",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 161.43,
+      "y": 75.0825,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 160.47750000000002,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 1,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 162.3825,
+          "y": 75.0825,
+          "rot": 180.0,
+          "net": 15,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 161.43,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1,
+        "distance_mm": 0.9525000000000006
+      }
+    },
+    {
+      "ref": "J5",
+      "value": "HEADER_2x01_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x01",
+      "x": 161.43,
+      "y": 79.21,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 160.16,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 15,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 162.70000000000002,
+          "y": 79.21,
+          "rot": 180.0,
+          "net": 15,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 162.446,
+        "y": 83.528,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 4.435919295929547
+      }
+    },
+    {
+      "ref": "L4",
+      "value": "100nH",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 163.171639,
+      "y": 85.8775,
+      "rotation": -90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 162.219139,
+          "y": 85.8775,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 164.12413899999999,
+          "y": 85.8775,
+          "rot": 180.0,
+          "net": 16,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 163.2334,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.08858143779031455
+      }
+    },
+    {
+      "ref": "L5",
+      "value": "100nH",
+      "footprint": "Mlab_R:SMD-0805",
+      "x": 163.184595,
+      "y": 99.2125,
+      "rotation": 90.0,
+      "layer": "B.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 162.23209500000002,
+          "y": 99.2125,
+          "rot": 180.0,
+          "net": 2,
+          "size": "0.889"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 164.137095,
+          "y": 99.2125,
+          "rot": 180.0,
+          "net": 17,
+          "size": "0.889"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 163.1318,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 0.08258063952889291
+      }
+    },
+    {
+      "ref": "J6",
+      "value": "HEADER_2x01_PARALLEL",
+      "footprint": "Mlab_Pin_Headers:Straight_2x01",
+      "x": 163.843,
+      "y": 107.658,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 162.57299999999998,
+          "y": 107.658,
+          "rot": 180.0,
+          "net": 22,
+          "size": "1.524"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 165.113,
+          "y": 107.658,
+          "rot": 180.0,
+          "net": 22,
+          "size": "1.524"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 163.335,
+        "y": 103.5178,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 4.171249218159955
+      }
+    },
+    {
+      "ref": "J7",
+      "value": "SMA",
+      "footprint": "Connector_Coaxial:SMB_Jack_Vertical",
+      "x": 168.415,
+      "y": 86.83,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 168.415,
+          "y": 86.83,
+          "rot": 0.0,
+          "net": 16,
+          "size": "2.24"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 165.875,
+          "y": 84.28999999999999,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 165.875,
+          "y": 89.37,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 170.95499999999998,
+          "y": 84.28999999999999,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 170.95499999999998,
+          "y": 89.37,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 167.145,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.550232563198163
+      }
+    },
+    {
+      "ref": "J8",
+      "value": "SMA",
+      "footprint": "Connector_Coaxial:SMB_Jack_Vertical",
+      "x": 168.415,
+      "y": 98.26,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 168.415,
+          "y": 98.26,
+          "rot": 0.0,
+          "net": 17,
+          "size": "2.24"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 165.875,
+          "y": 95.72,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 165.875,
+          "y": 100.80000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 170.95499999999998,
+          "y": 95.72,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 170.95499999999998,
+          "y": 100.80000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.74"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 167.145,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2,
+        "distance_mm": 1.550232563198163
+      }
+    }
+  ],
+  "net_names": {
+    "0": "",
+    "1": "+3V3",
+    "2": "GND",
+    "3": "Net-(C2-Pad1)",
+    "4": "Net-(C3-Pad1)",
+    "5": "Net-(C5-Pad1)",
+    "6": "Net-(C5-Pad2)",
+    "7": "Net-(C6-Pad1)",
+    "8": "Net-(C7-Pad1)",
+    "9": "Net-(C8-Pad1)",
+    "10": "/RX",
+    "11": "/TX",
+    "12": "/SW1_CTRL",
+    "13": "/SW1_#CTRL",
+    "14": "/SW2_CTRL",
+    "15": "/SW2_#CTRL",
+    "16": "/RX{slash}TX_1",
+    "17": "/RX{slash}TX_2",
+    "18": "Net-(C8-Pad2)",
+    "19": "Net-(L3-Pad1)",
+    "20": "Net-(C9-Pad1)",
+    "21": "/RF_IN_OUT",
+    "22": "Net-(J6-Pad1)",
+    "23": "Net-(D4-Pad1)"
+  },
+  "routes": {
+    "segments": [
+      {
+        "x1": 156.35,
+        "y1": 74.13,
+        "x2": 150.0,
+        "y2": 74.13,
+        "width": 0.4,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 136.470001,
+        "y1": 103.534999,
+        "x2": 142.574999,
+        "y2": 103.534999,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 144.92,
+        "y1": 105.88,
+        "x2": 146.19,
+        "y2": 105.88,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.095,
+        "y1": 78.575,
+        "x2": 144.92,
+        "y2": 81.75,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 135.395,
+        "y1": 102.07,
+        "x2": 135.395,
+        "y2": 102.459998,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 150.0,
+        "y1": 74.13,
+        "x2": 148.095,
+        "y2": 76.035,
+        "width": 0.4,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 135.395,
+        "y1": 83.02,
+        "x2": 135.395,
+        "y2": 102.07,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 136.665,
+        "y1": 81.75,
+        "x2": 135.395,
+        "y2": 83.02,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 135.395,
+        "y1": 102.459998,
+        "x2": 136.470001,
+        "y2": 103.534999,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 161.43,
+        "y1": 74.13,
+        "x2": 156.35,
+        "y2": 74.13,
+        "width": 0.4,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 142.574999,
+        "y1": 103.534999,
+        "x2": 144.92,
+        "y2": 105.88,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.587,
+        "y1": 109.563,
+        "x2": 152.667,
+        "y2": 109.563,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 144.92,
+        "y1": 81.75,
+        "x2": 136.665,
+        "y2": 81.75,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 153.132,
+        "y1": 109.563,
+        "x2": 153.767,
+        "y2": 108.928,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.795,
+        "y1": 105.88,
+        "x2": 148.095,
+        "y2": 105.88,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.207,
+        "y1": 105.865,
+        "x2": 148.6538,
+        "y2": 106.3118,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.673799,
+        "y1": 109.6138,
+        "x2": 147.6378,
+        "y2": 109.6138,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 152.667,
+        "y1": 109.563,
+        "x2": 153.132,
+        "y2": 109.563,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.6538,
+        "y1": 106.3118,
+        "x2": 148.6538,
+        "y2": 109.593801,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.095,
+        "y1": 76.035,
+        "x2": 148.095,
+        "y2": 78.575,
+        "width": 0.8,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 144.6787,
+        "y1": 105.88,
+        "x2": 144.6406,
+        "y2": 105.8419,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.6378,
+        "y1": 109.6138,
+        "x2": 147.587,
+        "y2": 109.563,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.78,
+        "y1": 105.865,
+        "x2": 147.795,
+        "y2": 105.88,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.095,
+        "y1": 78.575,
+        "x2": 148.095,
+        "y2": 80.348973,
+        "width": 0.8,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.6538,
+        "y1": 109.593801,
+        "x2": 148.673799,
+        "y2": 109.6138,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 146.205,
+        "y1": 105.865,
+        "x2": 146.19,
+        "y2": 105.88,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.78,
+        "y1": 105.865,
+        "x2": 146.205,
+        "y2": 105.865,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 146.19,
+        "y1": 105.88,
+        "x2": 144.6787,
+        "y2": 105.88,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 147.78,
+        "y1": 105.865,
+        "x2": 148.207,
+        "y2": 105.865,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.095,
+        "y1": 80.348973,
+        "x2": 146.4633,
+        "y2": 81.980673,
+        "width": 0.8,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 154.225,
+        "y1": 105.88,
+        "x2": 151.905,
+        "y2": 105.88,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 149.68,
+        "y1": 105.865,
+        "x2": 151.89,
+        "y2": 105.865,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 151.89,
+        "y1": 105.865,
+        "x2": 151.905,
+        "y2": 105.88,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 159.158701,
+        "y1": 105.640701,
+        "x2": 159.652,
+        "y2": 106.134,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 159.2964,
+        "y1": 104.102,
+        "x2": 159.212209,
+        "y2": 104.017809,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 159.652,
+        "y1": 108.166,
+        "x2": 159.652,
+        "y2": 106.134,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 156.35,
+        "y1": 105.88,
+        "x2": 159.398,
+        "y2": 105.88,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 159.158701,
+        "y1": 104.017809,
+        "x2": 159.158701,
+        "y2": 105.640701,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 159.398,
+        "y1": 105.88,
+        "x2": 159.652,
+        "y2": 106.134,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 159.212209,
+        "y1": 104.017809,
+        "x2": 159.158701,
+        "y2": 104.017809,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 152.324893,
+        "y1": 101.727893,
+        "x2": 153.3655,
+        "y2": 102.7685,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 151.015,
+        "y1": 101.435,
+        "x2": 151.617786,
+        "y2": 101.435,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 158.0,
+        "y1": 100.395,
+        "x2": 158.0,
+        "y2": 101.757092,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 6
+      },
+      {
+        "x1": 155.2705,
+        "y1": 102.7685,
+        "x2": 157.071435,
+        "y2": 102.7685,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 6
+      },
+      {
+        "x1": 157.707107,
+        "y1": 102.464199,
+        "x2": 157.656099,
+        "y2": 102.515207,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 6
+      },
+      {
+        "x1": 157.63712,
+        "y1": 102.534186,
+        "x2": 157.656099,
+        "y2": 102.515207,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 6
+      },
+      {
+        "x1": 161.049,
+        "y1": 90.081821,
+        "x2": 161.049,
+        "y2": 91.529,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 161.054992,
+        "y1": 90.075829,
+        "x2": 161.049,
+        "y2": 90.081821,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 161.049,
+        "y1": 95.053712,
+        "x2": 161.049,
+        "y2": 93.561,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 161.066905,
+        "y1": 95.071617,
+        "x2": 161.049,
+        "y2": 95.053712,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 148.412919,
+        "y1": 96.876119,
+        "x2": 150.732081,
+        "y2": 96.876119,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 9
+      },
+      {
+        "x1": 150.732081,
+        "y1": 96.876119,
+        "x2": 150.7452,
+        "y2": 96.863,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 9
+      },
+      {
+        "x1": 145.555,
+        "y1": 99.512414,
+        "x2": 145.555,
+        "y2": 100.258786,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 145.847893,
+        "y1": 100.965893,
+        "x2": 146.024107,
+        "y2": 101.142107,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 145.009693,
+        "y1": 98.552893,
+        "x2": 145.262107,
+        "y2": 98.805307,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 146.731214,
+        "y1": 101.435,
+        "x2": 147.715,
+        "y2": 101.435,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 140.475,
+        "y1": 98.26,
+        "x2": 144.302586,
+        "y2": 98.26,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 142.958346,
+        "y1": 86.83,
+        "x2": 143.296359,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 146.266321,
+        "y1": 88.557321,
+        "x2": 145.41768,
+        "y2": 87.70868,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 142.0244,
+        "y1": 86.83,
+        "x2": 142.958346,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 142.0244,
+        "y1": 86.83,
+        "x2": 140.475,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 145.2756,
+        "y1": 87.5666,
+        "x2": 145.41768,
+        "y2": 87.70868,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 147.145,
+        "y1": 91.895,
+        "x2": 147.145,
+        "y2": 91.275,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 147.145,
+        "y1": 91.275,
+        "x2": 147.145,
+        "y2": 91.016654,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 147.145,
+        "y1": 91.275,
+        "x2": 147.145,
+        "y2": 90.678641,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.296359,
+        "y1": 86.83,
+        "x2": 143.296359,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 146.7742,
+        "y1": 107.1754,
+        "x2": 149.997294,
+        "y2": 103.952306,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.997294,
+        "y1": 103.952306,
+        "x2": 149.997294,
+        "y2": 90.281694,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.997294,
+        "y1": 90.281694,
+        "x2": 149.9746,
+        "y2": 90.259,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.045,
+        "y1": 90.954588,
+        "x2": 149.740588,
+        "y2": 90.259,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 153.81,
+        "y1": 77.94,
+        "x2": 153.81,
+        "y2": 80.48,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 153.81,
+        "y1": 76.035,
+        "x2": 153.81,
+        "y2": 77.94,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.9746,
+        "y1": 90.259,
+        "x2": 153.81,
+        "y2": 86.4236,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 153.81,
+        "y1": 86.4236,
+        "x2": 153.81,
+        "y2": 86.3728,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 146.7846,
+        "y1": 107.165,
+        "x2": 146.7742,
+        "y2": 107.1754,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.740588,
+        "y1": 90.259,
+        "x2": 149.9746,
+        "y2": 90.259,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 147.78,
+        "y1": 107.165,
+        "x2": 146.7846,
+        "y2": 107.165,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 153.81,
+        "y1": 80.48,
+        "x2": 153.81,
+        "y2": 86.3728,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 149.045,
+        "y1": 91.895,
+        "x2": 149.045,
+        "y2": 90.954588,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 12
+      },
+      {
+        "x1": 156.35,
+        "y1": 80.48,
+        "x2": 148.73,
+        "y2": 88.1,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 13
+      },
+      {
+        "x1": 148.73,
+        "y1": 91.91,
+        "x2": 148.73,
+        "y2": 94.45,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 13
+      },
+      {
+        "x1": 148.73,
+        "y1": 88.1,
+        "x2": 148.73,
+        "y2": 91.91,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 13
+      },
+      {
+        "x1": 149.045,
+        "y1": 94.135,
+        "x2": 148.73,
+        "y2": 94.45,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 156.35,
+        "y1": 77.94,
+        "x2": 156.35,
+        "y2": 80.48,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 156.35,
+        "y1": 80.48,
+        "x2": 156.35,
+        "y2": 82.314,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 156.35,
+        "y1": 82.314,
+        "x2": 155.461,
+        "y2": 83.203,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 156.35,
+        "y1": 76.035,
+        "x2": 156.35,
+        "y2": 77.94,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 149.045,
+        "y1": 93.195,
+        "x2": 149.045,
+        "y2": 94.135,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 13
+      },
+      {
+        "x1": 158.89,
+        "y1": 80.48,
+        "x2": 158.89,
+        "y2": 94.45,
+        "width": 0.5,
+        "layer": "F.Cu",
+        "net": 14
+      },
+      {
+        "x1": 158.89,
+        "y1": 76.035,
+        "x2": 158.89,
+        "y2": 77.94,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 14
+      },
+      {
+        "x1": 159.21,
+        "y1": 94.13,
+        "x2": 158.89,
+        "y2": 94.45,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 14
+      },
+      {
+        "x1": 159.21,
+        "y1": 93.195,
+        "x2": 159.21,
+        "y2": 94.13,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 14
+      },
+      {
+        "x1": 158.89,
+        "y1": 77.94,
+        "x2": 158.89,
+        "y2": 80.48,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 14
+      },
+      {
+        "x1": 157.4422,
+        "y1": 88.8874,
+        "x2": 159.21,
+        "y2": 90.6552,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 161.43,
+        "y1": 80.48,
+        "x2": 161.43,
+        "y2": 83.02,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 158.871299,
+        "y1": 83.186885,
+        "x2": 157.4422,
+        "y2": 84.615984,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 161.263115,
+        "y1": 83.186885,
+        "x2": 158.871299,
+        "y2": 83.186885,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 161.43,
+        "y1": 77.94,
+        "x2": 161.43,
+        "y2": 80.48,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 157.4422,
+        "y1": 84.615984,
+        "x2": 157.4422,
+        "y2": 88.8874,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 159.21,
+        "y1": 90.6552,
+        "x2": 159.21,
+        "y2": 91.895,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 161.43,
+        "y1": 76.035,
+        "x2": 161.43,
+        "y2": 77.94,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 161.43,
+        "y1": 83.02,
+        "x2": 161.263115,
+        "y2": 83.186885,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 15
+      },
+      {
+        "x1": 162.102928,
+        "y1": 87.122893,
+        "x2": 161.054992,
+        "y2": 88.170829,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 16
+      },
+      {
+        "x1": 163.171639,
+        "y1": 86.83,
+        "x2": 162.810035,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 16
+      },
+      {
+        "x1": 168.415,
+        "y1": 86.83,
+        "x2": 163.171639,
+        "y2": 86.83,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 16
+      },
+      {
+        "x1": 163.184595,
+        "y1": 98.26,
+        "x2": 163.178715,
+        "y2": 98.26,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 17
+      },
+      {
+        "x1": 161.764502,
+        "y1": 97.674214,
+        "x2": 161.066905,
+        "y2": 96.976617,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 17
+      },
+      {
+        "x1": 168.415,
+        "y1": 98.26,
+        "x2": 163.184595,
+        "y2": 98.26,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 17
+      },
+      {
+        "x1": 147.145,
+        "y1": 93.8302,
+        "x2": 147.145,
+        "y2": 94.069,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 18
+      },
+      {
+        "x1": 147.145,
+        "y1": 95.449962,
+        "x2": 147.145,
+        "y2": 93.8302,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 18
+      },
+      {
+        "x1": 147.065881,
+        "y1": 95.529081,
+        "x2": 147.145,
+        "y2": 95.449962,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 18
+      },
+      {
+        "x1": 147.145,
+        "y1": 93.195,
+        "x2": 147.145,
+        "y2": 93.8302,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 18
+      },
+      {
+        "x1": 157.595,
+        "y1": 96.99,
+        "x2": 158.0,
+        "y2": 97.395,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 19
+      },
+      {
+        "x1": 152.8702,
+        "y1": 96.863,
+        "x2": 157.053786,
+        "y2": 96.863,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 19
+      },
+      {
+        "x1": 157.760893,
+        "y1": 97.155893,
+        "x2": 158.0,
+        "y2": 97.395,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 19
+      },
+      {
+        "x1": 149.045,
+        "y1": 92.545,
+        "x2": 149.873,
+        "y2": 92.545,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 20
+      },
+      {
+        "x1": 151.27,
+        "y1": 92.545,
+        "x2": 153.175,
+        "y2": 92.545,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 20
+      },
+      {
+        "x1": 151.27,
+        "y1": 92.545,
+        "x2": 149.873,
+        "y2": 92.545,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 20
+      },
+      {
+        "x1": 156.985,
+        "y1": 92.545,
+        "x2": 158.255,
+        "y2": 92.545,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 21
+      },
+      {
+        "x1": 155.08,
+        "y1": 92.545,
+        "x2": 156.985,
+        "y2": 92.545,
+        "width": 0.861,
+        "layer": "B.Cu",
+        "net": 21
+      },
+      {
+        "x1": 159.21,
+        "y1": 92.545,
+        "x2": 158.255,
+        "y2": 92.545,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 21
+      },
+      {
+        "x1": 149.68,
+        "y1": 108.715001,
+        "x2": 150.578799,
+        "y2": 109.6138,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 160.408499,
+        "y1": 111.473501,
+        "x2": 152.4385,
+        "y2": 111.473501,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 162.446,
+        "y1": 110.325,
+        "x2": 163.843,
+        "y2": 108.928,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 163.843,
+        "y1": 106.388,
+        "x2": 163.843,
+        "y2": 108.928,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 161.557,
+        "y1": 110.325,
+        "x2": 162.446,
+        "y2": 110.325,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 160.408499,
+        "y1": 111.473501,
+        "x2": 161.557,
+        "y2": 110.325,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 163.843,
+        "y1": 108.928,
+        "x2": 163.335,
+        "y2": 108.928,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 152.4385,
+        "y1": 111.473501,
+        "x2": 150.578799,
+        "y2": 109.6138,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 149.68,
+        "y1": 107.165,
+        "x2": 149.68,
+        "y2": 108.715001,
+        "width": 0.4,
+        "layer": "B.Cu",
+        "net": 22
+      },
+      {
+        "x1": 158.255,
+        "y1": 108.928,
+        "x2": 159.652,
+        "y2": 110.325,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 23
+      },
+      {
+        "x1": 157.917,
+        "y1": 108.928,
+        "x2": 158.255,
+        "y2": 108.928,
+        "width": 0.5,
+        "layer": "B.Cu",
+        "net": 23
+      }
+    ],
+    "vias": [
+      {
+        "x": 156.35,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1
+      },
+      {
+        "x": 147.587,
+        "y": 109.563,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1
+      },
+      {
+        "x": 146.19,
+        "y": 105.88,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1
+      },
+      {
+        "x": 161.43,
+        "y": 74.13,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1
+      },
+      {
+        "x": 152.667,
+        "y": 109.563,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 1
+      },
+      {
+        "x": 156.1214,
+        "y": 89.0398,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.3894,
+        "y": 88.1254,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.6182,
+        "y": 96.7106,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.3142,
+        "y": 95.085,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.8806,
+        "y": 94.7294,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.3698,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.2926,
+        "y": 102.7685,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.2634,
+        "y": 98.5394,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 143.015,
+        "y": 92.5958,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.5438,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.9426,
+        "y": 91.8338,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.779,
+        "y": 87.973,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 164.8082,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.635,
+        "y": 88.1762,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.7866,
+        "y": 87.5666,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.2822,
+        "y": 97.4726,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.8806,
+        "y": 90.259,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.809,
+        "y": 89.8526,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.573,
+        "y": 92.2402,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 148.0442,
+        "y": 91.2242,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.9314,
+        "y": 91.021,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.0706,
+        "y": 100.5206,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.809,
+        "y": 84.5186,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.699,
+        "y": 93.7642,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 148.0442,
+        "y": 90.4114,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.4874,
+        "y": 95.593,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.954,
+        "y": 97.117,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.9982,
+        "y": 86.957,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.431,
+        "y": 88.0238,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.3462,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.8806,
+        "y": 96.5582,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.729,
+        "y": 96.7106,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.9962,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.2154,
+        "y": 95.0342,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.573,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.3518,
+        "y": 101.8414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.1826,
+        "y": 87.7698,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.5466,
+        "y": 100.5714,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.6218,
+        "y": 96.7614,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.4714,
+        "y": 94.2214,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.3142,
+        "y": 101.8414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.0838,
+        "y": 91.8338,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.5814,
+        "y": 88.2778,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.953,
+        "y": 91.3258,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.2098,
+        "y": 99.403,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.8618,
+        "y": 99.5554,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.1562,
+        "y": 97.7774,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.9342,
+        "y": 83.5026,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.985,
+        "y": 101.8414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.6218,
+        "y": 97.752,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.0094,
+        "y": 103.1114,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.063,
+        "y": 87.1094,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.779,
+        "y": 89.497,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.555,
+        "y": 89.3446,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.809,
+        "y": 91.3258,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 164.7574,
+        "y": 87.7698,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.969,
+        "y": 97.7774,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.9126,
+        "y": 86.195,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.0086,
+        "y": 85.2806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.223,
+        "y": 103.6702,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.2202,
+        "y": 98.5902,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.7874,
+        "y": 97.9806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.9898,
+        "y": 98.387,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.2738,
+        "y": 101.8414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.8194,
+        "y": 91.3766,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.081,
+        "y": 101.3334,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.6022,
+        "y": 88.1762,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.2278,
+        "y": 85.4838,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.3114,
+        "y": 100.673,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.1534,
+        "y": 93.7134,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.054992,
+        "y": 89.123329,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.159,
+        "y": 95.7454,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.462,
+        "y": 83.528,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.4986,
+        "y": 97.9298,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.2202,
+        "y": 97.8282,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.205,
+        "y": 87.8206,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.2042,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.145,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.8214,
+        "y": 99.7586,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.2154,
+        "y": 94.323,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.8806,
+        "y": 95.5422,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.8646,
+        "y": 102.2478,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.0358,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.7582,
+        "y": 95.6438,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.2042,
+        "y": 95.0342,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.9954,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 171.6662,
+        "y": 92.291,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.0838,
+        "y": 92.4942,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.8458,
+        "y": 98.0314,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.2334,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.729,
+        "y": 85.2806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.2174,
+        "y": 96.7106,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.8214,
+        "y": 88.3286,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 137.0714,
+        "y": 92.1894,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.2878,
+        "y": 96.9138,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.3058,
+        "y": 103.213,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.745,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.841,
+        "y": 87.1094,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 138.9002,
+        "y": 86.703,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.9634,
+        "y": 100.9778,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.2718,
+        "y": 99.8094,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.8542,
+        "y": 97.5234,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.4694,
+        "y": 99.5046,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.9982,
+        "y": 95.9994,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.7526,
+        "y": 96.2534,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.4186,
+        "y": 98.895,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.1562,
+        "y": 101.5366,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.731,
+        "y": 97.7774,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.3434,
+        "y": 97.7774,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.063,
+        "y": 98.2346,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.6266,
+        "y": 84.8742,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.5438,
+        "y": 103.7718,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.5006,
+        "y": 85.5346,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.0574,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.9426,
+        "y": 93.2054,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.145,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.7658,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.1486,
+        "y": 86.449,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.969,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.731,
+        "y": 91.4274,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.2174,
+        "y": 95.0342,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.8814,
+        "y": 88.3794,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.459,
+        "y": 85.6362,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.6322,
+        "y": 90.9702,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.3142,
+        "y": 95.847,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.063,
+        "y": 90.4114,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.8618,
+        "y": 84.9758,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.2578,
+        "y": 104.0258,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.6566,
+        "y": 86.7538,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.841,
+        "y": 89.5986,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.301,
+        "y": 88.8874,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.19,
+        "y": 96.355,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 138.951,
+        "y": 98.6918,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.731,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.6858,
+        "y": 95.7454,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.3378,
+        "y": 95.9994,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.0894,
+        "y": 91.783,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 164.6558,
+        "y": 99.1998,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.6454,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.446,
+        "y": 83.528,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.2202,
+        "y": 100.0634,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.0686,
+        "y": 85.3314,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.2418,
+        "y": 104.0258,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.939,
+        "y": 97.8282,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.145,
+        "y": 87.719,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.7686,
+        "y": 95.7454,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.1054,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.9126,
+        "y": 84.1122,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.8194,
+        "y": 100.927,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.031,
+        "y": 86.0426,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.2926,
+        "y": 102.1462,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.2466,
+        "y": 93.053,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 138.9002,
+        "y": 98.133,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.3622,
+        "y": 100.0634,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.0686,
+        "y": 96.7614,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.381,
+        "y": 84.1122,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 148.857,
+        "y": 98.133,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.6586,
+        "y": 89.1414,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.3594,
+        "y": 84.671,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.745,
+        "y": 87.719,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.4694,
+        "y": 87.5158,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.5898,
+        "y": 86.195,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.2174,
+        "y": 91.529,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.7866,
+        "y": 98.9966,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.4394,
+        "y": 101.0286,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.0086,
+        "y": 96.7106,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.7686,
+        "y": 98.8442,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.335,
+        "y": 103.5178,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.8354,
+        "y": 94.6786,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.1318,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.6002,
+        "y": 99.0982,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.745,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.841,
+        "y": 98.26,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.6378,
+        "y": 88.9382,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.6134,
+        "y": 90.005,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.2954,
+        "y": 95.6946,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.8194,
+        "y": 93.7642,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.9934,
+        "y": 92.545,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.6058,
+        "y": 97.7266,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.939,
+        "y": 86.3982,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.6622,
+        "y": 88.1762,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.6022,
+        "y": 99.6062,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.2682,
+        "y": 89.5986,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.889,
+        "y": 103.721,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.8077,
+        "y": 96.863,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.1694,
+        "y": 97.0154,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.319,
+        "y": 90.513,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.2926,
+        "y": 103.3654,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.573,
+        "y": 88.0238,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 145.9614,
+        "y": 102.2986,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.7922,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.92,
+        "y": 101.3842,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.0894,
+        "y": 93.1038,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.2822,
+        "y": 88.3794,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.1646,
+        "y": 91.91,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.4206,
+        "y": 101.435,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.8326,
+        "y": 103.6702,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.811,
+        "y": 98.895,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.685,
+        "y": 97.2694,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.2278,
+        "y": 96.9138,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.1646,
+        "y": 93.434,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.619,
+        "y": 88.6842,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 164.351,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.8946,
+        "y": 88.481,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.683,
+        "y": 95.8978,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.9446,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.6746,
+        "y": 91.0718,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 151.3462,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.9446,
+        "y": 87.7698,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.4374,
+        "y": 99.403,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.4694,
+        "y": 100.165,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.0066,
+        "y": 89.9542,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.4394,
+        "y": 89.123329,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.779,
+        "y": 88.735,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.2606,
+        "y": 86.2966,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.1034,
+        "y": 86.0934,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.8618,
+        "y": 100.2666,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.3894,
+        "y": 99.5554,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.2718,
+        "y": 88.3794,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.6858,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 148.5522,
+        "y": 95.593,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.161,
+        "y": 99.8094,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.3142,
+        "y": 100.927,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 154.3942,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.2634,
+        "y": 85.6362,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.7094,
+        "y": 96.0502,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.9634,
+        "y": 92.6466,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.2362,
+        "y": 97.9806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.7442,
+        "y": 85.6362,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 140.8814,
+        "y": 99.8094,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.205,
+        "y": 99.2506,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.2202,
+        "y": 99.3014,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 144.3358,
+        "y": 97.2694,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.2606,
+        "y": 97.9806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.6858,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.3142,
+        "y": 100.0126,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.6622,
+        "y": 99.6062,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.2258,
+        "y": 101.2826,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.745,
+        "y": 85.941,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.9154,
+        "y": 101.5366,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 150.889,
+        "y": 99.0982,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.175,
+        "y": 89.3954,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.303,
+        "y": 98.4886,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.9126,
+        "y": 93.2054,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.1646,
+        "y": 92.672,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.3782,
+        "y": 103.975,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.145,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.1034,
+        "y": 97.5234,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.54,
+        "y": 104.229,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 156.4262,
+        "y": 95.9486,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.685,
+        "y": 85.8394,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.9718,
+        "y": 97.9806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.2606,
+        "y": 102.959,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.5438,
+        "y": 93.4594,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.033,
+        "y": 93.942,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.128,
+        "y": 96.2534,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.7922,
+        "y": 92.6466,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 146.8758,
+        "y": 87.9222,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 152.0066,
+        "y": 91.6306,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 161.4046,
+        "y": 86.5506,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 139.459,
+        "y": 97.0662,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 147.6378,
+        "y": 96.355,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.2202,
+        "y": 100.8254,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 163.7414,
+        "y": 101.3842,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 155.7658,
+        "y": 94.0182,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.161,
+        "y": 88.3794,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 141.2878,
+        "y": 85.4838,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 158.6614,
+        "y": 96.4566,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.6322,
+        "y": 97.8282,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 153.7338,
+        "y": 101.6382,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.431,
+        "y": 99.4538,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 164.9098,
+        "y": 97.371,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 138.951,
+        "y": 87.2618,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 159.8806,
+        "y": 97.3202,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 167.5006,
+        "y": 96.9646,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 148.73,
+        "y": 99.149,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 168.6182,
+        "y": 85.2806,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 160.4902,
+        "y": 87.2618,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 157.0358,
+        "y": 101.2318,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 162.2682,
+        "y": 88.7858,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 169.9898,
+        "y": 86.957,
+        "size": 0.45,
+        "drill": 0.2,
+        "net": 2
+      },
+      {
+        "x": 149.9746,
+        "y": 90.259,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 12
+      },
+      {
+        "x": 146.7742,
+        "y": 107.1754,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 12
+      },
+      {
+        "x": 148.73,
+        "y": 94.45,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 13
+      },
+      {
+        "x": 158.89,
+        "y": 94.45,
+        "size": 0.8,
+        "drill": 0.4,
+        "net": 14
+      }
+    ],
+    "total_length_mm": 272.6125321897063,
+    "n_segments": 132,
+    "n_vias": 290
+  },
+  "routed": true,
+  "n_footprints_total": 45,
+  "n_rf_parts": 38
+}

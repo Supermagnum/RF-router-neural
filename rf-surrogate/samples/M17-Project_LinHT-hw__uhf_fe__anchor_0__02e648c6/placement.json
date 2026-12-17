@@ -1,0 +1,14 @@
+{
+  "family": {
+    "repo": "M17-Project/LinHT-hw",
+    "chain": "uhf_fe",
+    "generator": "anchor",
+    "tag": "anchor_0"
+  },
+  "moves_mm_deg": {},
+  "license": "Other",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+  "drc_baseline": 609,
+  "drc_baseline_msg": "violations=609"
+}

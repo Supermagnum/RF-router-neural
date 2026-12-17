@@ -1,0 +1,25 @@
+{
+  "family": {
+    "repo": "mangobanaani/cirradio",
+    "chain": "uhf_fe",
+    "generator": "rule",
+    "tag": "rule_1"
+  },
+  "moves_mm_deg": {
+    "L300": {
+      "dx": 0.15000000000000002,
+      "dy": 0.0,
+      "drot": 90.0
+    },
+    "R4": {
+      "dx": 0.0,
+      "dy": 0.15000000000000002,
+      "drot": 0.0
+    }
+  },
+  "license": "MIT",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+  "drc_baseline": 1325,
+  "drc_baseline_msg": "violations=1325"
+}

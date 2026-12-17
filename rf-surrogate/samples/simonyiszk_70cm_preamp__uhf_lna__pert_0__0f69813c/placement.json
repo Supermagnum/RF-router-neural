@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "simonyiszk/70cm_preamp",
+    "chain": "uhf_lna",
+    "generator": "pert",
+    "tag": "pert_0"
+  },
+  "moves_mm_deg": {
+    "L2": {
+      "dx": 0.01749343445347302,
+      "dy": -0.09010395105440146,
+      "drot": -3.647610328994937
+    },
+    "C5": {
+      "dx": -0.023116748474233874,
+      "dy": 0.001881474218298207,
+      "drot": 3.005830090938966
+    },
+    "R1": {
+      "dx": 0.04721506594855962,
+      "dy": 0.06403890748142414,
+      "drot": -0.052394722498725343
+    }
+  },
+  "license": "NOASSERTION",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/simonyiszk__70cm_preamp/70cm_preamp.kicad_pcb",
+  "drc_baseline": 43,
+  "drc_baseline_msg": "violations=43"
+}

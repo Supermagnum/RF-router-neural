@@ -1,0 +1,16 @@
+{
+  "band": "VHF+UHF",
+  "rf_path_length_mm": 104.10726009489046,
+  "bend_count": 31,
+  "shuntC_via_min_mm": 1.3910989360933448,
+  "shuntC_via_mean_mm": 2.76556043336716,
+  "inout_separation_mm": 51.88749999999999,
+  "inductor_pair_min_mm": null,
+  "inductor_pair_min_angle_deg": null,
+  "pa_to_match_mm": 10.531690272696022,
+  "pour_gap_proxy": null,
+  "z50_width_rel_error": 0.16666666666666663,
+  "n_segments": 45,
+  "n_vias": 69,
+  "n_footprints": 21
+}

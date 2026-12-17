@@ -1,0 +1,1424 @@
+{
+  "repo": "simonyiszk/70cm_preamp",
+  "chain_id": "uhf_lna",
+  "band": "UHF",
+  "license": "NOASSERTION",
+  "board_path": "refs/simonyiszk__70cm_preamp/70cm_preamp.kicad_pcb",
+  "kicad_version": "20221018",
+  "stackup_thickness_mm": 1.6,
+  "ordered_refs": [
+    "R2",
+    "J2",
+    "L3",
+    "C4",
+    "C3",
+    "U3",
+    "C5",
+    "L2",
+    "U2",
+    "L1",
+    "R1",
+    "U1",
+    "C1",
+    "J1"
+  ],
+  "parts": [
+    {
+      "ref": "R2",
+      "value": "330",
+      "footprint": "70cm_preamp:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 125.375,
+      "y": 106.4,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 124.35,
+          "y": 106.4,
+          "rot": 360.0,
+          "net": 9,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.4,
+          "y": 106.4,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 122.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 3.5497359056696016
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "RF_OUT",
+      "footprint": "70cm_preamp:SMA_Amphenol_901-144_Vertical",
+      "x": 126.0,
+      "y": 100.67,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 126.0,
+          "y": 100.67,
+          "rot": 0.0,
+          "net": 7,
+          "size": "2.05"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 123.46,
+          "y": 98.13,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 123.46,
+          "y": 103.21000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 128.54,
+          "y": 98.13,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 128.54,
+          "y": 103.21000000000001,
+          "rot": 0.0,
+          "net": 2,
+          "size": "2.25"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L3",
+      "value": "620n",
+      "footprint": "70cm_preamp:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 131.05,
+      "y": 101.625,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.025,
+          "y": 101.625,
+          "rot": 180.0,
+          "net": 6,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.07500000000002,
+          "y": 101.625,
+          "rot": 180.0,
+          "net": 7,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 133.25,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 2.470956292612225
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "330p",
+      "footprint": "70cm_preamp:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 132.0,
+      "y": 105.425,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.975,
+          "y": 105.425,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 133.025,
+          "y": 105.425,
+          "rot": 180.0,
+          "net": 6,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 133.25,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 2.952647117418535
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "330p",
+      "footprint": "70cm_preamp:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 134.0,
+      "y": 105.225,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.975,
+          "y": 105.225,
+          "rot": 180.0,
+          "net": 2,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.025,
+          "y": 105.225,
+          "rot": 180.0,
+          "net": 6,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 134.25,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 2.28869504303217
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "SF2446E",
+      "footprint": "70cm_preamp:SF2446E-Filter_Custom_HandSolder",
+      "x": 134.6,
+      "y": 100.6,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 133.6,
+          "y": 99.39999999999999,
+          "rot": 360.0,
+          "net": 2,
+          "size": "2.2"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 133.275,
+          "y": 100.6,
+          "rot": 360.0,
+          "net": 8,
+          "size": "1.55"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 133.275,
+          "y": 101.78999999999999,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 135.92499999999998,
+          "y": 101.78999999999999,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 135.92499999999998,
+          "y": 100.6,
+          "rot": 360.0,
+          "net": 7,
+          "size": "1.55"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 135.92499999999998,
+          "y": 99.41,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 135.5,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 2.3307724041613405
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "330p",
+      "footprint": "70cm_preamp:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 136.975,
+      "y": 106.2,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.95,
+          "y": 106.2,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.0,
+          "y": 106.2,
+          "rot": 360.0,
+          "net": 6,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 138.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 1.6554833131143316
+      }
+    },
+    {
+      "ref": "L2",
+      "value": "620n",
+      "footprint": "70cm_preamp:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 137.025,
+      "y": 104.2,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.0,
+          "y": 104.2,
+          "rot": 0.0,
+          "net": 6,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.05,
+          "y": 104.2,
+          "rot": 0.0,
+          "net": 8,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 135.5,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 2.1043110511519028
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "PGA-103+",
+      "footprint": "70cm_preamp:SOT-89-3",
+      "x": 141.64,
+      "y": 102.1465,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 140.16,
+          "y": 100.6465,
+          "rot": 90.0,
+          "net": 3,
+          "size": "1"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 140.3065,
+          "y": 102.1465,
+          "rot": 90.0,
+          "net": 2,
+          "size": "1"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "trapezoid",
+          "x": 141.5638,
+          "y": 102.1465,
+          "rot": -90.0,
+          "net": 2,
+          "size": "1.5"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 142.97349999999997,
+          "y": 102.1465,
+          "rot": 90.0,
+          "net": 2,
+          "size": "2.2"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "trapezoid",
+          "x": 144.307,
+          "y": 102.1465,
+          "rot": 90.0,
+          "net": 2,
+          "size": "1.6"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 140.16,
+          "y": 103.6465,
+          "rot": 90.0,
+          "net": 8,
+          "size": "1"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 141.64,
+        "y": 101.77,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 0.37650000000000716
+      }
+    },
+    {
+      "ref": "L1",
+      "value": "620n",
+      "footprint": "70cm_preamp:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 145.34,
+      "y": 101.695,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 144.315,
+          "y": 101.695,
+          "rot": 180.0,
+          "net": 3,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 146.365,
+          "y": 101.695,
+          "rot": 180.0,
+          "net": 5,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 147.14,
+        "y": 102.12,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 1.849493173818154
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "150",
+      "footprint": "70cm_preamp:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 146.365,
+      "y": 104.745,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 145.34,
+          "y": 104.745,
+          "rot": 0.0,
+          "net": 5,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 147.39000000000001,
+          "y": 104.745,
+          "rot": 0.0,
+          "net": 4,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 146.34,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 1.4252192813739197
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "SF2446E",
+      "footprint": "70cm_preamp:SF2446E-Filter_Custom_HandSolder",
+      "x": 149.64,
+      "y": 100.67,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 148.64,
+          "y": 99.47,
+          "rot": 360.0,
+          "net": 2,
+          "size": "2.2"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 148.315,
+          "y": 100.67,
+          "rot": 360.0,
+          "net": 1,
+          "size": "1.55"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 148.315,
+          "y": 101.86,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.96499999999997,
+          "y": 101.86,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.96499999999997,
+          "y": 100.67,
+          "rot": 360.0,
+          "net": 3,
+          "size": "1.55"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 150.96499999999997,
+          "y": 99.48,
+          "rot": 360.0,
+          "net": 2,
+          "size": "1.55"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 149.64,
+        "y": 99.52,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 1.1500000000000057
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "330p",
+      "footprint": "70cm_preamp:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 150.465,
+      "y": 104.745,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 149.44,
+          "y": 104.745,
+          "rot": 0.0,
+          "net": 4,
+          "size": "1.15"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 151.49,
+          "y": 104.745,
+          "rot": 0.0,
+          "net": 2,
+          "size": "1.15"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 150.34,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 1.4304719500919938
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "RF_IN",
+      "footprint": "70cm_preamp:SMA_Amphenol_901-144_Vertical",
+      "x": 157.84,
+      "y": 100.67,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 157.84,
+          "y": 100.83,
+          "rot": 180.0,
+          "net": 1,
+          "size": "2.05"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 155.3,
+          "y": 98.13,
+          "rot": 180.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 155.3,
+          "y": 103.21000000000001,
+          "rot": 180.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 160.38,
+          "y": 98.13,
+          "rot": 180.0,
+          "net": 2,
+          "size": "2.25"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 160.38,
+          "y": 103.21000000000001,
+          "rot": 180.0,
+          "net": 2,
+          "size": "2.25"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 153.68,
+        "y": 99.2,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2,
+        "distance_mm": 4.412085674598802
+      }
+    }
+  ],
+  "net_names": {
+    "0": "",
+    "1": "Net-(D1-common)",
+    "2": "GND",
+    "3": "Net-(C2-Pad2)",
+    "4": "Net-(C1-Pad1)",
+    "5": "Net-(L1-Pad2)",
+    "6": "Net-(D2-A)",
+    "7": "Net-(J2-In)",
+    "8": "Net-(JP1-A)",
+    "9": "Net-(D2-K)"
+  },
+  "routes": {
+    "segments": [
+      {
+        "x1": 150.99,
+        "y1": 100.67,
+        "x2": 152.39,
+        "y2": 100.67,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 157.84,
+        "y1": 100.67,
+        "x2": 152.39,
+        "y2": 100.67,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 150.965,
+        "y1": 100.67,
+        "x2": 150.99,
+        "y2": 100.67,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 1
+      },
+      {
+        "x1": 148.315,
+        "y1": 99.48,
+        "x2": 150.965,
+        "y2": 99.48,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 149.6,
+        "y1": 99.48,
+        "x2": 149.6,
+        "y2": 98.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 149.64,
+        "y1": 99.52,
+        "x2": 149.6,
+        "y2": 99.48,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 145.34,
+        "y1": 100.67,
+        "x2": 146.865,
+        "y2": 100.67,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 3
+      },
+      {
+        "x1": 148.315,
+        "y1": 100.67,
+        "x2": 148.215,
+        "y2": 100.67,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 3
+      },
+      {
+        "x1": 148.215,
+        "y1": 100.67,
+        "x2": 146.865,
+        "y2": 100.67,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 3
+      },
+      {
+        "x1": 143.14,
+        "y1": 100.6665,
+        "x2": 145.3365,
+        "y2": 100.6665,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 3
+      },
+      {
+        "x1": 145.3365,
+        "y1": 100.6665,
+        "x2": 145.34,
+        "y2": 100.67,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 3
+      },
+      {
+        "x1": 147.39,
+        "y1": 104.745,
+        "x2": 149.44,
+        "y2": 104.745,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 145.34,
+        "y1": 102.72,
+        "x2": 145.34,
+        "y2": 104.745,
+        "width": 1.3,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 132.0,
+        "y1": 104.4,
+        "x2": 133.8,
+        "y2": 104.4,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 131.05,
+        "y1": 102.65,
+        "x2": 131.05,
+        "y2": 103.45,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 133.8,
+        "y1": 104.4,
+        "x2": 134.0,
+        "y2": 104.2,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 136.0,
+        "y1": 106.15,
+        "x2": 135.95,
+        "y2": 106.2,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 131.0,
+        "y1": 102.7,
+        "x2": 131.05,
+        "y2": 102.65,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 130.2,
+        "y1": 106.2,
+        "x2": 132.0,
+        "y2": 104.4,
+        "width": 0.254,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 131.05,
+        "y1": 103.45,
+        "x2": 132.0,
+        "y2": 104.4,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 130.2,
+        "y1": 106.5,
+        "x2": 130.2,
+        "y2": 106.2,
+        "width": 0.254,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 136.0,
+        "y1": 104.2,
+        "x2": 136.0,
+        "y2": 106.15,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 134.0,
+        "y1": 104.2,
+        "x2": 136.0,
+        "y2": 104.2,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 131.05,
+        "y1": 100.6,
+        "x2": 126.07,
+        "y2": 100.6,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 133.275,
+        "y1": 100.6,
+        "x2": 131.05,
+        "y2": 100.6,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 126.07,
+        "y1": 100.6,
+        "x2": 126.0,
+        "y2": 100.67,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 135.925,
+        "y1": 100.6,
+        "x2": 138.0,
+        "y2": 100.6,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 138.0,
+        "y1": 100.6,
+        "x2": 140.0735,
+        "y2": 100.6,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 138.05,
+        "y1": 104.2,
+        "x2": 138.05,
+        "y2": 100.65,
+        "width": 0.4,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 140.0735,
+        "y1": 100.6,
+        "x2": 140.14,
+        "y2": 100.6665,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 138.05,
+        "y1": 100.65,
+        "x2": 138.0,
+        "y2": 100.6,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 126.5,
+        "y1": 106.5,
+        "x2": 126.4,
+        "y2": 106.4,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 9
+      },
+      {
+        "x1": 128.15,
+        "y1": 106.5,
+        "x2": 126.5,
+        "y2": 106.5,
+        "width": 0.81,
+        "layer": "F.Cu",
+        "net": 9
+      }
+    ],
+    "vias": [
+      {
+        "x": 149.64,
+        "y": 99.52,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 150.99,
+        "y": 98.62,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 150.99,
+        "y": 102.72,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 147.14,
+        "y": 102.12,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 147.04,
+        "y": 99.22,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 145.25,
+        "y": 99.2,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 148.29,
+        "y": 102.72,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 148.29,
+        "y": 98.62,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 152.28,
+        "y": 102.14,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 152.28,
+        "y": 99.2,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 153.68,
+        "y": 99.2,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 153.68,
+        "y": 102.14,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 149.64,
+        "y": 102.72,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 141.39,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 144.34,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 146.34,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 148.34,
+        "y": 106.22,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 150.34,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 141.64,
+        "y": 99.47,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 143.13,
+        "y": 102.24,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 142.74,
+        "y": 105.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 140.14,
+        "y": 103.57,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 140.13,
+        "y": 102.24,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 139.75,
+        "y": 99.0,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 143.14,
+        "y": 103.57,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 140.54,
+        "y": 105.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 141.64,
+        "y": 101.77,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 138.0,
+        "y": 99.0,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 143.5,
+        "y": 99.0,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 152.44,
+        "y": 106.17,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 152.74,
+        "y": 104.77,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 152.74,
+        "y": 103.37,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 150.0,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 135.75,
+        "y": 98.25,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 135.0,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 135.5,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 157.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 143.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 147.5,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 142.5,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 139.0,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 133.25,
+        "y": 98.25,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 122.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 133.25,
+        "y": 102.75,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 138.0,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 131.0,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 131.0,
+        "y": 99.0,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 161.5,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 151.5,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 134.25,
+        "y": 107.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      },
+      {
+        "x": 146.0,
+        "y": 96.5,
+        "size": 0.95,
+        "drill": 0.7,
+        "net": 2
+      }
+    ],
+    "total_length_mm": 48.235041840821104,
+    "n_segments": 33,
+    "n_vias": 51
+  },
+  "routed": true,
+  "n_footprints_total": 15,
+  "n_rf_parts": 14
+}

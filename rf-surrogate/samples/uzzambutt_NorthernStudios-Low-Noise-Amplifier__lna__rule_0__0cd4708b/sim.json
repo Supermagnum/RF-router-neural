@@ -1,0 +1,23 @@
+{
+  "solver": "proxy-cascade-v0",
+  "openEMS": false,
+  "note": "CSXCAD/openEMS not installed; proxy labels only",
+  "mesh": null,
+  "ports": [
+    "P1_RF_IN",
+    "P2_RF_OUT"
+  ],
+  "frequency_Hz": [
+    270000000.0,
+    330000000.0
+  ],
+  "labels": {
+    "S21_dB": 16.613739834615288,
+    "S11_dB": -9.162764223931491,
+    "isolation_dB": -40.0,
+    "H2_rej_dB": -67.49024389316206,
+    "H3_rej_dB": 80.0,
+    "f0_Hz": 300000000.0,
+    "label_source": "proxy-cascade-v0"
+  }
+}

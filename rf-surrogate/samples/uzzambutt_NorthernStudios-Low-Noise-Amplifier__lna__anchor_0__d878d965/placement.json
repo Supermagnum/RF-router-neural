@@ -1,0 +1,14 @@
+{
+  "family": {
+    "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+    "chain": "lna",
+    "generator": "anchor",
+    "tag": "anchor_0"
+  },
+  "moves_mm_deg": {},
+  "license": "MIT",
+  "band": "VHF+UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+  "drc_baseline": 19,
+  "drc_baseline_msg": "violations=19"
+}

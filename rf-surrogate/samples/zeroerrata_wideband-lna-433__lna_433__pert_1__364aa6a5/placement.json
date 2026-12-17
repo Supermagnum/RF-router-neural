@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "zeroerrata/wideband-lna-433",
+    "chain": "lna_433",
+    "generator": "pert",
+    "tag": "pert_1"
+  },
+  "moves_mm_deg": {
+    "C6": {
+      "dx": -0.031737191541147826,
+      "dy": -0.0800733837759887,
+      "drot": -4.985734552901645
+    },
+    "R4": {
+      "dx": 0.061653915614417756,
+      "dy": -0.08520881712520219,
+      "drot": -4.396962024569261
+    },
+    "R5": {
+      "dx": 0.02379728269444921,
+      "dy": -0.014068647036412241,
+      "drot": 0.42600542704678546
+    }
+  },
+  "license": "CERN-OHL-P-2.0",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+  "drc_baseline": 64,
+  "drc_baseline_msg": "violations=64"
+}

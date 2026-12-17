@@ -1,0 +1,819 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T05:09:53",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.4,
+                        "y": 98.4
+                    },
+                    "uuid": "c24161b1-60de-4f62-942e-6c1a1ded02e6"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.4,
+                        "y": 101.6
+                    },
+                    "uuid": "a3a76a1a-ba03-4677-9bc9-1b401fd10872"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J8 on B.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 96.75
+                    },
+                    "uuid": "2c0b76d2-6e2e-48f2-b3cd-374c397c40d3"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 96.75
+                    },
+                    "uuid": "e1d24c8e-f765-43b2-a3ac-6715febfc345"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 103.25
+                    },
+                    "uuid": "c2cb939c-4bc7-438f-a2eb-09afd501ce25"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on B.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 103.25
+                    },
+                    "uuid": "f1721ab8-b8d4-4294-b4e0-f3f1c37ca59c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 101.17
+                    },
+                    "uuid": "183e7545-1121-4224-9e60-76dffafe3cde"
+                },
+                {
+                    "description": "Pad 3 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 99.03
+                    },
+                    "uuid": "eb9d04a3-cf91-4b27-9eaa-cce11ae05002"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 101.17
+                    },
+                    "uuid": "183e7545-1121-4224-9e60-76dffafe3cde"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.4,
+                        "y": 101.6
+                    },
+                    "uuid": "a3a76a1a-ba03-4677-9bc9-1b401fd10872"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 101.17
+                    },
+                    "uuid": "30050c9e-9f15-4a29-bb93-d7d0fe281dab"
+                },
+                {
+                    "description": "Pad 1 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 99.355
+                    },
+                    "uuid": "a2b50881-dcbe-4388-922a-043136179c57"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 101.17
+                    },
+                    "uuid": "30050c9e-9f15-4a29-bb93-d7d0fe281dab"
+                },
+                {
+                    "description": "Pad 4 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 101.17
+                    },
+                    "uuid": "183e7545-1121-4224-9e60-76dffafe3cde"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 101.17
+                    },
+                    "uuid": "30050c9e-9f15-4a29-bb93-d7d0fe281dab"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 101.6
+                    },
+                    "uuid": "a1c2ac86-b595-4e0d-b1bd-6037495a1d24"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 96.75
+                    },
+                    "uuid": "f859574d-7794-40a7-862f-27ce6b0b318f"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on B.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 96.75
+                    },
+                    "uuid": "76731d65-8fac-4b0a-aa04-d312015d2d4d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 103.25
+                    },
+                    "uuid": "2e777839-42cd-4631-92a5-e0d2879e8536"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on B.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 103.25
+                    },
+                    "uuid": "32c22b2c-cd1d-41d9-8cc8-8d3569132315"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 101.6
+                    },
+                    "uuid": "a1c2ac86-b595-4e0d-b1bd-6037495a1d24"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 98.4
+                    },
+                    "uuid": "3308d523-13c8-4deb-9b76-80c927132b78"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J7-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 99.03
+                    },
+                    "uuid": "1b439298-ba0a-4f03-ae15-08bf24636be5"
+                },
+                {
+                    "description": "Pad 1 [Net-(J7-In)] of J7 on F.Cu",
+                    "pos": {
+                        "x": 103.2,
+                        "y": 100.0
+                    },
+                    "uuid": "1d008c1b-472a-4972-bf4f-be742b0778b6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(J8-In)] of J8 on F.Cu",
+                    "pos": {
+                        "x": 96.9,
+                        "y": 100.0
+                    },
+                    "uuid": "9b4dd257-c743-4925-b49c-93d6e9f20ea1"
+                },
+                {
+                    "description": "Pad 5 [Net-(J8-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 101.17
+                    },
+                    "uuid": "c22e7c11-264d-42d0-82b4-813371bef9b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 99.355
+                    },
+                    "uuid": "a2b50881-dcbe-4388-922a-043136179c57"
+                },
+                {
+                    "description": "Pad 2 [Net-(J7-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 99.03
+                    },
+                    "uuid": "1b439298-ba0a-4f03-ae15-08bf24636be5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad [<no net>] of J8 on F.Cu",
+                    "pos": {
+                        "x": 93.9,
+                        "y": 100.0
+                    },
+                    "uuid": "064514ea-0f20-4889-8cde-51a65a3b6345"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 96.75
+                    },
+                    "uuid": "e1d24c8e-f765-43b2-a3ac-6715febfc345"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on B.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 96.75
+                    },
+                    "uuid": "2c0b76d2-6e2e-48f2-b3cd-374c397c40d3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on F.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 103.25
+                    },
+                    "uuid": "c2cb939c-4bc7-438f-a2eb-09afd501ce25"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J8 on B.Cu",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 103.25
+                    },
+                    "uuid": "f1721ab8-b8d4-4294-b4e0-f3f1c37ca59c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad [<no net>] of J7 on F.Cu",
+                    "pos": {
+                        "x": 106.2,
+                        "y": 100.0
+                    },
+                    "uuid": "61736bba-f0be-4ecf-9c3a-a5aabf1836e8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 103.25
+                    },
+                    "uuid": "2e777839-42cd-4631-92a5-e0d2879e8536"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on B.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 103.25
+                    },
+                    "uuid": "32c22b2c-cd1d-41d9-8cc8-8d3569132315"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 96.75
+                    },
+                    "uuid": "f859574d-7794-40a7-862f-27ce6b0b318f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 95.0
+                    },
+                    "uuid": "0d63be61-be97-4376-b9cd-2e14584ef6b0"
+                },
+                {
+                    "description": "Pad 2 [GND] of J7 on B.Cu",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 96.75
+                    },
+                    "uuid": "76731d65-8fac-4b0a-aa04-d312015d2d4d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint X4",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.1
+                    },
+                    "uuid": "ac103256-4480-403d-ba73-401be0614735"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 95.4,
+                        "y": 100.0
+                    },
+                    "uuid": "c2ec0347-d81b-4756-a9b9-b5f54703cde2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(J7-In) and GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J7-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 99.03
+                    },
+                    "uuid": "1b439298-ba0a-4f03-ae15-08bf24636be5"
+                },
+                {
+                    "description": "Pad 1 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 99.355
+                    },
+                    "uuid": "a2b50881-dcbe-4388-922a-043136179c57"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0200 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J7-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 99.03
+                    },
+                    "uuid": "1b439298-ba0a-4f03-ae15-08bf24636be5"
+                },
+                {
+                    "description": "Pad 3 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 99.03
+                    },
+                    "uuid": "eb9d04a3-cf91-4b27-9eaa-cce11ae05002"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0200 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 98.93,
+                        "y": 101.17
+                    },
+                    "uuid": "183e7545-1121-4224-9e60-76dffafe3cde"
+                },
+                {
+                    "description": "Pad 5 [Net-(J8-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 101.17
+                    },
+                    "uuid": "c22e7c11-264d-42d0-82b4-813371bef9b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0200 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of X4 on F.Cu",
+                    "pos": {
+                        "x": 101.07,
+                        "y": 101.17
+                    },
+                    "uuid": "30050c9e-9f15-4a29-bb93-d7d0fe281dab"
+                },
+                {
+                    "description": "Pad 5 [Net-(J8-In)] of X4 on F.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 101.17
+                    },
+                    "uuid": "c22e7c11-264d-42d0-82b4-813371bef9b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J8 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.545,
+                        "y": 100.0
+                    },
+                    "uuid": "435ac6a6-5f4d-4fbb-a288-bef166b64150"
+                },
+                {
+                    "description": "Reference field of X4",
+                    "pos": {
+                        "x": 96.78,
+                        "y": 100.11
+                    },
+                    "uuid": "699aae11-9e57-48b9-a07d-8e05b684d3a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of X4",
+                    "pos": {
+                        "x": 96.78,
+                        "y": 100.11
+                    },
+                    "uuid": "699aae11-9e57-48b9-a07d-8e05b684d3a6"
+                },
+                {
+                    "description": "Segment of J8 on F.Silkscreen",
+                    "pos": {
+                        "x": 98.045,
+                        "y": 100.25
+                    },
+                    "uuid": "85d23f1c-f94b-45e9-961c-2db6f1badf46"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of X4",
+                    "pos": {
+                        "x": 96.78,
+                        "y": 100.11
+                    },
+                    "uuid": "699aae11-9e57-48b9-a07d-8e05b684d3a6"
+                },
+                {
+                    "description": "Pad 1 [Net-(J8-In)] of J8 on F.Cu",
+                    "pos": {
+                        "x": 96.9,
+                        "y": 100.0
+                    },
+                    "uuid": "9b4dd257-c743-4925-b49c-93d6e9f20ea1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'sawfilter'",
+            "items": [
+                {
+                    "description": "Footprint X4",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.1
+                    },
+                    "uuid": "ac103256-4480-403d-ba73-401be0614735"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'sawfilter'",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 95.4,
+                        "y": 100.0
+                    },
+                    "uuid": "c2ec0347-d81b-4756-a9b9-b5f54703cde2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'sawfilter'",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 100.0
+                    },
+                    "uuid": "ce8e8c55-19f0-4373-aa04-fa2607f39dea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

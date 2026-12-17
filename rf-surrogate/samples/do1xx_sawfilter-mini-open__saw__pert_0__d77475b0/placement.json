@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "do1xx/sawfilter-mini-open",
+    "chain": "saw",
+    "generator": "pert",
+    "tag": "pert_0"
+  },
+  "moves_mm_deg": {
+    "J8": {
+      "dx": -0.09602937329317847,
+      "dy": -0.07058703322449429,
+      "drot": 1.1802707746200678
+    },
+    "X4": {
+      "dx": 0.0290842440968392,
+      "dy": 0.04831696351149722,
+      "drot": -2.8995175069112724
+    },
+    "J7": {
+      "dx": 0.0058731121028926195,
+      "dy": 0.043184424548007506,
+      "drot": 0.820247044422163
+    }
+  },
+  "license": "Other",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb",
+  "drc_baseline": 13,
+  "drc_baseline_msg": "violations=13"
+}

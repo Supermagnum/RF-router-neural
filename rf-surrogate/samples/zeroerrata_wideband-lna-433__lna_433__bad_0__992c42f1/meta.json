@@ -1,0 +1,9 @@
+{
+  "id": "zeroerrata_wideband-lna-433__lna_433__bad_0__992c42f1",
+  "drc_ok": false,
+  "drc_msg": "violations=72 baseline=64 slack=0",
+  "repo": "zeroerrata/wideband-lna-433",
+  "chain": "lna_433",
+  "generator": "bad",
+  "tag": "bad_0"
+}

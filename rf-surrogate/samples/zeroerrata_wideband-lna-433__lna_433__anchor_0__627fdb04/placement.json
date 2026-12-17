@@ -1,0 +1,14 @@
+{
+  "family": {
+    "repo": "zeroerrata/wideband-lna-433",
+    "chain": "lna_433",
+    "generator": "anchor",
+    "tag": "anchor_0"
+  },
+  "moves_mm_deg": {},
+  "license": "CERN-OHL-P-2.0",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+  "drc_baseline": 64,
+  "drc_baseline_msg": "violations=64"
+}

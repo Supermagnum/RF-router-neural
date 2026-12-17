@@ -1,0 +1,88 @@
+(version 1)
+
+# layout-v1 — RF option (b): In1 cleared under RF_50_LONG; reference In2 under cans.
+# h_eff ≈ 0.635 mm (0.1 mm prepreg + 0.535 mm core), εr=4.5 → W50 ≈ 1.20 mm.
+#
+# Clearance: 0.20 mm inside U* (QFN/fine-pitch) courtyards; class clearances outside.
+# Neck-down: only inside U* courtyards (pad fanout proxy; A.Length is unreliable here).
+#   Outside U*: full class width. Via-to-RF stays at class 0.6 mm (no via exception).
+#
+# IMPORTANT: track_width rules MUST come before courtyard clearance rules.
+
+# --- Track width FIRST (outside U* = class; inside U* = neck floor) ---
+(rule "RF_50_width_outside"
+	(layer "F.Cu")
+	(constraint track_width (min 1.20mm) (opt 1.20mm))
+	(condition "(A.NetClass == 'RF_50' || (A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M')) && !A.intersectsCourtyard('U*')")
+)
+(rule "RF_50_width_inside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.20mm) (opt 0.40mm))
+	(condition "(A.NetClass == 'RF_50' || (A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M')) && A.intersectsCourtyard('U*')")
+)
+(rule "RF_50_LONG_width_outside"
+	(layer "F.Cu")
+	(constraint track_width (min 1.20mm) (opt 1.20mm))
+	(condition "(A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M') && !A.intersectsCourtyard('U*')")
+)
+(rule "RF_50_LONG_width_inside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.20mm) (opt 0.40mm))
+	(condition "(A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M') && A.intersectsCourtyard('U*')")
+)
+(rule "PA_MATCH_width_outside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.72mm) (opt 0.72mm))
+	(condition "A.NetClass == 'PA_MATCH' && !A.intersectsCourtyard('U*')")
+)
+(rule "PA_MATCH_width_inside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.25mm) (opt 0.50mm))
+	(condition "A.NetClass == 'PA_MATCH' && A.intersectsCourtyard('U*')")
+)
+(rule "RF_LOCAL_width_outside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.30mm) (opt 0.30mm))
+	(condition "A.NetClass == 'RF_LOCAL' && !A.intersectsCourtyard('U*')")
+)
+(rule "RF_LOCAL_width_inside"
+	(layer "F.Cu")
+	(constraint track_width (min 0.20mm) (opt 0.25mm))
+	(condition "A.NetClass == 'RF_LOCAL' && A.intersectsCourtyard('U*')")
+)
+(rule "high_power_width_outside"
+	(constraint track_width (min 0.65mm) (opt 0.65mm))
+	(condition "A.NetClass == 'high-power' && !A.intersectsCourtyard('U*')")
+)
+(rule "high_power_width_inside"
+	(constraint track_width (min 0.25mm) (opt 0.40mm))
+	(condition "A.NetClass == 'high-power' && A.intersectsCourtyard('U*')")
+)
+
+# class clearances — exclude pairs where either item is in U* (courtyard rule handles those)
+(rule "PA_MATCH_clearance"
+	(constraint clearance (min 0.6mm))
+	(condition "A.NetClass == 'PA_MATCH' && !A.intersectsCourtyard('U*') && !B.intersectsCourtyard('U*')")
+)
+(rule "RF_50_clearance"
+	(constraint clearance (min 0.6mm))
+	(condition "(A.NetClass == 'RF_50' || (A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M')) && !A.intersectsCourtyard('U*') && !B.intersectsCourtyard('U*')")
+)
+(rule "RF_50_LONG_clearance"
+	(constraint clearance (min 0.6mm))
+	(condition "(A.NetClass == 'RF_50_LONG' || A.NetClass == 'RF_435M' || A.NetClass == 'RF_145M') && !A.intersectsCourtyard('U*') && !B.intersectsCourtyard('U*')")
+)
+(rule "RF_LOCAL_clearance"
+	(constraint clearance (min 0.3mm))
+	(condition "A.NetClass == 'RF_LOCAL' && !A.intersectsCourtyard('U*') && !B.intersectsCourtyard('U*')")
+)
+(rule "high_power_clearance_0p6"
+	(constraint clearance (min 0.6mm))
+	(condition "A.NetClass == 'high-power' && !A.intersectsCourtyard('U*') && !B.intersectsCourtyard('U*')")
+)
+
+# courtyard: 0.20 for all nets when either item intersects U*
+(rule "qfn_courtyard_clearance"
+	(constraint clearance (min 0.20mm))
+	(condition "(A.Type != 'Zone') && (B.Type != 'Zone') && (A.intersectsCourtyard('U*') || B.intersectsCourtyard('U*'))")
+)

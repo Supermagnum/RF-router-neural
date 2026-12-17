@@ -1,0 +1,11 @@
+{
+  "routing": "NOT_PERFORMED",
+  "reason": "kicad-cli has no autorouter; KiCadRoutingTools not installed in RF-router-neural/rf-surrogate",
+  "source_commit": "7e73d47a0e906053dcf023620c1f70af79cab9db",
+  "n_segments_in_source": 0,
+  "actions_needed": [
+    "Install/adapt KiCadRoutingTools into /home/haaken/RF-router-neural/rf-surrogate only",
+    "Route RF nets first at 50\u03a9 with via fences, then lock",
+    "Re-run DRC and openEMS/cascade eval"
+  ]
+}

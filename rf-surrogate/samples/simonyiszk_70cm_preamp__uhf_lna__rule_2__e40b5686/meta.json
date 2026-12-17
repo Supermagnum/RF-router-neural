@@ -1,0 +1,9 @@
+{
+  "id": "simonyiszk_70cm_preamp__uhf_lna__rule_2__e40b5686",
+  "drc_ok": false,
+  "drc_msg": "violations=51 baseline=43 slack=2",
+  "repo": "simonyiszk/70cm_preamp",
+  "chain": "uhf_lna",
+  "generator": "rule",
+  "tag": "rule_2"
+}

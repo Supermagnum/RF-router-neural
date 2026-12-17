@@ -1,0 +1,16 @@
+{
+  "band": "UHF",
+  "rf_path_length_mm": 48.235041840821104,
+  "bend_count": 20,
+  "shuntC_via_min_mm": 1.4304719500919938,
+  "shuntC_via_mean_mm": 1.781337097987651,
+  "inout_separation_mm": 31.840000000000003,
+  "inductor_pair_min_mm": 6.8290738757169605,
+  "inductor_pair_min_angle_deg": 0.0,
+  "pa_to_match_mm": 4.157673628364791,
+  "pour_gap_proxy": null,
+  "z50_width_rel_error": 1.7000000000000002,
+  "n_segments": 33,
+  "n_vias": 51,
+  "n_footprints": 15
+}

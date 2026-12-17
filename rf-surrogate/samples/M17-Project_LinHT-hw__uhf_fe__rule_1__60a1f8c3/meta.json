@@ -1,0 +1,9 @@
+{
+  "id": "M17-Project_LinHT-hw__uhf_fe__rule_1__60a1f8c3",
+  "drc_ok": true,
+  "drc_msg": "violations=617 baseline=609 slack=30",
+  "repo": "M17-Project/LinHT-hw",
+  "chain": "uhf_fe",
+  "generator": "rule",
+  "tag": "rule_1"
+}

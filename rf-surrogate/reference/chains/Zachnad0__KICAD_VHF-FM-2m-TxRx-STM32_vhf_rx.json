@@ -1,0 +1,22 @@
+{
+  "repo": "Zachnad0/KICAD_VHF-FM-2m-TxRx-STM32",
+  "chain_id": "vhf_rx",
+  "band": "VHF",
+  "license": "MIT",
+  "board_path": "refs/Zachnad0__KICAD_VHF-FM-2m-TxRx-STM32/VHF-FM-2m-TxRx-STM32.kicad_pcb",
+  "kicad_version": "20241229",
+  "stackup_thickness_mm": null,
+  "ordered_refs": [],
+  "parts": [],
+  "net_names": {},
+  "routes": {
+    "segments": [],
+    "vias": [],
+    "total_length_mm": 0,
+    "n_segments": 0,
+    "n_vias": 0
+  },
+  "routed": false,
+  "n_footprints_total": 0,
+  "n_rf_parts": 0
+}

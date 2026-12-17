@@ -1,0 +1,2900 @@
+{
+  "repo": "Supermagnum/SDR-repeater",
+  "chain_id": "tx_rx_fe",
+  "band": "VHF+UHF",
+  "license": "TARGET_EXCLUDED",
+  "board_path": "target/sdr-repeater.kicad_pcb",
+  "kicad_version": "20260206",
+  "stackup_thickness_mm": 1.6,
+  "ordered_refs": [
+    "U1",
+    "U2",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "FL1",
+    "J1",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "L9",
+    "L10",
+    "L11",
+    "L12",
+    "L13"
+  ],
+  "parts": [
+    {
+      "ref": "U1",
+      "value": "GRF5604",
+      "footprint": "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias",
+      "x": 98.32,
+      "y": 50.92,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 97.895,
+          "y": 50.495000000000005,
+          "rot": 0.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 97.895,
+          "y": 51.345,
+          "rot": 0.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.74499999999999,
+          "y": 50.495000000000005,
+          "rot": 0.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.74499999999999,
+          "y": 51.345,
+          "rot": 0.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 96.85749999999999,
+          "y": 50.17,
+          "rot": 0.0,
+          "net": 39,
+          "size": "0.825"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 96.85749999999999,
+          "y": 50.67,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 96.85749999999999,
+          "y": 51.17,
+          "rot": 0.0,
+          "net": 62,
+          "size": "0.825"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 96.85749999999999,
+          "y": 51.67,
+          "rot": 0.0,
+          "net": 62,
+          "size": "0.825"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 97.57,
+          "y": 52.3825,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.07,
+          "y": 52.3825,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.57,
+          "y": 52.3825,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.07,
+          "y": 52.3825,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.7825,
+          "y": 51.67,
+          "rot": 0.0,
+          "net": 65,
+          "size": "0.825"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.7825,
+          "y": 51.17,
+          "rot": 0.0,
+          "net": 65,
+          "size": "0.825"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.7825,
+          "y": 50.67,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.7825,
+          "y": 50.17,
+          "rot": 0.0,
+          "net": 9,
+          "size": "0.825"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.07,
+          "y": 49.4575,
+          "rot": 0.0,
+          "net": 103,
+          "size": "0.25"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.57,
+          "y": 49.4575,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 98.07,
+          "y": 49.4575,
+          "rot": 0.0,
+          "net": 55,
+          "size": "0.25"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 97.57,
+          "y": 49.4575,
+          "rot": 0.0,
+          "net": 4,
+          "size": "0.25"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 97.82,
+          "y": 50.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 97.82,
+          "y": 50.92,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 97.82,
+          "y": 51.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.32,
+          "y": 50.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.32,
+          "y": 50.92,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": 98.32,
+          "y": 50.92,
+          "rot": 0.0,
+          "net": 5,
+          "size": "1.7"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": 98.32,
+          "y": 50.92,
+          "rot": 0.0,
+          "net": 5,
+          "size": "1.7"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.32,
+          "y": 51.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.82,
+          "y": 50.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.82,
+          "y": 50.92,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 98.82,
+          "y": 51.42,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "U2",
+      "value": "GRF5604",
+      "footprint": "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias",
+      "x": 137.2,
+      "y": 103.68,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.77499999999998,
+          "y": 103.25500000000001,
+          "rot": 90.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.77499999999998,
+          "y": 104.105,
+          "rot": 90.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.625,
+          "y": 103.25500000000001,
+          "rot": 90.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.625,
+          "y": 104.105,
+          "rot": 90.0,
+          "net": -1,
+          "size": "0.69"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.73749999999998,
+          "y": 102.93,
+          "rot": 90.0,
+          "net": 60,
+          "size": "0.25"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.73749999999998,
+          "y": 103.43,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.73749999999998,
+          "y": 103.93,
+          "rot": 90.0,
+          "net": 71,
+          "size": "0.25"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.73749999999998,
+          "y": 104.43,
+          "rot": 90.0,
+          "net": 71,
+          "size": "0.25"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.45,
+          "y": 105.14250000000001,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.95,
+          "y": 105.14250000000001,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.45,
+          "y": 105.14250000000001,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.95,
+          "y": 105.14250000000001,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.6625,
+          "y": 104.43,
+          "rot": 90.0,
+          "net": 36,
+          "size": "0.25"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.6625,
+          "y": 103.93,
+          "rot": 90.0,
+          "net": 36,
+          "size": "0.25"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.6625,
+          "y": 103.43,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.25"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 138.6625,
+          "y": 102.93,
+          "rot": 90.0,
+          "net": 9,
+          "size": "0.25"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.95,
+          "y": 102.2175,
+          "rot": 90.0,
+          "net": 72,
+          "size": "0.825"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.45,
+          "y": 102.2175,
+          "rot": 90.0,
+          "net": 5,
+          "size": "0.825"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.95,
+          "y": 102.2175,
+          "rot": 90.0,
+          "net": 73,
+          "size": "0.825"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.45,
+          "y": 102.2175,
+          "rot": 90.0,
+          "net": 56,
+          "size": "0.825"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 136.7,
+          "y": 103.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 136.7,
+          "y": 103.68,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 136.7,
+          "y": 104.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.2,
+          "y": 103.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.2,
+          "y": 103.68,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": 137.2,
+          "y": 103.68,
+          "rot": 90.0,
+          "net": 5,
+          "size": "1.7"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": 137.2,
+          "y": 103.68,
+          "rot": 90.0,
+          "net": 5,
+          "size": "1.7"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.2,
+          "y": 104.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.7,
+          "y": 103.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.7,
+          "y": 103.68,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        },
+        {
+          "number": "17",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 137.7,
+          "y": 104.18,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.4"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "U5",
+      "value": "PE42820",
+      "footprint": "PE42820:PE42820",
+      "x": 105.07,
+      "y": 110.68,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 104.22,
+          "y": 109.83000000000001,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 104.22,
+          "y": 111.53,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 105.91999999999999,
+          "y": 109.83000000000001,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 105.91999999999999,
+          "y": 111.53,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 112.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 111.93,
+          "rot": 0.0,
+          "net": 14,
+          "size": "0.575"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 111.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 110.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 110.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 109.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 109.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 102.7575,
+          "y": 108.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 103.32,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 103.82,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 104.32,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 104.82,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 105.32,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 15,
+          "size": "0.29"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 105.82,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 106.32,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 106.82,
+          "y": 108.3675,
+          "rot": 0.0,
+          "net": 16,
+          "size": "0.29"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 108.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 109.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 109.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 110.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 110.93,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 111.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 111.93,
+          "rot": 0.0,
+          "net": 17,
+          "size": "0.575"
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 107.3825,
+          "y": 112.43,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 106.82,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 106.32,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 105.82,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 105.32,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 18,
+          "size": "0.29"
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 104.82,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 104.32,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 103.82,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 103.32,
+          "y": 112.9925,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 105.07,
+          "y": 110.68,
+          "rot": 0.0,
+          "net": 5,
+          "size": "3.35"
+        }
+      ],
+      "nearest_gnd_via": {
+        "x": 101.8,
+        "y": 110.4,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 5,
+        "distance_mm": 3.281965874289368
+      }
+    },
+    {
+      "ref": "U6",
+      "value": "PE42820",
+      "footprint": "PE42820:PE42820",
+      "x": 128.0,
+      "y": 66.0,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 127.15,
+          "y": 65.15,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 127.15,
+          "y": 66.85,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.85,
+          "y": 65.15,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.85,
+          "y": 66.85,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 67.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 67.25,
+          "rot": 180.0,
+          "net": 68,
+          "size": "0.575"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 66.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 66.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 65.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 65.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 64.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 64.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.25,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.75,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.25,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.75,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.25,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 85,
+          "size": "0.29"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.75,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.25,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.75,
+          "y": 63.6875,
+          "rot": 180.0,
+          "net": 16,
+          "size": "0.29"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 64.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 64.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 65.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 65.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 66.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 66.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 67.25,
+          "rot": 180.0,
+          "net": 1,
+          "size": "0.575"
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 67.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.75,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.25,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.75,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.25,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 29,
+          "size": "0.29"
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.75,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.25,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.75,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.25,
+          "y": 68.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.0,
+          "y": 66.0,
+          "rot": 180.0,
+          "net": 5,
+          "size": "3.35"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "U7",
+      "value": "PE42820",
+      "footprint": "PE42820:PE42820",
+      "x": 128.0,
+      "y": 58.0,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 127.15,
+          "y": 57.15,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 127.15,
+          "y": 58.85,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.85,
+          "y": 57.15,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.85,
+          "y": 58.85,
+          "rot": 0.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 59.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 59.25,
+          "rot": 0.0,
+          "net": 27,
+          "size": "0.575"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 58.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 58.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 57.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 57.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 56.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 125.6875,
+          "y": 56.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.25,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.75,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.25,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.75,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.25,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 15,
+          "size": "0.29"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.75,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.25,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.75,
+          "y": 55.6875,
+          "rot": 0.0,
+          "net": 16,
+          "size": "0.29"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 56.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 56.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 57.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 57.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 58.25,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 58.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 59.25,
+          "rot": 0.0,
+          "net": 28,
+          "size": "0.575"
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 130.3125,
+          "y": 59.75,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.75,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 129.25,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.75,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 128.25,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 29,
+          "size": "0.29"
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.75,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 127.25,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.75,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 126.25,
+          "y": 60.3125,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 128.0,
+          "y": 58.0,
+          "rot": 0.0,
+          "net": 5,
+          "size": "3.35"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "U8",
+      "value": "PE42820",
+      "footprint": "PE42820:PE42820",
+      "x": 134.0,
+      "y": 60.0,
+      "rotation": 180.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 133.15,
+          "y": 59.15,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 133.15,
+          "y": 60.85,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 134.85,
+          "y": 59.15,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "rect",
+          "x": 134.85,
+          "y": 60.85,
+          "rot": 180.0,
+          "net": -1,
+          "size": "1.35"
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 61.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 61.25,
+          "rot": 180.0,
+          "net": 67,
+          "size": "0.575"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 60.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 60.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 59.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 59.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 58.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.6875,
+          "y": 58.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.25,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.75,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 133.25,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 133.75,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 134.25,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 15,
+          "size": "0.29"
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 134.75,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.25,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.75,
+          "y": 57.6875,
+          "rot": 180.0,
+          "net": 16,
+          "size": "0.29"
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 58.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 58.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 59.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 59.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 60.25,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 60.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 61.25,
+          "rot": 180.0,
+          "net": 47,
+          "size": "0.575"
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.3125,
+          "y": 61.75,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.575"
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.75,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.25,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 134.75,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 134.25,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 68,
+          "size": "0.29"
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 133.75,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 133.25,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.75,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.25,
+          "y": 62.3125,
+          "rot": 180.0,
+          "net": 5,
+          "size": "0.29"
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 134.0,
+          "y": 60.0,
+          "rot": 180.0,
+          "net": 5,
+          "size": "3.35"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "FL1",
+      "value": "LFCN-490+",
+      "footprint": "Filter:Filter_Mini-Circuits_FV1206",
+      "x": 142.0,
+      "y": 43.5,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 140.375,
+          "y": 43.5,
+          "rot": 0.0,
+          "net": 28,
+          "size": "1.04"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 142.0,
+          "y": 44.4275,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.61"
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 142.0,
+          "y": 44.605,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.61"
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 143.625,
+          "y": 43.5,
+          "rot": 0.0,
+          "net": 33,
+          "size": "1.04"
+        },
+        {
+          "number": "4",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 142.0,
+          "y": 42.395,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.61"
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 142.0,
+          "y": 42.5725,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.61"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "J1",
+      "value": "92_N-50-0-6_111_NY",
+      "footprint": "92_N-50-0-6_111_NY:HUBER_SUHNER_92_N-50-0-6_111_NY",
+      "x": 183.93,
+      "y": 78.0,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 183.93,
+          "y": 60.269999999999996,
+          "rot": 180.0,
+          "net": 105,
+          "size": "1.46"
+        },
+        {
+          "number": "G1",
+          "type": "smd",
+          "shape": "custom",
+          "x": 176.33,
+          "y": 71.62,
+          "rot": 180.0,
+          "net": 5,
+          "size": "1"
+        },
+        {
+          "number": "G2",
+          "type": "smd",
+          "shape": "custom",
+          "x": 191.53,
+          "y": 71.62,
+          "rot": 180.0,
+          "net": 5,
+          "size": "1"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L1",
+      "value": "12nH",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 93.5,
+      "y": 48.2,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 93.015,
+          "y": 48.2,
+          "rot": 270.0,
+          "net": 7,
+          "size": "0.59"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 93.985,
+          "y": 48.2,
+          "rot": 270.0,
+          "net": 5,
+          "size": "0.59"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L2",
+      "value": "20nH",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 89.32,
+      "y": 53.92,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 88.835,
+          "y": 53.92,
+          "rot": 90.0,
+          "net": 9,
+          "size": "0.59"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 89.80499999999999,
+          "y": 53.92,
+          "rot": 90.0,
+          "net": 103,
+          "size": "0.59"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L3",
+      "value": "56nH",
+      "footprint": "SDR-lib:L_Wurth_WE-CAIR-4248",
+      "x": 100.6,
+      "y": 45.8,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 99.64999999999999,
+          "y": 45.8,
+          "rot": 0.0,
+          "net": 9,
+          "size": "0.64"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 101.55,
+          "y": 45.8,
+          "rot": 0.0,
+          "net": 65,
+          "size": "0.64"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L4",
+      "value": "10nH",
+      "footprint": "SDR-lib:L_Coilcraft_0807SQ",
+      "x": 105.0,
+      "y": 51.9575,
+      "rotation": -90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 104.2125,
+          "y": 51.9575,
+          "rot": -90.0,
+          "net": 65,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 105.7875,
+          "y": 51.9575,
+          "rot": -90.0,
+          "net": 86,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L5",
+      "value": "47nH",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 132.3,
+      "y": 101.0,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 131.815,
+          "y": 101.0,
+          "rot": 0.0,
+          "net": 50,
+          "size": "0.59"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 132.78500000000003,
+          "y": 101.0,
+          "rot": 0.0,
+          "net": 5,
+          "size": "0.59"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L6",
+      "value": "82nH",
+      "footprint": "SDR-lib:L_Wurth_WE-CAIR-4248",
+      "x": 148.0,
+      "y": 114.08,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 145.42,
+          "y": 114.08,
+          "rot": 0.0,
+          "net": 9,
+          "size": "2.62"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 150.58,
+          "y": 114.08,
+          "rot": 0.0,
+          "net": 35,
+          "size": "2.62"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L7",
+      "value": "56nH",
+      "footprint": "SDR-lib:L_Wurth_WE-CAIR-4248",
+      "x": 140.55,
+      "y": 110.8,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 137.97,
+          "y": 110.8,
+          "rot": 90.0,
+          "net": 35,
+          "size": "2.62"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 143.13000000000002,
+          "y": 110.8,
+          "rot": 90.0,
+          "net": 36,
+          "size": "2.62"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L8",
+      "value": "8.2nH",
+      "footprint": "SDR-lib:L_Coilcraft_0603DC",
+      "x": 140.55,
+      "y": 101.7,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 140.065,
+          "y": 101.7,
+          "rot": 180.0,
+          "net": 36,
+          "size": "0.59"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 141.03500000000003,
+          "y": 101.7,
+          "rot": 180.0,
+          "net": 26,
+          "size": "0.59"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L9",
+      "value": "20nH",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "x": 143.2,
+      "y": 99.2,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 142.71499999999997,
+          "y": 99.2,
+          "rot": 180.0,
+          "net": 26,
+          "size": "0.59"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 143.685,
+          "y": 99.2,
+          "rot": 180.0,
+          "net": 74,
+          "size": "0.59"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L10",
+      "value": "33nH",
+      "footprint": "SDR-lib:L_Wurth_WE-CAIR-4248",
+      "x": 140.55,
+      "y": 98.2,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 139.76250000000002,
+          "y": 98.2,
+          "rot": 90.0,
+          "net": 26,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 141.3375,
+          "y": 98.2,
+          "rot": 90.0,
+          "net": 74,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L11",
+      "value": "36nH",
+      "footprint": "Inductor_SMD:L_0603_1608Metric",
+      "x": 136.0,
+      "y": 53.5,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 135.2125,
+          "y": 53.5,
+          "rot": 180.0,
+          "net": 27,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 136.7875,
+          "y": 53.5,
+          "rot": 180.0,
+          "net": 46,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L12",
+      "value": "22nH",
+      "footprint": "Inductor_SMD:L_0603_1608Metric",
+      "x": 141.5,
+      "y": 54.3,
+      "rotation": 90.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 140.7125,
+          "y": 54.3,
+          "rot": 90.0,
+          "net": 46,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 142.2875,
+          "y": 54.3,
+          "rot": 90.0,
+          "net": 32,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": null
+    },
+    {
+      "ref": "L13",
+      "value": "24nH",
+      "footprint": "Inductor_SMD:L_0603_1608Metric",
+      "x": 147.5,
+      "y": 53.5,
+      "rotation": 0.0,
+      "layer": "F.Cu",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 146.7125,
+          "y": 53.5,
+          "rot": 0.0,
+          "net": 32,
+          "size": "0.875"
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 148.2875,
+          "y": 53.5,
+          "rot": 0.0,
+          "net": 33,
+          "size": "0.875"
+        }
+      ],
+      "nearest_gnd_via": null
+    }
+  ],
+  "net_names": {
+    "0": "RF_IN",
+    "1": "RF2",
+    "2": "Net-(R11-Pad2)",
+    "3": "RF_OUT",
+    "4": "Net-(U1-V_{EN1})",
+    "5": "GND",
+    "6": "Net-(JP1-B)",
+    "7": "Net-(C1-Pad2)",
+    "8": "+12V_PA",
+    "9": "+5V",
+    "10": "Net-(Q2-D)",
+    "11": "Net-(Q3-D)",
+    "12": "Net-(Q5-D)",
+    "13": "Net-(Q6-D)",
+    "14": "PA_UHF_IN",
+    "15": "BAND_SEL",
+    "16": "+3V3",
+    "17": "PA_VHF_IN",
+    "18": "Net-(U5-RFC)",
+    "19": "Net-(C37-Pad1)",
+    "20": "RF_IN_ATT",
+    "21": "/RFIC/rf",
+    "22": "Net-(C36-Pad2)",
+    "23": "PA_TEMP_UHF",
+    "24": "Net-(U9-AIN2)",
+    "25": "Net-(C35-Pad1)",
+    "26": "Net-(C24-Pad2)",
+    "27": "VHF",
+    "28": "UHF",
+    "29": "RFC",
+    "30": "Net-(U10-P{slash}S)",
+    "31": "Net-(U9-AIN1)",
+    "32": "Net-(C31-Pad2)",
+    "33": "VHF{slash}UHF-OUT",
+    "34": "PA_EN_VHF",
+    "35": "Net-(L6-Pad2)",
+    "36": "Net-(C20-Pad2)",
+    "37": "I2S_DIN",
+    "38": "Net-(U12-I_IN)",
+    "39": "Net-(Q1-D)",
+    "40": "Net-(U10-C1)",
+    "41": "ATT_DATA",
+    "42": "ATT_CLK",
+    "43": "ATT_LE2",
+    "44": "Net-(U10-PUP_{1})",
+    "45": "/Attunators/att-rf",
+    "46": "Net-(C29-Pad2)",
+    "47": "PA_UHF_OUT",
+    "48": "VR_DIG",
+    "49": "VR_ANA1",
+    "50": "Net-(C15-Pad2)",
+    "51": "I2C_SDA",
+    "52": "I2C_SCL",
+    "53": "Net-(C41-Pad2)",
+    "54": "Net-(D2-A)",
+    "55": "Net-(U1-V_{EN2})",
+    "56": "Net-(U2-V_{EN1})",
+    "57": "VR_ANA2",
+    "58": "Net-(D1-K)",
+    "59": "/SWR voltage reader/Forward DC",
+    "60": "Net-(Q4-D)",
+    "61": "+1V8",
+    "62": "Net-(C3-Pad2)",
+    "63": "Net-(U12-MISO)",
+    "64": "SPI_MISO",
+    "65": "Net-(C6-Pad2)",
+    "66": "PA_EN",
+    "67": "PA_VHF_OUT",
+    "68": "RF1",
+    "69": "I2S_BCLK",
+    "70": "Net-(U12-CLK_OUT)",
+    "71": "Net-(C17-Pad2)",
+    "72": "Net-(U2-VCC_{1})",
+    "73": "Net-(U2-V_{EN2})",
+    "74": "Net-(C26-Pad2)",
+    "75": "Reverse_vswr",
+    "76": "Net-(C40-Pad2)",
+    "77": "Net-(D1-A)",
+    "78": "TCXO_CLK",
+    "79": "Net-(C35-Pad2)",
+    "80": "Net-(L14-Pad2)",
+    "81": "Net-(U11-PUP_{1})",
+    "82": "VR_PA",
+    "83": "Net-(U12-VBAT1)",
+    "84": "unconnected-(C36-Pad1)",
+    "85": "TR_SW",
+    "86": "Net-(C10-Pad2)",
+    "87": "Net-(U12-RF_ON)",
+    "88": "Forward_vswr",
+    "89": "unconnected-(U12-XTA-Pad6)",
+    "90": "RESET",
+    "91": "unconnected-(U12-CLK_IN-Pad11)",
+    "92": "unconnected-(U12-Q_IN-Pad12)",
+    "93": "unconnected-(U12-Q_OUT-Pad14)",
+    "94": "Net-(U12-I_OUT)",
+    "95": "Net-(U12-SCK)",
+    "96": "Net-(U12-MOSI)",
+    "97": "NSS",
+    "98": "DIO0",
+    "99": "RFIC_IRQ_N",
+    "100": "Net-(U12-DIO2)",
+    "101": "PTT",
+    "102": "SPI_SCK",
+    "103": "Net-(U1-VCC_{1})",
+    "104": "Net-(D2-K)",
+    "105": "RF-antenna",
+    "106": "Net-(U11-P{slash}S)",
+    "107": "SPI_MOSI",
+    "108": "/SWR voltage reader/reverse DC",
+    "109": "unconnected-(U3-NC-Pad5)",
+    "110": "PA_TEMP_VHF",
+    "111": "I2S_DOUT",
+    "112": "Net-(U11-C1)",
+    "113": "ATT_LE1",
+    "114": "I2S_LRCLK",
+    "115": "SPI_CLK",
+    "116": "SPI_CS_ADC_N",
+    "117": "VCTCXO_TUNE",
+    "118": "PPS_REF",
+    "119": "unconnected-(J2-PadA31)",
+    "120": "unconnected-(J2-PadA32)",
+    "121": "SPI_CS_N",
+    "122": "ATT_LE",
+    "123": "RFIC_RESET_N",
+    "124": "unconnected-(J2-PadB20)",
+    "125": "unconnected-(J2-PadB22)",
+    "126": "unconnected-(J2-PadB26)",
+    "127": "unconnected-(J2-PadB27)",
+    "128": "unconnected-(J2-PadB28)",
+    "129": "unconnected-(J2-PadB29)",
+    "130": "unconnected-(J2-PadB30)",
+    "131": "ANT_SW",
+    "132": "MOD_PRESENT",
+    "133": "MOD_ID0",
+    "134": "MOD_ID1",
+    "135": "unconnected-(J2-PadC13)",
+    "136": "unconnected-(J2-PadC14)",
+    "137": "unconnected-(J2-PadC15)",
+    "138": "unconnected-(J2-PadC16)",
+    "139": "unconnected-(J2-PadC17)",
+    "140": "unconnected-(J2-PadC18)",
+    "141": "Net-(J2-PadC19)",
+    "142": "unconnected-(J2-PadC31)",
+    "143": "unconnected-(J2-PadC32)"
+  },
+  "routes": {
+    "segments": [],
+    "vias": [],
+    "total_length_mm": 0,
+    "n_segments": 0,
+    "n_vias": 0
+  },
+  "routed": false,
+  "n_footprints_total": 181,
+  "n_rf_parts": 21,
+  "note": "Target unrouted; excluded from training"
+}

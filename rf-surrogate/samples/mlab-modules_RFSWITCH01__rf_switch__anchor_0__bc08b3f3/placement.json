@@ -1,0 +1,14 @@
+{
+  "family": {
+    "repo": "mlab-modules/RFSWITCH01",
+    "chain": "rf_switch",
+    "generator": "anchor",
+    "tag": "anchor_0"
+  },
+  "moves_mm_deg": {},
+  "license": "GPL-3.0",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb",
+  "drc_baseline": 64,
+  "drc_baseline_msg": "violations=64"
+}

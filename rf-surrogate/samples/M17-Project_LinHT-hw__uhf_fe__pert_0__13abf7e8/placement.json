@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "M17-Project/LinHT-hw",
+    "chain": "uhf_fe",
+    "generator": "pert",
+    "tag": "pert_0"
+  },
+  "moves_mm_deg": {
+    "R45": {
+      "dx": 0.03797620914090073,
+      "dy": -0.07591354574604826,
+      "drot": -3.3494238082757577
+    },
+    "C19": {
+      "dx": -0.06282599173702579,
+      "dy": 0.11473863392296196,
+      "drot": 2.7206974959566406
+    },
+    "C43": {
+      "dx": 0.04714943560310562,
+      "dy": -0.11404978998277558,
+      "drot": 1.6199908093727764
+    }
+  },
+  "license": "Other",
+  "band": "UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+  "drc_baseline": 609,
+  "drc_baseline_msg": "violations=609"
+}

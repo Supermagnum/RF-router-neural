@@ -1,0 +1,9 @@
+{
+  "id": "mangobanaani_cirradio__uhf_fe__rule_0__6b063d88",
+  "drc_ok": true,
+  "drc_msg": "violations=1326 baseline=1325 slack=66",
+  "repo": "mangobanaani/cirradio",
+  "chain": "uhf_fe",
+  "generator": "rule",
+  "tag": "rule_0"
+}

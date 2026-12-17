@@ -1,0 +1,9 @@
+{
+  "id": "do1xx_sawfilter-mini-open__saw__bad_0__7180e2aa",
+  "drc_ok": false,
+  "drc_msg": "violations=40 baseline=13 slack=0",
+  "repo": "do1xx/sawfilter-mini-open",
+  "chain": "saw",
+  "generator": "bad",
+  "tag": "bad_0"
+}

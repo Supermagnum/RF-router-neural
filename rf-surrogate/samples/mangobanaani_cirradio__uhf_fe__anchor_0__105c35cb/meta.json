@@ -1,0 +1,9 @@
+{
+  "id": "mangobanaani_cirradio__uhf_fe__anchor_0__105c35cb",
+  "drc_ok": true,
+  "drc_msg": "violations=1325 baseline=1325 slack=66",
+  "repo": "mangobanaani/cirradio",
+  "chain": "uhf_fe",
+  "generator": "anchor",
+  "tag": "anchor_0"
+}

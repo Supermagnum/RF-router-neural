@@ -1,0 +1,9 @@
+{
+  "id": "simonyiszk_70cm_preamp__uhf_lna__bad_0__e129a740",
+  "drc_ok": false,
+  "drc_msg": "violations=46 baseline=43 slack=0",
+  "repo": "simonyiszk/70cm_preamp",
+  "chain": "uhf_lna",
+  "generator": "bad",
+  "tag": "bad_0"
+}

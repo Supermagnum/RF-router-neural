@@ -1,0 +1,24 @@
+{
+  "repo": "meshsat/meshsat-fieldkit",
+  "chain_id": "rfjunction",
+  "band": "VHF+UHF",
+  "license": "CERN-OHL-S-2.0",
+  "board_path": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+  "kicad_version": "20241229",
+  "stackup_thickness_mm": 2.0,
+  "ordered_refs": [],
+  "parts": [],
+  "net_names": {
+    "0": ""
+  },
+  "routes": {
+    "segments": [],
+    "vias": [],
+    "total_length_mm": 0,
+    "n_segments": 0,
+    "n_vias": 0
+  },
+  "routed": false,
+  "n_footprints_total": 6,
+  "n_rf_parts": 0
+}

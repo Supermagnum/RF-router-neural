@@ -1,0 +1,9 @@
+{
+  "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__rule_1__5d343924",
+  "drc_ok": false,
+  "drc_msg": "violations=27 baseline=19 slack=2",
+  "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+  "chain": "lna",
+  "generator": "rule",
+  "tag": "rule_1"
+}

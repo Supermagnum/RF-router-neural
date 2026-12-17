@@ -1,0 +1,9 @@
+{
+  "id": "zeroerrata_wideband-lna-433__lna_433__pert_1__a30f9e43",
+  "drc_ok": true,
+  "drc_msg": "violations=65 baseline=64 slack=3",
+  "repo": "zeroerrata/wideband-lna-433",
+  "chain": "lna_433",
+  "generator": "pert",
+  "tag": "pert_1"
+}

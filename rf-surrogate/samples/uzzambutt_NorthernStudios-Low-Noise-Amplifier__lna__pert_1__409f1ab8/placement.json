@@ -1,0 +1,30 @@
+{
+  "family": {
+    "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+    "chain": "lna",
+    "generator": "pert",
+    "tag": "pert_1"
+  },
+  "moves_mm_deg": {
+    "C7": {
+      "dx": -0.12901079381410752,
+      "dy": 0.028364505077100255,
+      "drot": 2.1346053000802687
+    },
+    "C1": {
+      "dx": 0.03802840090485358,
+      "dy": 0.02402433761246127,
+      "drot": -1.600382467522806
+    },
+    "C3": {
+      "dx": -0.048127133062027205,
+      "dy": 0.012193237722984774,
+      "drot": 3.057796046240794
+    }
+  },
+  "license": "MIT",
+  "band": "VHF+UHF",
+  "source_pcb": "/home/haaken/RF-router-neural/rf-surrogate/refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+  "drc_baseline": 19,
+  "drc_baseline_msg": "violations=19"
+}

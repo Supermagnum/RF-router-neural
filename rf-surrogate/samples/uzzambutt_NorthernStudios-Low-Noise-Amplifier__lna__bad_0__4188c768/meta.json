@@ -1,0 +1,9 @@
+{
+  "id": "uzzambutt_NorthernStudios-Low-Noise-Amplifier__lna__bad_0__4188c768",
+  "drc_ok": false,
+  "drc_msg": "violations=31 baseline=19 slack=0",
+  "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+  "chain": "lna",
+  "generator": "bad",
+  "tag": "bad_0"
+}

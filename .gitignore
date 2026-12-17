@@ -1,0 +1,42 @@
+# Virtualenvs
+.venv/
+**/krt-venv/
+venv/
+.env
+.env.*
+
+# Python caches / build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Read-only local clones (multi-GB); see rf-surrogate/reference/SOURCES.md
+rf-surrogate/refs/
+
+# Nested routing-tool checkout (clone separately)
+rf-surrogate/tools/KiCadRoutingTools/
+
+# Autoroute intermediate dumps
+**/*.autoroute/
+**/*.autoroute
+
+# Large / scratch noise
+*.log
+*.tmp
+.cache/

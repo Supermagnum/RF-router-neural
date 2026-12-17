@@ -1,0 +1,9 @@
+{
+  "id": "mlab-modules_RFSWITCH01__rf_switch__pert_0__85b443b5",
+  "drc_ok": true,
+  "drc_msg": "violations=66 baseline=64 slack=3",
+  "repo": "mlab-modules/RFSWITCH01",
+  "chain": "rf_switch",
+  "generator": "pert",
+  "tag": "pert_0"
+}
