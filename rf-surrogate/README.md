@@ -2,12 +2,48 @@
 
 Writable ML / RF cascade workspace for the SDR-repeater target board. This tree builds a placement/routing surrogate from open example boards, cascades vendor S-parameters for the target RF front-end, and routes **only** the local copy under `target/`.
 
+## Table of contents
+
+- [Hard rules](#hard-rules)
+- [Training / example boards](#training--example-boards)
+- [Layout](#layout)
+- [Setup (`.venv`)](#setup-venv)
+- [Current data status](#current-data-status)
+- [Cascade](#cascade)
+- [Target routing](#target-routing)
+- [What is not in this repo](#what-is-not-in-this-repo)
+
 ## Hard rules
 
 1. **Writable root is this directory** (`rf-surrogate/`). All generated boards, labels, models, and route outputs belong here.
 2. **Read-only upstreams:** do not edit, commit, or push into `/home/haaken/SDR-repeater` or any clone under `refs/`. Treat every `refs/*` working tree as read-only GitHub material.
 3. **Target-only routing / RF re-place:** the only board that may be routed or RF-re-placed is `target/sdr-repeater.kicad_pcb`. Results go under `target/out/` only. See `ROUTE_TARGET_ONLY.md`.
 4. **SDR-repeater excluded from training:** `PCB/sdr-repeater/` (and the local `target/` copy) is never used as a training or validation sample. Example boards under `refs/` feed `samples/`; the target is inference-only.
+
+## Training / example boards
+
+Full inventory, pins, and licenses live in [`reference/SOURCES.md`](reference/SOURCES.md) (source of truth). Summary:
+
+- **Clones** of example GitHub repos live under `refs/` (read-only). Do not modify them in place; generate samples into `samples/` instead.
+- **Target only:** `PCB/sdr-repeater/` from [SDR-repeater](https://github.com/Supermagnum/SDR-repeater) @ `7e73d47` is copied to `target/` for inference / routing. It is **excluded** from training and validation.
+- **Primary usable sources** (placement or routed RF front-ends; see SOURCES for status notes):
+
+| Repo | Pin / tag | License | Bands / RF role | Status |
+|------|-----------|---------|-----------------|--------|
+| [M17-Project/LinHT-hw](https://github.com/M17-Project/LinHT-hw) | **revD** (`11c6d9c`) | Other (project) | UHF handheld FE (PA, LPF, T/R) | usable (placement; copper sparse) |
+| [countclankula/trx_2m_revA](https://github.com/countclankula/trx_2m_revA) | `501bcd5` | NOASSERTION | VHF 2 m TX/RX | usable (placement) |
+| [uzzambutt/NorthernStudios-Low-Noise-Amplifier](https://github.com/uzzambutt/NorthernStudios-Low-Noise-Amplifier) | `dfc159d` | MIT | VHF/UHF LNA | usable (placement) |
+| [simonyiszk/70cm_preamp](https://github.com/simonyiszk/70cm_preamp) | `4f4bbc9` | NOASSERTION | UHF 70 cm LNA | usable (routed) |
+| [mangobanaani/cirradio](https://github.com/mangobanaani/cirradio) | `882a65a` | MIT | UHF LoRa FE | usable (routed) |
+| [mlab-modules/RFSWITCH01](https://github.com/mlab-modules/RFSWITCH01) | `d659af9` | GPL-3.0 | UHF RF switch / FE | usable (routed) |
+| [zeroerrata/wideband-lna-433](https://github.com/zeroerrata/wideband-lna-433) | `acbcf42` | CERN-OHL-P-2.0 | UHF 433 LNA + SAW | usable (placement) |
+| [do1xx/sawfilter-mini-open](https://github.com/do1xx/sawfilter-mini-open) | `8039068` | Other | UHF SAW filter | usable (small) |
+| [Zachnad0/KICAD_VHF-FM-2m-TxRx-STM32](https://github.com/Zachnad0/KICAD_VHF-FM-2m-TxRx-STM32) | `9214134` | MIT | VHF 2 m LNA/BPF | usable (placement) |
+| [WA1CYB/SDR_Gen2](https://github.com/WA1CYB/SDR_Gen2) | `a425e88` | MIT | VHF SDR / LPF | usable (placement) |
+| [rigplane/rig-iq](https://github.com/rigplane/rig-iq) | `4e246ca` | CERN-OHL-S-2.0 | VHF+UHF FE | usable (lite/rev07) |
+| [meshsat/meshsat-fieldkit](https://github.com/meshsat/meshsat-fieldkit) | `cacc42e` | CERN-OHL-S-2.0 | VHF+UHF (`pcb-e2-rfjunction`) | usable (select RF boards) |
+
+Additional repos marked **train-local only** or **skip** in `reference/SOURCES.md` are not primary training boards. Local clone path pattern: `refs/<owner>__<repo>/` at the pinned commits above.
 
 ## Layout
 
