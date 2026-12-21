@@ -69,7 +69,7 @@ source .venv/bin/activate
 pip install -r requirements.lock
 ```
 
-Optional routing tools: clone [KiCadRoutingTools](https://github.com/drandyhaas/KiCadRoutingTools) into `rf-surrogate/tools/KiCadRoutingTools` (ignored by git; use a dedicated venv such as `rf-surrogate/tools/krt-venv` if needed). The wrapper `rf-surrogate/tools/target_route.py` prefers that interpreter when present.
+
 
 ## Current data status
 
