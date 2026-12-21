@@ -92,6 +92,14 @@ python tools/target_route.py
 
 Never run routers against boards under `rf-surrogate/refs/` or the upstream SDR-repeater checkout.
 
+## v22 final gates
+
+Direct dB gates use shuffled GroupKFold by board and a board bootstrap for spread. Complex dS11 is excluded from the gates and the FLAT check. Rows with |S11| > 1 are kept and flagged as mesh artefacts.
+
+On the final set of 5285 complete samples, every point MAE is under its gate. Known weak spots: dS11_870 MAE 0.0375 is under the gate 0.0464, but MAE plus bootstrap std 0.0482 is above the gate. dS21_1296 MAE 0.2238 is under the gate 0.2534, but MAE plus bootstrap std 0.2662 is above the gate. See `rf-surrogate/out/v22_final/REPORT.md`.
+
+Dataset: [https://huggingface.co/datasets/Supermag/rf-surrogate-openems](https://huggingface.co/datasets/Supermag/rf-surrogate-openems)
+
 ## What is not in this repo
 
 - `rf-surrogate/refs/` example clones (multi-GB; see [`rf-surrogate/reference/SOURCES.md`](rf-surrogate/reference/SOURCES.md) for pins)
