@@ -485,6 +485,16 @@ The SDR-repeater target board is not in this dataset. Boards whose license does 
 
 Split by `source_board` / `split_group`. Do not put samples from the same source board in both train and test. The parquet fold column is one such grouping. Random row splits leak board identity.
 
+## Known limitations
+
+1296 MHz is the weakest band. Only boards that cover 1296 MHz contribute rows (3475 of 5269 scored rows), and few source boards are L-band. dS21_1296 has an average error under its gate, but the board-to-board spread is large, so the score is less reliable on a new board. LightGBM dS21_1296 MAE is 0.2238, gate 0.2534, bootstrap std 0.0424. The MLP dS21_1296 MAE is 0.2344, gate 0.2534, bootstrap std 0.0362. LightGBM dS11_1296 MAE is 0.0330, gate 0.0476, bootstrap std 0.0037. The MLP dS11_1296 MAE is 0.0383, gate 0.0476, bootstrap std 0.0032.
+
+dS11_870 sits close to its gate, with a noise-level margin. LightGBM MAE is 0.0375, gate 0.0464, bootstrap std 0.0107. The MLP MAE is 0.0455, gate 0.0464, bootstrap std 0.0100.
+
+Rows with |S11| > 1 are mesh artefacts. They are flagged and kept.
+
+Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
+
 ## Known limits
 
 - Source set is the original 15 training boards plus 16 later accepted boards, plus synthetic gen-v2.2 topologies.

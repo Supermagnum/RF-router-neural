@@ -9,3 +9,13 @@ Full project documentation (hard rules, training boards, layout, setup, cascade,
 Direct dB gates use shuffled GroupKFold by board and a board bootstrap for spread. Complex dS11 is excluded from the gates and the FLAT check. Rows with |S11| > 1 are kept and flagged as mesh artefacts.
 
 Known weak spots on the 5285-sample final set: dS11_870 MAE 0.0375 is under the gate 0.0464, but MAE plus bootstrap std 0.0482 is above the gate. dS21_1296 MAE 0.2238 is under the gate 0.2534, but MAE plus bootstrap std 0.2662 is above the gate. The other six targets pass both the point gate and MAE plus std.
+
+## Known limitations
+
+1296 MHz is the weakest band. Only boards that cover 1296 MHz contribute rows (3475 of 5269 scored rows), and few source boards are L-band. dS21_1296 has an average error under its gate, but the board-to-board spread is large, so the score is less reliable on a new board. LightGBM dS21_1296 MAE is 0.2238, gate 0.2534, bootstrap std 0.0424. The MLP dS21_1296 MAE is 0.2344, gate 0.2534, bootstrap std 0.0362.
+
+dS11_870 sits close to its gate, with a noise-level margin. LightGBM MAE is 0.0375, gate 0.0464, bootstrap std 0.0107. The MLP MAE is 0.0455, gate 0.0464, bootstrap std 0.0100.
+
+Rows with |S11| > 1 are mesh artefacts. They are flagged and kept.
+
+Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
