@@ -11,6 +11,7 @@ Writable ML / RF cascade workspace for the SDR-repeater target board. This tree 
 - [Current data status](#current-data-status)
 - [Cascade](#cascade)
 - [Target routing](#target-routing)
+- [Known limitations](#known-limitations)
 - [What is not in this repo](#what-is-not-in-this-repo)
 
 
@@ -99,6 +100,28 @@ Direct dB gates use shuffled GroupKFold by board and a board bootstrap for sprea
 On the final set of 5285 complete samples, every point MAE is under its gate. Known weak spots: dS11_870 MAE 0.0375 is under the gate 0.0464, but MAE plus bootstrap std 0.0482 is above the gate. dS21_1296 MAE 0.2238 is under the gate 0.2534, but MAE plus bootstrap std 0.2662 is above the gate. See `rf-surrogate/out/v22_final/REPORT.md`.
 
 Dataset: [https://huggingface.co/datasets/Supermag/rf-surrogate-openems](https://huggingface.co/datasets/Supermag/rf-surrogate-openems)
+
+## Known limitations
+
+1296 MHz is the weakest band. Only boards that cover 1296 MHz contribute rows (3475 of 5269 scored rows), and few source boards are L-band. dS21_1296 has an average error under its gate, but the board-to-board spread is large, so the score is less reliable on a new board.
+
+| Model | Target | MAE | Gate | Bootstrap std |
+|---|---|---:|---:|---:|
+| LightGBM | dS21_1296 | 0.2238 | 0.2534 | 0.0424 |
+| MLP | dS21_1296 | 0.2344 | 0.2534 | 0.0362 |
+| LightGBM | dS11_1296 | 0.0330 | 0.0476 | 0.0037 |
+| MLP | dS11_1296 | 0.0383 | 0.0476 | 0.0032 |
+
+dS11_870 sits close to its gate, with a noise-level margin.
+
+| Model | MAE | Gate | Bootstrap std |
+|---|---:|---:|---:|
+| LightGBM | 0.0375 | 0.0464 | 0.0107 |
+| MLP | 0.0455 | 0.0464 | 0.0100 |
+
+Rows with |S11| > 1 are mesh artefacts. They are flagged and kept.
+
+Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
 
 ## What is not in this repo
 
