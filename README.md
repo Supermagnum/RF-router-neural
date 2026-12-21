@@ -4,7 +4,7 @@ Writable ML / RF cascade workspace for the SDR-repeater target board. This tree 
 
 ## Table of contents
 
-- [Hard rules](#hard-rules)
+
 - [Training / example boards](#training--example-boards)
 - [Layout](#layout)
 - [Setup (`.venv`)](#setup-venv)
@@ -13,12 +13,6 @@ Writable ML / RF cascade workspace for the SDR-repeater target board. This tree 
 - [Target routing](#target-routing)
 - [What is not in this repo](#what-is-not-in-this-repo)
 
-## Hard rules
-
-1. **Writable root is `rf-surrogate/`**. All generated boards, labels, models, and route outputs belong there.
-2. **Read-only upstreams:** do not edit, commit, or push into `/home/haaken/SDR-repeater` or any clone under `rf-surrogate/refs/`. Treat every `rf-surrogate/refs/*` working tree as read-only GitHub material.
-3. **Target-only routing / RF re-place:** the only board that may be routed or RF-re-placed is `rf-surrogate/target/sdr-repeater.kicad_pcb`. Results go under `rf-surrogate/target/out/` only. See [`rf-surrogate/ROUTE_TARGET_ONLY.md`](rf-surrogate/ROUTE_TARGET_ONLY.md).
-4. **SDR-repeater excluded from training:** `PCB/sdr-repeater/` (and the local `rf-surrogate/target/` copy) is never used as a training or validation sample. Example boards under `rf-surrogate/refs/` feed `rf-surrogate/samples/`; the target is inference-only.
 
 ## Training / example boards
 
