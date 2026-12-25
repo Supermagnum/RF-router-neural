@@ -21,3 +21,4 @@
 3. Originals under `refs/` must **never** be modified. Treat every `refs/*` working tree as read-only.
 4. If a clean board file is needed, extract via `git show <commit>:path` into a **new** path under `rf-surrogate/` (e.g. `reference/clean_boards/`). Never `git checkout` / `git restore` into `refs/`.
 5. Upstream GitHub clones (`/home/haaken/SDR-repeater`, `rf-surrogate/refs/*`) are read-only: no edits, commits, pushes, or writes into their working trees.
+6. Run DRC / open boards **only** on copies under `rf-surrogate/` (e.g. `target/out/`, `samples/`); never open or DRC boards inside `refs/`.

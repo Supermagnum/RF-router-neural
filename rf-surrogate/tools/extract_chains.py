@@ -218,6 +218,46 @@ EXAMPLES = [
         "license": "CERN-OHL-S-2.0",
         "ordered": None,
     },
+    {
+        "repo": "Isno-Open/OpenSuperRF",
+        "rel": "Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+        "chain": "uhf_super",
+        "band": "UHF",
+        "license": "CERN-OHL-S-2.0",
+        "ordered": None,
+    },
+    {
+        "repo": "wa1hco/Synthesizer-VHF",
+        "rel": "wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+        "chain": "vhf_synth",
+        "band": "VHF",
+        "license": "GPL-3.0",
+        "ordered": None,
+    },
+    {
+        "repo": "maelh/radio-frequency-prototype-boards",
+        "rel": "maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb",
+        "chain": "rf_proto",
+        "band": "VHF+UHF",
+        "license": "BSD-3-Clause",
+        "ordered": None,
+    },
+    {
+        "repo": "tejeez/rf-frontends",
+        "rel": "tejeez__rf-frontends/70cm_2W_PA/70cm_pa.kicad_pcb",
+        "chain": "uhf_pa",
+        "band": "UHF",
+        "license": "MIT",
+        "ordered": None,
+    },
+    {
+        "repo": "oresat/oresat-c3-rf",
+        "rel": "oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+        "chain": "uhf_pa",
+        "band": "UHF",
+        "license": "MIT",
+        "ordered": None,
+    },
 ]
 
 

@@ -445,6 +445,9 @@ Check frequencies:
 - `samples/<sample_id>/labels_openems_embed_v22.json`
 - `samples/<sample_id>/features.json`
 - `samples/<sample_id>/geometry_hash.json`
+- `samples/<sample_id>/routes.json` RF copper used for the simulation: traces/segments, vias, and copper zones when the generator stored them
+- `samples/<sample_id>/placement.json` RF-path component placement, pad positions, `moves_mm_deg`, and `route_recipe`. Each placed part stores `value`, `kind`, `type`, board place, and orientation when those fields exist. `board_components` is the board BOM, kept separate from the ideal cascade parts.
+- `samples/<sample_id>/components.json` ideal parts used to build `chain_embed.s2p.gz`, in cascade order
 - `samples/<sample_id>/em_v22/*.s2p.gz` chain, copper, and stage Touchstone files
 - `samples/<sample_id>/em_v22/*_meta.json` port-to-pad maps and reference planes
 - `samples/<sample_id>/em_v22/provenance.json`
@@ -453,11 +456,15 @@ Check frequencies:
 - `sources.json` source boards, URLs, commits, licenses, KiCad versions, attribution
 - `fails/cascade_fails.json` cascade failures kept out of the training table
 
-Raw `.kicad_pcb` files, `refs/` clones, FDTD workspaces, trained model weights, and the SDR-repeater target are not included.
+Raw `.kicad_pcb` files, `refs/` clones, FDTD workspaces, and the SDR-repeater target are not included. Trained model files may be stored under `models/`.
+
+## Generator records
+
+Newly generated samples write copper traces, copper zones, component values, component orientation, and component placing. The completed samples in this snapshot were produced by earlier generator versions. Those older gen-v2.1 boards had toplevel zones stripped, and the v2.2 labeler simulated `routes.json` traces only. Existing completed labels and Touchstone files were not regenerated. Placement records on the snapshot samples were recovered from local KiCad files after labeling. gen-v2.2 samples already in this snapshot have no placed parts because that generator wrote synthetic copper only.
 
 ## Features and targets
 
-Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms.
+Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms. Additional `feat_comp_*` columns encode board component counts by kind, RF-path part values, placement and orientation summaries, and missingness flags. S-parameter labels are targets, not input features.
 
 Targets are openEMS embed results:
 
@@ -692,7 +699,7 @@ def stage_snapshot() -> dict:
     return summary
 
 
-def ensure_private_repo(repo_id: str, token: str) -> dict:
+def ensure_public_repo(repo_id: str, token: str) -> dict:
     from huggingface_hub import HfApi
 
     api = HfApi(token=token)
@@ -701,10 +708,12 @@ def ensure_private_repo(repo_id: str, token: str) -> dict:
     except Exception as exc:
         raise SystemExit(f"dataset repo {repo_id} is not reachable; refusing to create a new repo: {exc}") from exc
     private = bool(getattr(info, "private", False))
-    if not private:
-        api.update_repo_settings(repo_id=repo_id, repo_type="dataset", private=True)
+    if private:
+        api.update_repo_settings(repo_id=repo_id, repo_type="dataset", private=False)
         info = api.repo_info(repo_id=repo_id, repo_type="dataset")
         private = bool(getattr(info, "private", False))
+    if private:
+        raise SystemExit(f"dataset repo {repo_id} is still private")
     return {"repo_id": repo_id, "private": private, "sha": getattr(info, "sha", None)}
 
 
@@ -758,14 +767,15 @@ def main() -> None:
     os.environ["HF_TOKEN"] = token
 
     if args.upload:
-        repo = ensure_private_repo(args.repo_id, token)
+        repo = ensure_public_repo(args.repo_id, token)
         print(json.dumps({"repo": repo}, indent=2))
-        if not repo["private"]:
-            raise SystemExit("repo is not private")
+        if repo["private"]:
+            raise SystemExit("repo is private")
         up = upload_stage(args.repo_id, token, summary["n_staged"])
         print(json.dumps({"upload": up}, indent=2))
-        if not up["private"]:
-            raise SystemExit("repo became non-private")
+        if up["private"]:
+            ensure_public_repo(args.repo_id, token)
+            raise SystemExit("repo became private; visibility was restored to public")
     if args.verify:
         ver = verify_parquet(args.repo_id, token)
         print(json.dumps({"verify": ver}, indent=2))
