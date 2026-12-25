@@ -4,6 +4,16 @@ Writable ML / RF cascade workspace for the SDR-repeater target board.
 
 Full project documentation (hard rules, training boards, layout, setup, cascade, and target routing) lives in the [repository root README](../README.md).
 
+## Sample generator records
+
+`gen/generate.py`, `gen/generate_v2.py`, and `gen/generate_v22.py` write new samples under `samples/` only. Each newly generated sample stores:
+
+- copper traces in `routes.json` (`segments` and `traces`)
+- copper zones in `routes.json` (`zones`), restored from the source board when the generator still strips traces for the synthetic RF path
+- placed components in `placement.json`, including board place, orientation, value, and kind
+
+`gen/generate_v22.py` writes synthetic topology parts and a ground zone because those samples have no source PCB. Completed samples already in the training tree keep their original labels and Touchstone files. Older completed samples were labeled from stripped copper, so they do not gain simulated zones without a new simulation.
+
 ## v22 final gates
 
 Direct dB gates use shuffled GroupKFold by board and a board bootstrap for spread. Complex dS11 is excluded from the gates and the FLAT check. Rows with |S11| > 1 are kept and flagged as mesh artefacts.

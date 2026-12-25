@@ -54,7 +54,7 @@ Additional repos marked **train-local only** or **skip** in `rf-surrogate/refere
 | `rf-surrogate/train/out/` | Fitted models and reports. |
 | `rf-surrogate/models/` | Vendor Touchstone S-parameter assets (project data). |
 | `rf-surrogate/models.py` / `rf-surrogate/cascade.py` | Load S-params and cascade TX/RX paths. |
-| `rf-surrogate/gen/` | Sample generation from reference chains. |
+| `rf-surrogate/gen/` | Sample generation from reference chains. New samples write copper traces, copper zones, and placed component value, orientation, and placing. |
 | `rf-surrogate/tools/` | Feature extractors, proxy labeling, target route wrapper. |
 | `rf-surrogate/netlist/` | Exported netlist used by the cascade (not written into SDR-repeater). |
 | `rf-surrogate/out/` | Cascade sweep outputs (`cascade_sparams.*`). |

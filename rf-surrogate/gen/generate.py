@@ -7,12 +7,20 @@ import math
 import random
 import re
 import subprocess
+import sys
 import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLES = ROOT / "samples"
 REF_CHAINS = ROOT / "reference" / "chains"
+
+if str(ROOT / "gen") not in sys.path:
+    sys.path.insert(0, str(ROOT / "gen"))
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+
+from geometry_records import enrich_generated_sample  # noqa: E402
 
 # Top-level copper primitives left behind after footprint moves fail modern DRC.
 # Placement candidates keep routes.json from the chain; board copper is stripped.
@@ -153,8 +161,11 @@ def _mutate_pcb_text(text: str, moves: dict[str, tuple[float, float, float]]) ->
             m = pat2.search(text)
         if not m:
             continue
-        # walk back to nearest "(footprint "
+        # walk back to nearest footprint or legacy module block
         start = text.rfind("(footprint ", 0, m.start())
+        start_mod = text.rfind("(module ", 0, m.start())
+        if start_mod > start:
+            start = start_mod
         if start < 0:
             continue
         # find matching close — naive paren depth from start
@@ -319,11 +330,13 @@ def generate_from_chain(
             "drc_baseline_msg": baseline_msg,
         }
         (sdir / "placement.json").write_text(json.dumps(placement, indent=2))
-        # routes copied empty or from chain snapshot
-        (sdir / "routes.json").write_text(json.dumps(chain.get("routes", {}), indent=2))
+        # Keep chain traces, then enrich with zones and placed-part records.
+        routes = dict(chain.get("routes") or {})
+        (sdir / "routes.json").write_text(json.dumps(routes, indent=2))
         # Modest slack for DRC noise; bad_* variants stay strict (no slack)
         slack = 0 if tag.startswith("bad_") else max(2, int(0.05 * (baseline_n or 0)))
         ok, msg = _drc_ok(pcb_out, baseline=baseline_n, slack=slack)
+        enrich_generated_sample(sdir, source_pcb=pcb_src, restore_zones=True)
         meta = {"id": sid, "drc_ok": ok, "drc_msg": msg, **placement["family"]}
         (sdir / "meta.json").write_text(json.dumps(meta, indent=2))
         results.append(meta)

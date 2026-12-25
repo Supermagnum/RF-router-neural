@@ -44,11 +44,15 @@ def _parse(tokens: list[str], i: int = 0) -> tuple[Any, int]:
     return items, i + 1
 
 
-def parse_pcb(path: Path) -> list[Any]:
-    text = path.read_text(encoding="utf-8", errors="replace")
+def parse_pcb_text(text: str) -> list[Any]:
     tokens = _tokenize(text)
     tree, _ = _parse(tokens, 0)
     return tree
+
+
+def parse_pcb(path: Path) -> list[Any]:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    return parse_pcb_text(text)
 
 
 def _find_all(node: Any, name: str) -> list[list[Any]]:
@@ -132,10 +136,21 @@ class Board:
     vias: list[dict[str, Any]]
     nets: dict[int, str]
     stackup_thickness_mm: float | None
+    zones: list[dict[str, Any]] = field(default_factory=list)
+
+
+def load_board_from_text(text: str, path: str = "") -> Board:
+    if "(footprint " not in text and "(module " in text:
+        text = text.replace("(module ", "(footprint ")
+    tree = parse_pcb_text(text)
+    return _board_from_tree(tree, path)
 
 
 def load_board(path: Path) -> Board:
-    tree = parse_pcb(path)
+    return load_board_from_text(path.read_text(encoding="utf-8", errors="replace"), str(path))
+
+
+def _board_from_tree(tree: list[Any], path: str) -> Board:
     version = str(_prop(tree, "version", ""))
     thickness = None
     for g in _find_all(tree, "general"):
@@ -158,7 +173,7 @@ def load_board(path: Path) -> Board:
 
     fps: list[Footprint] = []
     for ch in tree[1:]:
-        if not (isinstance(ch, list) and ch and ch[0] == "footprint"):
+        if not (isinstance(ch, list) and ch and ch[0] in ("footprint", "module")):
             continue
         ref = ""
         value = ""
@@ -239,6 +254,12 @@ def load_board(path: Path) -> Board:
             }
         )
 
+    zones = []
+    for ch in tree[1:]:
+        if not (isinstance(ch, list) and ch and ch[0] == "zone"):
+            continue
+        zones.append(_zone_record(ch, name_to_id=name_to_id, nets=nets))
+
     return Board(
         path=str(path),
         version=version,
@@ -247,4 +268,75 @@ def load_board(path: Path) -> Board:
         vias=vias,
         nets=nets,
         stackup_thickness_mm=thickness,
+        zones=zones,
     )
+
+
+def _xy_pts(node: list[Any]) -> list[list[float]]:
+    pts: list[list[float]] = []
+    for item in _find_all(node, "xy"):
+        if len(item) >= 3:
+            try:
+                pts.append([float(item[1]), float(item[2])])
+            except (TypeError, ValueError):
+                continue
+    return pts
+
+
+def _zone_layers(node: list[Any]) -> list[str]:
+    layers: list[str] = []
+    layer = _prop(node, "layer")
+    if layer:
+        layers.append(str(layer))
+    for ch in node[1:]:
+        if isinstance(ch, list) and ch and ch[0] == "layers":
+            layers.extend(str(x) for x in ch[1:] if x)
+    # Keep order, drop duplicates.
+    out: list[str] = []
+    for name in layers:
+        if name not in out:
+            out.append(name)
+    return out
+
+
+def _zone_record(
+    node: list[Any],
+    *,
+    name_to_id: dict[str, int],
+    nets: dict[int, str],
+) -> dict[str, Any]:
+    net = _net_id(node, default=0, name_to_id=name_to_id, nets=nets)
+    net_name = _prop(node, "net_name")
+    if net_name is None:
+        net_name = nets.get(net)
+    outline: list[list[float]] = []
+    for poly in node[1:]:
+        if isinstance(poly, list) and poly and poly[0] == "polygon":
+            outline = _xy_pts(poly)
+            if outline:
+                break
+    filled = []
+    for ch in node[1:]:
+        if isinstance(ch, list) and ch and ch[0] == "filled_polygon":
+            filled.append(
+                {
+                    "layer": str(_prop(ch, "layer", "")),
+                    "pts": _xy_pts(ch),
+                }
+            )
+    keepout = any(isinstance(ch, list) and ch and ch[0] == "keepout" for ch in node[1:])
+    fill_yes = False
+    for ch in node[1:]:
+        if isinstance(ch, list) and ch and ch[0] == "fill":
+            fill_yes = any(x == "yes" for x in ch[1:] if not isinstance(x, list))
+    return {
+        "net": net,
+        "net_name": None if net_name in (None, "") else str(net_name),
+        "layers": _zone_layers(node),
+        "name": None if _prop(node, "name") in (None, "") else str(_prop(node, "name")),
+        "keepout": keepout,
+        "filled": fill_yes or bool(filled),
+        "outline": outline,
+        "filled_polygons": filled,
+        "n_outline_pts": len(outline),
+    }
