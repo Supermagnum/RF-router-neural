@@ -30,8 +30,13 @@ from gate_v22_final import (  # noqa: E402
     shuffled_group_folds,
     source_info,
 )
-from v22_comp_features import COMP_FIXED_FEATURE_KEYS, expanded_feat_vec  # noqa: E402
+from v22_comp_features import (  # noqa: E402
+    LEGACY_COMP_FEATURE_KEYS,
+    legacy_expanded_feat_vec,
+)
 from v22_features import FIXED_FEATURE_KEYS, fixed_feat_vec, ideal_s11_table, s11_mesh_artefact  # noqa: E402
+
+COMP_FIXED_FEATURE_KEYS = list(FIXED_FEATURE_KEYS) + list(LEGACY_COMP_FEATURE_KEYS)
 from mlp_v22 import oof_mlp, summarize, target_matrix  # noqa: E402
 
 OUT = ROOT / "out" / "v22_comp"
@@ -83,7 +88,7 @@ def load_rows(ideal: dict) -> tuple[list[dict], list[str], dict]:
                 "loc": loc,
                 "flags": flags,
                 "X_fix": fixed_feat_vec(feat, band, ideal),
-                "X_comp": expanded_feat_vec(feat, band, ideal, place),
+                "X_comp": legacy_expanded_feat_vec(feat, band, ideal, place),
             }
         )
 

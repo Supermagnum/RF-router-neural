@@ -19,8 +19,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 from gate_v22_comp import load_rows  # noqa: E402
 from mlp_v22 import Standardizer, fit_mlp, save_model, scale_targets, target_matrix  # noqa: E402
-from v22_comp_features import COMP_FIXED_FEATURE_KEYS  # noqa: E402
-from v22_features import ideal_s11_table  # noqa: E402
+from v22_comp_features import LEGACY_COMP_FEATURE_KEYS  # noqa: E402
+from v22_features import FIXED_FEATURE_KEYS, ideal_s11_table  # noqa: E402
+
+COMP_FIXED_FEATURE_KEYS = list(FIXED_FEATURE_KEYS) + list(LEGACY_COMP_FEATURE_KEYS)
 
 OUT = ROOT / "models" / "v22_comp"
 TARGETS = [f"{kind}_{band}" for band in ("145", "435", "870", "1296") for kind in ("dS21", "dS11")]

@@ -18,7 +18,7 @@ if str(ROOT / "tools") not in sys.path:
 from add_board_components import apply_to_placement  # noqa: E402
 from board_components import load_chain_index, recover_sample  # noqa: E402
 from kicad_pcb_parse import load_board_from_text  # noqa: E402
-from v22_comp_features import component_feature_dict  # noqa: E402
+from v22_comp_features import COMP_FEATURE_KEYS, component_feature_dict  # noqa: E402
 
 _CHAIN_INDEX: dict | None = None
 
@@ -238,6 +238,9 @@ def enrich_generated_sample(
         feat = json.loads(feat_p.read_text())
     else:
         feat = {}
+    for k in list(feat):
+        if str(k).startswith("comp_") and k not in COMP_FEATURE_KEYS:
+            feat.pop(k, None)
     feat.update(component_feature_dict(place))
     feat["n_traces"] = len(traces)
     feat["n_zones"] = len(zones)

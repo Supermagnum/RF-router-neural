@@ -20,7 +20,7 @@ from board_components import (  # noqa: E402
     load_chain_index,
     recover_sample,
 )
-from v22_comp_features import component_feature_dict  # noqa: E402
+from v22_comp_features import COMP_FEATURE_KEYS, LEGACY_COMP_FEATURE_KEYS, component_feature_dict  # noqa: E402
 
 SAMPLES = ROOT / "samples"
 HF_SAMPLES = ROOT / "out" / "hf_stage" / "samples"
@@ -93,6 +93,12 @@ def update_features(sample_dir: Path, place: dict) -> None:
     if not feat_p.exists():
         return
     feat = json.loads(feat_p.read_text())
+    keep_comp = set(COMP_FEATURE_KEYS)
+    for k in list(feat):
+        if str(k).startswith("comp_") and k not in keep_comp:
+            feat.pop(k, None)
+        elif k in LEGACY_COMP_FEATURE_KEYS and k not in keep_comp:
+            feat.pop(k, None)
     extra = component_feature_dict(place)
     for k, v in extra.items():
         feat[k] = v
@@ -113,8 +119,11 @@ def update_parquet() -> dict:
         if not feat_p.exists():
             feat_p = SAMPLES / sid / "features.json"
         feat = json.loads(feat_p.read_text()) if feat_p.exists() else {}
-        extras.append({f"feat_{k}": feat.get(k) for k in feat if str(k).startswith("comp_")})
+        extras.append({f"feat_{k}": feat.get(k) for k in COMP_FEATURE_KEYS})
     extra_df = pd.DataFrame(extras)
+    drop_cols = [c for c in df.columns if c.startswith("feat_comp_") and c not in extra_df.columns]
+    if drop_cols:
+        df = df.drop(columns=drop_cols)
     for col in extra_df.columns:
         df[col] = extra_df[col].values
     after = df[label_cols]

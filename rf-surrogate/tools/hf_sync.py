@@ -464,7 +464,7 @@ Newly generated samples write copper traces, copper zones, component values, com
 
 ## Features and targets
 
-Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms. Additional `feat_comp_*` columns encode board component counts by kind, RF-path part values, placement and orientation summaries, and missingness flags. S-parameter labels are targets, not input features.
+Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms. Additional `feat_comp_*` columns encode clipped log1p component counts, kind fractions, RF-path part values, normalized placement summaries, and missingness flags kept separate from true zeros. S-parameter labels are targets, not input features.
 
 Targets are openEMS embed results:
 
