@@ -4,6 +4,8 @@ Writable ML / RF cascade workspace for the SDR-repeater target board.
 
 Full project documentation (hard rules, training boards, layout, setup, cascade, and target routing) lives in the [repository root README](../README.md).
 
+The surrogate is trained on component placing, component rotation, and routing of RF copper. A worked example on the real do1xx SAW filter KiCad board is in [`examples/kicad-board/README.md`](../examples/kicad-board/README.md).
+
 ## Sample generator records
 
 `gen/generate.py`, `gen/generate_v2.py`, and `gen/generate_v22.py` write new samples under `samples/` only. Each newly generated sample stores:

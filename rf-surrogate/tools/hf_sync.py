@@ -419,9 +419,26 @@ Snapshot date: {snapshot_date()}
 Samples in this snapshot: {n}
 Cascade failures listed separately: {n_fail}
 
+## Code
+
+The generators, labeling tools, training scripts, and KiCad-board walkthrough live in the GitHub repository:
+
+https://github.com/Supermagnum/RF-router-neural
+
+The current generator, training, and documentation work is on branch `v22-comp-generator`.
+
+That repository contains:
+
+- sample generators that vary component placing, component rotation, and RF copper routing on open KiCad boards
+- extracted RF chain JSON for the source boards
+- openEMS labeling, feature extraction, model training, and gate-check scripts
+- an end-to-end example on the `do1xx/sawfilter-mini-open` KiCad board in `examples/kicad-board/`
+
+This Hugging Face dataset stores the completed sample records, electromagnetic labels, features, and trained model files. Source KiCad clones are kept locally under `rf-surrogate/refs/` and are not stored in the GitHub repository.
+
 ## Purpose
 
-This dataset supports an RF-aware KiCad placement and routing surrogate. Each row is a completed electromagnetic label for a synthetic RF copper geometry derived from an open hardware source board, or from a gen-v2.2 topology prototype.
+This dataset supports an RF-aware KiCad placement and routing surrogate. The model is trained on component placing, component rotation, and routing of RF copper. Each row is a completed electromagnetic label for a generated layout derived from an open hardware source board, or from a gen-v2.2 topology prototype. `placement.json` stores placing and rotation. `routes.json` stores the RF copper used for the simulation.
 
 ## Label method
 
