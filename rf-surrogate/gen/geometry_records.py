@@ -18,6 +18,7 @@ if str(ROOT / "tools") not in sys.path:
 from add_board_components import apply_to_placement  # noqa: E402
 from board_components import load_chain_index, recover_sample  # noqa: E402
 from kicad_pcb_parse import load_board_from_text  # noqa: E402
+from layout_neural_records import apply_layout_to_features, recover_layout  # noqa: E402
 from v22_comp_features import COMP_FEATURE_KEYS, component_feature_dict  # noqa: E402
 
 _CHAIN_INDEX: dict | None = None
@@ -245,6 +246,7 @@ def enrich_generated_sample(
     feat["n_traces"] = len(traces)
     feat["n_zones"] = len(zones)
     feat["n_placed_components"] = len(place.get("board_components") or [])
+    feat = apply_layout_to_features(feat, recover_layout(sdir))
     write_json(feat_p, feat)
     return {
         "n_traces": len(traces),

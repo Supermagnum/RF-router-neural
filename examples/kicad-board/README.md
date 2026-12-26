@@ -4,20 +4,21 @@ This walkthrough uses the open `do1xx/sawfilter-mini-open` SAW filter board. The
 
 The example keeps these KiCad boards:
 
-- before routing: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. This is the copper-stripped unrouted test board before any routing or component placing.
-- finished test board: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. This board has copper, routing, and placed components.
+- before routing: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. This board keeps the placed and rotated components and the copper pour. RF traces and vias are removed.
+- finished test board: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. This board has copper pour, RF traces, placement, and rotation.
 - after generated routing, source placing: `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb`
 - after generated routing, changed placing, rotation, and RF copper: `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`
 
-Generation reads the finished source PCB, strips the original toplevel copper, then writes a new `board.kicad_pcb` with the sample RF copper and placed components. The saved sample board is the after-routing file for that sample.
+Generation reads the finished source PCB, strips the original toplevel traces, then writes a new `board.kicad_pcb` with the sample RF copper, placed components, and restored copper pour. The saved sample board is the after-routing file for that sample.
 
-The surrogate is trained on three layout degrees of freedom taken from boards like this one:
+The surrogate is trained on layout degrees of freedom taken from boards like this one:
 
 - component placing
 - component rotation
+- copper pour
 - routing of RF copper
 
-Each completed sample stores those layouts, an openEMS label for the RF copper, and features computed from the placed parts and routed copper. The current gated models in `rf-surrogate/models/v22_comp_fixed` read RF-copper geometry plus placing-move summaries.
+Each completed sample stores those layouts, an openEMS label for the RF copper, and features computed from the placed parts and routed copper. The current gated S-parameter models in `rf-surrogate/models/v22_comp_fixed` read RF-copper geometry plus placing-move summaries. Layout inference uses the separate trained model in `rf-surrogate/models/v22_layout`.
 
 Run the walkthrough from the repository root:
 
@@ -29,9 +30,9 @@ The script reads existing files only. It does not generate samples or run openEM
 
 ## 1. Start from the test board
 
-Before routing is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. That file keeps the board outline and has no copper traces, vias, zones, or placed components.
+Before routing is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. That file keeps the board outline, the three placed and rotated components, and the two GND copper pours. It has no RF traces and no vias.
 
-The finished test board is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. It has the original copper, routing, and placed components. The chain file records that original RF path:
+The finished test board is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. It has the original copper pour, RF traces, vias, and placed components. The chain file records that original RF path:
 
 | Ref | Value | x mm | y mm | rotation deg |
 |---|---|---:|---:|---:|
@@ -107,9 +108,24 @@ Training targets are family-anchor deltas. For the wide sample those labels are:
 
 The anchor deltas are 0 by definition.
 
-## 4. Score the layout with the trained model
+## 4. Determine layout with the trained layout model
 
-`features.json` stores RF-copper geometry from `routes.json` and component features from the placed parts, rotations, and moves. The gated `v22_comp_fixed` LightGBM models predict the same deltas from those layout features.
+Neural layout inference is `rf-surrogate/tools/infer_layout_v22.py`, function `infer_layout()`. It loads `rf-surrogate/models/v22_layout` and writes:
+
+- `copper_pour`
+- `rf_copper_paths`
+- `component_placement`
+- `component_rotation`
+
+Inputs are the do1xx component identities, the board outline, band `UHF`, and the trained layout model. Stored `x_mm`, `y_mm`, and `rotation_deg` are not inputs.
+
+```bash
+rf-surrogate/.venv/bin/python rf-surrogate/tools/infer_layout_v22.py --do1xx
+```
+
+## 5. Score the layout with the trained S-parameter model
+
+`features.json` stores RF-copper geometry from `routes.json` and component features from the placed parts, rotations, and moves. The gated `v22_comp_fixed` LightGBM models predict the same deltas from those layout features. Those models do not emit copper pour, RF paths, placement, or rotation.
 
 On this wide sample the stored model predictions are:
 
@@ -120,4 +136,4 @@ On this wide sample the stored model predictions are:
 | dS21_870 | 0.2800 | 0.2152 |
 | dS11_870 | -0.0668 | -0.0520 |
 
-That is the end-to-end path: real KiCad board, generated placing and rotation, generated RF copper, electromagnetic label, trained surrogate score.
+That is the end-to-end path: real KiCad board, generated placing and rotation, generated RF copper and pour, electromagnetic label, trained layout inference, trained S-parameter score.
