@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Walk through one real KiCad board from source layout to a trained prediction.
+"""Walk through one real KiCad board from source layout to trained predictions.
 
 Reads the do1xx SAW filter chain, the before-routing PCB, the finished source
-PCB, and two completed samples already in rf-surrogate/samples. Does not
-generate samples, run openEMS, or write files.
+PCB, and two completed samples already in rf-surrogate/samples. Runs layout
+inference from tools/infer_layout_v22.py. Does not generate samples, run
+openEMS, or write files.
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ REPO = Path(__file__).resolve().parents[2]
 SURR = REPO / "rf-surrogate"
 sys.path.insert(0, str(SURR / "tools"))
 
+from infer_layout_v22 import infer_from_pcb  # noqa: E402
 from v22_comp_features import expanded_feat_vec, median_impute_apply  # noqa: E402
 from v22_features import ideal_s11_table  # noqa: E402
 
@@ -124,8 +126,8 @@ def main() -> None:
     print("1. Test KiCad boards")
     print(f"  repo     {chain['repo']}")
     print(f"  chain    {CHAIN.relative_to(REPO)}")
-    print_board("before routing: copper-stripped, unrouted, no placed components", BEFORE_ROUTING_PCB)
-    print_board("finished test board: copper, routed, components placed", FINISHED_PCB)
+    print_board("before routing: placed, rotated, copper pour, no RF traces or vias", BEFORE_ROUTING_PCB)
+    print_board("finished test board: copper pour, RF traces, placement, rotation", FINISHED_PCB)
     print(f"  chain pcb {pcb.relative_to(REPO)}  exists={pcb.exists()}")
     print(f"  band     {chain['band']}  parts={chain['n_rf_parts']}  routed={chain['routed']}")
     print_parts(
@@ -187,7 +189,23 @@ def main() -> None:
             f"dS11={fmt(float(w['S11_dB']) - float(a['S11_dB']), 4)}"
         )
 
-    print("\n4. Trained model prediction for the wide sample")
+    print("\n4. Neural layout inference on the before-routing board")
+    print("  file      rf-surrogate/tools/infer_layout_v22.py")
+    print("  function  infer_layout")
+    print("  model     models/v22_layout")
+    layout = infer_from_pcb(BEFORE_ROUTING_PCB, band="UHF")
+    print(f"  outputs   copper_pour n_pours={layout['copper_pour']['n_pours']}")
+    print(f"            rf_copper_paths n_segments={layout['rf_copper_paths']['n_segments']} n_vias={layout['rf_copper_paths']['n_vias']}")
+    for part in layout["component_placement"]:
+        print(
+            f"            placement {part.get('reference')}  "
+            f"x={fmt(part.get('x_mm'))}  y={fmt(part.get('y_mm'))}  "
+            f"rot={fmt(part.get('rotation_deg'), 1)}"
+        )
+    for part in layout["component_rotation"]:
+        print(f"            rotation  {part.get('reference')}  rot={fmt(part.get('rotation_deg'), 1)}")
+
+    print("\n5. Trained S-parameter prediction for the wide sample")
     print("  models/v22_comp_fixed uses RF-copper geometry plus placing-move summaries")
     pred = predict(WIDE_ID)
     a435 = local_label(labs[ANCHOR_ID], 435e6)

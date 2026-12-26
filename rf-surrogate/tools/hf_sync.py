@@ -307,6 +307,30 @@ def feature_row(sample_id: str, sample_dir: Path, repo: str, catalog: dict, fold
     for k, v in feat.items():
         if isinstance(v, (int, float, str, bool)) or v is None:
             row[f"feat_{k}"] = v
+    tools = str(ROOT / "tools")
+    if tools not in sys.path:
+        sys.path.insert(0, tools)
+    from layout_neural_records import LAYOUT_OBJECT_KEYS, parquet_layout_fields
+
+    if all(key in feat for key in LAYOUT_OBJECT_KEYS):
+        layout = {
+            "component_placement": feat.get("component_placement") or [],
+            "component_rotation": feat.get("component_rotation") or [],
+            "copper_pour": feat.get("copper_pour") or {},
+            "rf_copper_paths": feat.get("rf_copper_paths") or {},
+            "component_placement_missing": bool(feat.get("component_placement_missing")),
+            "component_rotation_missing": bool(feat.get("component_rotation_missing")),
+            "copper_pour_missing": bool(feat.get("copper_pour_missing")),
+            "rf_copper_paths_missing": bool(feat.get("rf_copper_paths_missing")),
+            "n_placed_components": int(feat.get("n_placed_components") or 0),
+            "n_rotated_components": int(feat.get("n_rotated_components") or 0),
+            "n_copper_pour_zones": int(feat.get("n_copper_pour_zones") or 0),
+            "n_rf_segments": int(feat.get("n_rf_segments") or 0),
+            "n_rf_traces": int(feat.get("n_rf_traces") or 0),
+            "n_rf_vias": int(feat.get("n_rf_vias") or 0),
+            "copper_pour_in_simulated_copper": bool(feat.get("copper_pour_in_simulated_copper")),
+        }
+        row.update(parquet_layout_fields(layout))
     row.update(freq_targets(lab))
     place_p = sample_dir / "placement.json"
     src_place = SAMPLES / sample_id / "placement.json"
@@ -425,23 +449,36 @@ The generators, labeling tools, training scripts, and KiCad-board walkthrough li
 
 https://github.com/Supermagnum/RF-router-neural
 
-The current generator, training, and documentation work is on branch `v22-comp-generator`.
+The current generator, training, layout inference, and documentation work is on branch `layout-model-inference`.
 
 That repository contains:
 
-- sample generators that vary component placing, component rotation, and RF copper routing on open KiCad boards
+- sample generators that vary component placing, component rotation, copper pour, and RF copper routing on open KiCad boards
 - extracted RF chain JSON for the source boards
 - openEMS labeling, feature extraction, model training, and gate-check scripts
+- neural layout inference in `rf-surrogate/tools/infer_layout_v22.py`, function `infer_layout()`
 - an end-to-end example on the `do1xx/sawfilter-mini-open` KiCad board in `examples/kicad-board/`
-- the before-routing test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`, which is copper-stripped, unrouted, and has no placed components
-- the finished test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, which has copper, routing, and placed components
+- the before-routing test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`, which keeps placed and rotated components and copper pour, and has no RF traces or vias
+- the finished test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, which has copper pour, RF traces, placement, and rotation
 - the walkthrough boards after routing `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb` and `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`
 
-This Hugging Face dataset stores the completed sample records, electromagnetic labels, features, and trained model files. Other source KiCad clones stay local under `rf-surrogate/refs/` and are not stored in the GitHub repository.
+This Hugging Face dataset stores the completed sample records, electromagnetic labels, features, neural layout records, and trained model files. Other source KiCad clones stay local under `rf-surrogate/refs/` and are not stored in the GitHub repository.
+
+## Neural layout inference
+
+Where neural model inference determines copper pour, RF copper paths, component placement, and component rotation:
+
+- GitHub file: `rf-surrogate/tools/infer_layout_v22.py`
+- function: `infer_layout()`
+- trained model: `models/v22_layout` in this dataset and in the GitHub tree after local training
+- inputs: component identities (`reference`, `footprint`, `kind`, `value`, `rf_path`, `side`), board outline in millimetres, optional band, and the trained `v22_layout` model
+- outputs: `copper_pour`, `rf_copper_paths`, `component_placement`, `component_rotation`
+
+The earlier S-parameter models in `models/v22_comp_fixed` still predict family-anchor S-parameter deltas only. They do not emit those four layout outputs.
 
 ## Purpose
 
-This dataset supports an RF-aware KiCad placement and routing surrogate. The model is trained on component placing, component rotation, and routing of RF copper. Each row is a completed electromagnetic label for a generated layout derived from an open hardware source board, or from a gen-v2.2 topology prototype. `placement.json` stores placing and rotation. `routes.json` stores the RF copper used for the simulation.
+This dataset supports an RF-aware KiCad placement and routing surrogate. The model is trained on component placing, component rotation, copper pour, and routing of RF copper. Each row is a completed electromagnetic label for a generated layout derived from an open hardware source board, or from a gen-v2.2 topology prototype. `placement.json` stores placing and rotation. `routes.json` stores the RF copper used for the simulation. `features.json` stores `component_placement`, `component_rotation`, `copper_pour`, and `rf_copper_paths`.
 
 ## Label method
 
@@ -463,7 +500,7 @@ Check frequencies:
 ## File layout
 
 - `samples/<sample_id>/labels_openems_embed_v22.json`
-- `samples/<sample_id>/features.json`
+- `samples/<sample_id>/features.json` numeric features plus neural layout records `component_placement`, `component_rotation`, `copper_pour`, and `rf_copper_paths`
 - `samples/<sample_id>/geometry_hash.json`
 - `samples/<sample_id>/routes.json` RF copper used for the simulation: traces/segments, vias, and copper zones when the generator stored them
 - `samples/<sample_id>/placement.json` RF-path component placement, pad positions, `moves_mm_deg`, and `route_recipe`. Each placed part stores `value`, `kind`, `type`, board place, and orientation when those fields exist. `board_components` is the board BOM, kept separate from the ideal cascade parts.
@@ -471,12 +508,12 @@ Check frequencies:
 - `samples/<sample_id>/em_v22/*.s2p.gz` chain, copper, and stage Touchstone files
 - `samples/<sample_id>/em_v22/*_meta.json` port-to-pad maps and reference planes
 - `samples/<sample_id>/em_v22/provenance.json`
-- `data/train.parquet` one row per cascade-passing sample
+- `data/train.parquet` one row per cascade-passing sample, including `layout_component_placement`, `layout_component_rotation`, `layout_copper_pour`, and `layout_rf_copper_paths`
 - `data/splits.json` shuffled GroupKFold folds by source board
 - `sources.json` source boards, URLs, commits, licenses, KiCad versions, attribution
 - `fails/cascade_fails.json` cascade failures kept out of the training table
 
-Raw `.kicad_pcb` files, `refs/` clones, FDTD workspaces, and the SDR-repeater target are not included. Trained model files may be stored under `models/`.
+Raw `.kicad_pcb` files, `refs/` clones, FDTD workspaces, and the SDR-repeater target are not included. Trained model files may be stored under `models/`. The layout model is stored under `models/v22_layout`.
 
 ## Generator records
 
@@ -484,7 +521,7 @@ Newly generated samples write copper traces, copper zones, component values, com
 
 ## Features and targets
 
-Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms. Additional `feat_comp_*` columns encode clipped log1p component counts, kind fractions, RF-path part values, normalized placement summaries, and missingness flags kept separate from true zeros. S-parameter labels are targets, not input features.
+Features are the numeric and categorical fields in `features.json`, prefixed with `feat_` in the parquet table. They describe the synthetic RF path: length, width proxy, via and stub counts, impedance-step proxies, and related geometry terms. Additional `feat_comp_*` columns encode clipped log1p component counts, kind fractions, RF-path part values, normalized placement summaries, and missingness flags kept separate from true zeros. Neural layout records are stored as JSON columns `layout_component_placement`, `layout_component_rotation`, `layout_copper_pour`, and `layout_rf_copper_paths`. S-parameter labels are targets, not input features.
 
 Targets are openEMS embed results:
 
@@ -630,7 +667,7 @@ def stage_snapshot() -> dict:
 
     df = pd.DataFrame(rows)
     parquet = STAGE / "data" / "train.parquet"
-    df.to_parquet(parquet, index=False)
+    df.to_parquet(parquet, index=False, row_group_size=8)
 
     split_doc = {
         "method": "shuffled GroupKFold",

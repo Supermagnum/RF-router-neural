@@ -1,0 +1,566 @@
+{
+  "trained_utc": "2026-12-26T08:32:28Z",
+  "git_hash": "f47362add962b60450d699dee57fd28092752d26",
+  "model_dir": "models/v22_layout",
+  "n_rows": 5269,
+  "n_place_samples": 3727,
+  "n_place_parts": 919451,
+  "n_pour": 5269,
+  "n_path": 5269,
+  "outline_sources": {
+    "board.kicad_pcb Edge.Cuts": 3193,
+    "layout fallback": 2076
+  },
+  "part_feature_keys": [
+    "kind_capacitor",
+    "kind_inductor",
+    "kind_resistor",
+    "kind_ferrite",
+    "kind_ic",
+    "kind_transistor",
+    "kind_diode",
+    "kind_connector",
+    "kind_filter",
+    "kind_crystal",
+    "kind_switch",
+    "kind_mechanical",
+    "kind_other",
+    "rf_path",
+    "side_bottom",
+    "part_index_frac",
+    "n_parts_log1p",
+    "board_w_mm",
+    "board_h_mm",
+    "band_uhf",
+    "band_vhf"
+  ],
+  "sample_feature_keys": [
+    "kind_frac_capacitor",
+    "kind_frac_inductor",
+    "kind_frac_resistor",
+    "kind_frac_ferrite",
+    "kind_frac_ic",
+    "kind_frac_transistor",
+    "kind_frac_diode",
+    "kind_frac_connector",
+    "kind_frac_filter",
+    "kind_frac_crystal",
+    "kind_frac_switch",
+    "kind_frac_mechanical",
+    "kind_frac_other",
+    "n_parts_log1p",
+    "rf_path_frac",
+    "bottom_frac",
+    "board_w_mm",
+    "board_h_mm",
+    "band_uhf",
+    "band_vhf"
+  ],
+  "place_targets": [
+    "x_norm",
+    "y_norm",
+    "rot_sin",
+    "rot_cos"
+  ],
+  "pour_targets": [
+    "n_zones",
+    "has_f_cu",
+    "has_b_cu",
+    "x0_norm",
+    "y0_norm",
+    "x1_norm",
+    "y1_norm"
+  ],
+  "path_targets": [
+    "n_segments",
+    "n_vias",
+    "seg0_x1",
+    "seg0_y1",
+    "seg0_x2",
+    "seg0_y2",
+    "seg0_w",
+    "seg1_x1",
+    "seg1_y1",
+    "seg1_x2",
+    "seg1_y2",
+    "seg1_w",
+    "seg2_x1",
+    "seg2_y1",
+    "seg2_x2",
+    "seg2_y2",
+    "seg2_w",
+    "seg3_x1",
+    "seg3_y1",
+    "seg3_x2",
+    "seg3_y2",
+    "seg3_w",
+    "seg4_x1",
+    "seg4_y1",
+    "seg4_x2",
+    "seg4_y2",
+    "seg4_w",
+    "seg5_x1",
+    "seg5_y1",
+    "seg5_x2",
+    "seg5_y2",
+    "seg5_w",
+    "seg6_x1",
+    "seg6_y1",
+    "seg6_x2",
+    "seg6_y2",
+    "seg6_w",
+    "seg7_x1",
+    "seg7_y1",
+    "seg7_x2",
+    "seg7_y2",
+    "seg7_w",
+    "seg8_x1",
+    "seg8_y1",
+    "seg8_x2",
+    "seg8_y2",
+    "seg8_w",
+    "via0_x",
+    "via0_y",
+    "via1_x",
+    "via1_y",
+    "via2_x",
+    "via2_y",
+    "via3_x",
+    "via3_y",
+    "via4_x",
+    "via4_y",
+    "via5_x",
+    "via5_y",
+    "via6_x",
+    "via6_y",
+    "via7_x",
+    "via7_y",
+    "via8_x",
+    "via8_y",
+    "via9_x",
+    "via9_y",
+    "via10_x",
+    "via10_y",
+    "via11_x",
+    "via11_y"
+  ],
+  "outputs": [
+    "copper_pour",
+    "rf_copper_paths",
+    "component_placement",
+    "component_rotation"
+  ],
+  "models": {
+    "place_x_norm": {
+      "mae_train": 0.17316280822653893,
+      "n": 919451,
+      "model": "lgbm_place_x_norm.txt"
+    },
+    "place_y_norm": {
+      "mae_train": 0.16012683080789641,
+      "n": 919451,
+      "model": "lgbm_place_y_norm.txt"
+    },
+    "place_rot_sin": {
+      "mae_train": 0.36169696321300054,
+      "n": 919451,
+      "model": "lgbm_place_rot_sin.txt"
+    },
+    "place_rot_cos": {
+      "mae_train": 0.4502187232604242,
+      "n": 919451,
+      "model": "lgbm_place_rot_cos.txt"
+    },
+    "pour_n_zones": {
+      "mae_train": 0.5047169744345514,
+      "n": 5269,
+      "model": "lgbm_pour_n_zones.txt"
+    },
+    "pour_has_f_cu": {
+      "mae_train": 0.0006198662319542916,
+      "n": 5269,
+      "model": "lgbm_pour_has_f_cu.txt"
+    },
+    "pour_has_b_cu": {
+      "mae_train": 0.0005900676726757596,
+      "n": 5269,
+      "model": "lgbm_pour_has_b_cu.txt"
+    },
+    "pour_x0_norm": {
+      "mae_train": 4.317831908970216e-05,
+      "n": 5269,
+      "model": "lgbm_pour_x0_norm.txt"
+    },
+    "pour_y0_norm": {
+      "mae_train": 2.9336792926430412e-05,
+      "n": 5269,
+      "model": "lgbm_pour_y0_norm.txt"
+    },
+    "pour_x1_norm": {
+      "mae_train": 5.0744546456028005e-05,
+      "n": 5269,
+      "model": "lgbm_pour_x1_norm.txt"
+    },
+    "pour_y1_norm": {
+      "mae_train": 4.20647373973404e-05,
+      "n": 5269,
+      "model": "lgbm_pour_y1_norm.txt"
+    },
+    "path_n_segments": {
+      "mae_train": 1.3070593374580932,
+      "n": 5269,
+      "model": "lgbm_path_n_segments.txt"
+    },
+    "path_n_vias": {
+      "mae_train": 2.031441971000203,
+      "n": 5269,
+      "model": "lgbm_path_n_vias.txt"
+    },
+    "path_seg0_x1": {
+      "mae_train": 0.029736395622377718,
+      "n": 5269,
+      "model": "lgbm_path_seg0_x1.txt"
+    },
+    "path_seg0_y1": {
+      "mae_train": 0.009233022480400106,
+      "n": 5269,
+      "model": "lgbm_path_seg0_y1.txt"
+    },
+    "path_seg0_x2": {
+      "mae_train": 0.1877278867255002,
+      "n": 5269,
+      "model": "lgbm_path_seg0_x2.txt"
+    },
+    "path_seg0_y2": {
+      "mae_train": 0.027290698581908145,
+      "n": 5269,
+      "model": "lgbm_path_seg0_y2.txt"
+    },
+    "path_seg0_w": {
+      "mae_train": 0.06776978895546307,
+      "n": 5269,
+      "model": "lgbm_path_seg0_w.txt"
+    },
+    "path_seg1_x1": {
+      "mae_train": 0.2734635814764194,
+      "n": 5269,
+      "model": "lgbm_path_seg1_x1.txt"
+    },
+    "path_seg1_y1": {
+      "mae_train": 0.3046770218558061,
+      "n": 5269,
+      "model": "lgbm_path_seg1_y1.txt"
+    },
+    "path_seg1_x2": {
+      "mae_train": 0.3569399835995025,
+      "n": 5269,
+      "model": "lgbm_path_seg1_x2.txt"
+    },
+    "path_seg1_y2": {
+      "mae_train": 0.2858777103919434,
+      "n": 5269,
+      "model": "lgbm_path_seg1_y2.txt"
+    },
+    "path_seg1_w": {
+      "mae_train": 0.15186794170291298,
+      "n": 5269,
+      "model": "lgbm_path_seg1_w.txt"
+    },
+    "path_seg2_x1": {
+      "mae_train": 0.29548143879335037,
+      "n": 5269,
+      "model": "lgbm_path_seg2_x1.txt"
+    },
+    "path_seg2_y1": {
+      "mae_train": 0.2521643530784191,
+      "n": 5269,
+      "model": "lgbm_path_seg2_y1.txt"
+    },
+    "path_seg2_x2": {
+      "mae_train": 0.35784444763861817,
+      "n": 5269,
+      "model": "lgbm_path_seg2_x2.txt"
+    },
+    "path_seg2_y2": {
+      "mae_train": 0.290267505175736,
+      "n": 5269,
+      "model": "lgbm_path_seg2_y2.txt"
+    },
+    "path_seg2_w": {
+      "mae_train": 0.13803307817586655,
+      "n": 5269,
+      "model": "lgbm_path_seg2_w.txt"
+    },
+    "path_seg3_x1": {
+      "mae_train": 0.3472107698788659,
+      "n": 5269,
+      "model": "lgbm_path_seg3_x1.txt"
+    },
+    "path_seg3_y1": {
+      "mae_train": 0.34406729871730274,
+      "n": 5269,
+      "model": "lgbm_path_seg3_y1.txt"
+    },
+    "path_seg3_x2": {
+      "mae_train": 0.3822881912178691,
+      "n": 5269,
+      "model": "lgbm_path_seg3_x2.txt"
+    },
+    "path_seg3_y2": {
+      "mae_train": 0.3261458143131452,
+      "n": 5269,
+      "model": "lgbm_path_seg3_y2.txt"
+    },
+    "path_seg3_w": {
+      "mae_train": 0.11269482758801408,
+      "n": 5269,
+      "model": "lgbm_path_seg3_w.txt"
+    },
+    "path_seg4_x1": {
+      "mae_train": 0.546197118087699,
+      "n": 5269,
+      "model": "lgbm_path_seg4_x1.txt"
+    },
+    "path_seg4_y1": {
+      "mae_train": 0.5329633090660498,
+      "n": 5269,
+      "model": "lgbm_path_seg4_y1.txt"
+    },
+    "path_seg4_x2": {
+      "mae_train": 0.5728267154595712,
+      "n": 5269,
+      "model": "lgbm_path_seg4_x2.txt"
+    },
+    "path_seg4_y2": {
+      "mae_train": 0.5411904097496708,
+      "n": 5269,
+      "model": "lgbm_path_seg4_y2.txt"
+    },
+    "path_seg4_w": {
+      "mae_train": 0.09390596602327833,
+      "n": 5269,
+      "model": "lgbm_path_seg4_w.txt"
+    },
+    "path_seg5_x1": {
+      "mae_train": 0.6333969849902181,
+      "n": 5269,
+      "model": "lgbm_path_seg5_x1.txt"
+    },
+    "path_seg5_y1": {
+      "mae_train": 0.6560154571830525,
+      "n": 5269,
+      "model": "lgbm_path_seg5_y1.txt"
+    },
+    "path_seg5_x2": {
+      "mae_train": 0.6421127481174357,
+      "n": 5269,
+      "model": "lgbm_path_seg5_x2.txt"
+    },
+    "path_seg5_y2": {
+      "mae_train": 0.6543434950297277,
+      "n": 5269,
+      "model": "lgbm_path_seg5_y2.txt"
+    },
+    "path_seg5_w": {
+      "mae_train": 0.05009180356156595,
+      "n": 5269,
+      "model": "lgbm_path_seg5_w.txt"
+    },
+    "path_seg6_x1": {
+      "mae_train": 0.559949817811458,
+      "n": 5269,
+      "model": "lgbm_path_seg6_x1.txt"
+    },
+    "path_seg6_y1": {
+      "mae_train": 0.5786215605426324,
+      "n": 5269,
+      "model": "lgbm_path_seg6_y1.txt"
+    },
+    "path_seg6_x2": {
+      "mae_train": 0.566754819253035,
+      "n": 5269,
+      "model": "lgbm_path_seg6_x2.txt"
+    },
+    "path_seg6_y2": {
+      "mae_train": 0.5786044033649648,
+      "n": 5269,
+      "model": "lgbm_path_seg6_y2.txt"
+    },
+    "path_seg6_w": {
+      "mae_train": 0.035978235920671266,
+      "n": 5269,
+      "model": "lgbm_path_seg6_w.txt"
+    },
+    "path_seg7_x1": {
+      "mae_train": 0.31790872046925717,
+      "n": 5269,
+      "model": "lgbm_path_seg7_x1.txt"
+    },
+    "path_seg7_y1": {
+      "mae_train": 0.32783335714908846,
+      "n": 5269,
+      "model": "lgbm_path_seg7_y1.txt"
+    },
+    "path_seg7_x2": {
+      "mae_train": 0.3217476830134821,
+      "n": 5269,
+      "model": "lgbm_path_seg7_x2.txt"
+    },
+    "path_seg7_y2": {
+      "mae_train": 0.3279749554367271,
+      "n": 5269,
+      "model": "lgbm_path_seg7_y2.txt"
+    },
+    "path_seg7_w": {
+      "mae_train": 0.019525212897131827,
+      "n": 5269,
+      "model": "lgbm_path_seg7_w.txt"
+    },
+    "path_seg8_x1": {
+      "mae_train": 0.08485701336656215,
+      "n": 5269,
+      "model": "lgbm_path_seg8_x1.txt"
+    },
+    "path_seg8_y1": {
+      "mae_train": 0.0836389671623078,
+      "n": 5269,
+      "model": "lgbm_path_seg8_y1.txt"
+    },
+    "path_seg8_x2": {
+      "mae_train": 0.08485701336656215,
+      "n": 5269,
+      "model": "lgbm_path_seg8_x2.txt"
+    },
+    "path_seg8_y2": {
+      "mae_train": 0.08416409396495032,
+      "n": 5269,
+      "model": "lgbm_path_seg8_y2.txt"
+    },
+    "path_seg8_w": {
+      "mae_train": 0.004376054267350198,
+      "n": 5269,
+      "model": "lgbm_path_seg8_w.txt"
+    },
+    "path_via0_x": {
+      "mae_train": 0.02917082641456471,
+      "n": 5269,
+      "model": "lgbm_path_via0_x.txt"
+    },
+    "path_via0_y": {
+      "mae_train": 0.017511983102259647,
+      "n": 5269,
+      "model": "lgbm_path_via0_y.txt"
+    },
+    "path_via1_x": {
+      "mae_train": 0.098871458092985,
+      "n": 5269,
+      "model": "lgbm_path_via1_x.txt"
+    },
+    "path_via1_y": {
+      "mae_train": 0.020122541161711412,
+      "n": 5269,
+      "model": "lgbm_path_via1_y.txt"
+    },
+    "path_via2_x": {
+      "mae_train": 0.7596232837861661,
+      "n": 5269,
+      "model": "lgbm_path_via2_x.txt"
+    },
+    "path_via2_y": {
+      "mae_train": 0.6598221209035809,
+      "n": 5269,
+      "model": "lgbm_path_via2_y.txt"
+    },
+    "path_via3_x": {
+      "mae_train": 0.6833840190702535,
+      "n": 5269,
+      "model": "lgbm_path_via3_x.txt"
+    },
+    "path_via3_y": {
+      "mae_train": 0.5632893991863659,
+      "n": 5269,
+      "model": "lgbm_path_via3_y.txt"
+    },
+    "path_via4_x": {
+      "mae_train": 0.30482162444483907,
+      "n": 5269,
+      "model": "lgbm_path_via4_x.txt"
+    },
+    "path_via4_y": {
+      "mae_train": 0.2691716322072305,
+      "n": 5269,
+      "model": "lgbm_path_via4_y.txt"
+    },
+    "path_via5_x": {
+      "mae_train": 0.29072677148379256,
+      "n": 5269,
+      "model": "lgbm_path_via5_x.txt"
+    },
+    "path_via5_y": {
+      "mae_train": 0.27021377082957615,
+      "n": 5269,
+      "model": "lgbm_path_via5_y.txt"
+    },
+    "path_via6_x": {
+      "mae_train": 0.29234451314702187,
+      "n": 5269,
+      "model": "lgbm_path_via6_x.txt"
+    },
+    "path_via6_y": {
+      "mae_train": 0.2607274959263573,
+      "n": 5269,
+      "model": "lgbm_path_via6_y.txt"
+    },
+    "path_via7_x": {
+      "mae_train": 0.2797590065694422,
+      "n": 5269,
+      "model": "lgbm_path_via7_x.txt"
+    },
+    "path_via7_y": {
+      "mae_train": 0.26180381326993934,
+      "n": 5269,
+      "model": "lgbm_path_via7_y.txt"
+    },
+    "path_via8_x": {
+      "mae_train": 0.24111109983022838,
+      "n": 5269,
+      "model": "lgbm_path_via8_x.txt"
+    },
+    "path_via8_y": {
+      "mae_train": 0.1843421878135243,
+      "n": 5269,
+      "model": "lgbm_path_via8_y.txt"
+    },
+    "path_via9_x": {
+      "mae_train": 0.23162239202237056,
+      "n": 5269,
+      "model": "lgbm_path_via9_x.txt"
+    },
+    "path_via9_y": {
+      "mae_train": 0.18514748409192103,
+      "n": 5269,
+      "model": "lgbm_path_via9_y.txt"
+    },
+    "path_via10_x": {
+      "mae_train": 0.17485382505885316,
+      "n": 5269,
+      "model": "lgbm_path_via10_x.txt"
+    },
+    "path_via10_y": {
+      "mae_train": 0.1314419917574583,
+      "n": 5269,
+      "model": "lgbm_path_via10_y.txt"
+    },
+    "path_via11_x": {
+      "mae_train": 0.16832288734425518,
+      "n": 5269,
+      "model": "lgbm_path_via11_x.txt"
+    },
+    "path_via11_y": {
+      "mae_train": 0.131984228692861,
+      "n": 5269,
+      "model": "lgbm_path_via11_y.txt"
+    }
+  },
+  "note": "Layout model trained on neural layout records. Inputs are part identities and the board outline. Targets are placement, rotation, copper pour, and RF copper paths. S-parameter labels are not used. Existing S-parameter models are unchanged."
+}

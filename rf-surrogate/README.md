@@ -4,7 +4,11 @@ Writable ML / RF cascade workspace for the SDR-repeater target board.
 
 Full project documentation (hard rules, training boards, layout, setup, cascade, and target routing) lives in the [repository root README](../README.md).
 
-The surrogate is trained on component placing, component rotation, and routing of RF copper. A worked example on the real do1xx SAW filter KiCad board is in [`examples/kicad-board/README.md`](../examples/kicad-board/README.md).
+The surrogate is trained on component placing, component rotation, copper pour, and routing of RF copper. A worked example on the real do1xx SAW filter KiCad board is in [`examples/kicad-board/README.md`](../examples/kicad-board/README.md).
+
+## Neural layout inference
+
+The trained layout model is in `models/v22_layout`. Inference lives in `tools/infer_layout_v22.py`, function `infer_layout()`. Inputs are component identities, the board outline, an optional band, and that model directory. The function writes four outputs: `copper_pour`, `rf_copper_paths`, `component_placement`, and `component_rotation`. The gated models in `models/v22_comp_fixed` still predict S-parameter deltas only. Training for the layout model is `tools/train_layout_v22.py`.
 
 ## Sample generator records
 
