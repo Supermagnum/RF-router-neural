@@ -72,7 +72,7 @@ Additional repos marked **train-local only** or **skip** in `rf-surrogate/refere
 | `rf-surrogate/target/` | Local SDR-repeater board + chain metadata (`SOURCE_COMMIT.txt`). Route I/O only here. |
 | `rf-surrogate/target/out/` | RF-re-place and autoroute outputs for the target. |
 | `rf-surrogate/reference/` | `SOURCES.md`, extracted RF chains (`chains/`). No upstream checkouts. |
-| `rf-surrogate/refs/` | Local read-only clones of example repos (not committed; clone separately). |
+| `rf-surrogate/refs/` | Local read-only clones of example repos. The do1xx SAW example PCB is committed; other clones are cloned separately. |
 | `rf-surrogate/samples/` | Generated placement variants + proxy labels / features for training. |
 | `rf-surrogate/index.parquet` | Sample index for the surrogate. |
 | `rf-surrogate/train/` | LightGBM surrogate (`surrogate_lgbm.py`) and placer proposals (`placer.py`). |
@@ -151,7 +151,7 @@ Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
 
 ## What is not in this repo
 
-- `rf-surrogate/refs/` example clones (multi-GB; see [`rf-surrogate/reference/SOURCES.md`](rf-surrogate/reference/SOURCES.md) for pins)
+- `rf-surrogate/refs/` example clones (multi-GB; see [`rf-surrogate/reference/SOURCES.md`](rf-surrogate/reference/SOURCES.md) for pins), except the committed do1xx SAW example board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`
 - `rf-surrogate/.venv/`, `rf-surrogate/tools/krt-venv/`, `__pycache__/`
 - Nested `rf-surrogate/tools/KiCadRoutingTools/` clone
 - Autoroute step dumps (`*.autoroute/`)

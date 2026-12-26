@@ -27,7 +27,14 @@ htmlcov/
 .vscode/
 
 # Read-only local clones (multi-GB); see rf-surrogate/reference/SOURCES.md
-rf-surrogate/refs/
+rf-surrogate/refs/*
+!rf-surrogate/refs/do1xx__sawfilter-mini-open/
+rf-surrogate/refs/do1xx__sawfilter-mini-open/*
+!rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/
+rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/*
+!rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/
+rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/*
+!rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb
 
 # Nested routing-tool checkout (clone separately)
 rf-surrogate/tools/KiCadRoutingTools/

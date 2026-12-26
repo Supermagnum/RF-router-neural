@@ -1,6 +1,6 @@
 # End-to-end example: one real KiCad board
 
-This walkthrough uses the open `do1xx/sawfilter-mini-open` SAW filter board. The board is small: two u.FL connectors and one 869 MHz SAW filter. The committed chain file is `rf-surrogate/reference/chains/do1xx__sawfilter-mini-open_saw.json`. The KiCad PCB itself lives in the local clone `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. Clones under `rf-surrogate/refs/` are not stored in this repository.
+This walkthrough uses the open `do1xx/sawfilter-mini-open` SAW filter board. The board is small: two u.FL connectors and one 869 MHz SAW filter. The committed chain file is `rf-surrogate/reference/chains/do1xx__sawfilter-mini-open_saw.json`. The committed KiCad PCB is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, taken from `do1xx/sawfilter-mini-open` at commit `8039068b460ef73f2b3181bd5ba4d0b6783d90a8`. That board is licensed CC-BY-NC-SA-4.0. Other clones under `rf-surrogate/refs/` stay local and uncommitted.
 
 The surrogate is trained on three layout degrees of freedom taken from boards like this one:
 
