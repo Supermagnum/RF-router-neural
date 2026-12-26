@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Walk through one real KiCad board from source layout to a trained prediction.
 
-Reads the do1xx SAW filter chain, the local source PCB, and two completed
-samples already in rf-surrogate/samples. Does not generate samples, run
-openEMS, or write files.
+Reads the do1xx SAW filter chain, the before-routing PCB, the finished source
+PCB, and two completed samples already in rf-surrogate/samples. Does not
+generate samples, run openEMS, or write files.
 """
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -22,6 +23,22 @@ from v22_comp_features import expanded_feat_vec, median_impute_apply  # noqa: E4
 from v22_features import ideal_s11_table  # noqa: E402
 
 CHAIN = SURR / "reference" / "chains" / "do1xx__sawfilter-mini-open_saw.json"
+BEFORE_ROUTING_PCB = (
+    SURR
+    / "refs"
+    / "do1xx__sawfilter-mini-open"
+    / "hardware"
+    / "3030"
+    / "sawfilter-mini-3030-open.before-routing.kicad_pcb"
+)
+FINISHED_PCB = (
+    SURR
+    / "refs"
+    / "do1xx__sawfilter-mini-open"
+    / "hardware"
+    / "3030"
+    / "sawfilter-mini-3030-open.kicad_pcb"
+)
 ANCHOR_ID = "do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463"
 WIDE_ID = "do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4"
 MODEL_DIR = SURR / "models" / "v22_comp_fixed"
@@ -40,6 +57,31 @@ def fmt(value, digits: int = 3) -> str:
     if value is None:
         return "null"
     return f"{float(value):.{digits}f}"
+
+
+def board_counts(path: Path) -> dict[str, int]:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    return {
+        "footprints": len(re.findall(r'\(footprint[\s"]', text)),
+        "segments": len(re.findall(r"\(segment[\s)]", text)),
+        "vias": len(re.findall(r"\(via[\s)]", text)),
+        "zones": len(re.findall(r"\n\t\(zone[\s)]", text)),
+        "pads": len(re.findall(r'\(pad[\s"]', text)),
+    }
+
+
+def print_board(label: str, path: Path) -> None:
+    counts = board_counts(path)
+    print(f"  {label}")
+    print(f"    pcb        {path.relative_to(REPO)}  exists={path.exists()}")
+    print(
+        "    counts     "
+        f"footprints={counts['footprints']}  "
+        f"segments={counts['segments']}  "
+        f"vias={counts['vias']}  "
+        f"zones={counts['zones']}  "
+        f"pads={counts['pads']}"
+    )
 
 
 def print_parts(title: str, parts: list[dict], keys: tuple[str, ...]) -> None:
@@ -79,10 +121,12 @@ def predict(sample_id: str) -> dict[str, float]:
 def main() -> None:
     chain = load_json(CHAIN)
     pcb = SURR / chain["board_path"]
-    print("1. Source KiCad board")
+    print("1. Test KiCad boards")
     print(f"  repo     {chain['repo']}")
     print(f"  chain    {CHAIN.relative_to(REPO)}")
-    print(f"  pcb      {pcb.relative_to(REPO)}  exists={pcb.exists()}")
+    print_board("before routing: copper-stripped, unrouted, no placed components", BEFORE_ROUTING_PCB)
+    print_board("finished test board: copper, routed, components placed", FINISHED_PCB)
+    print(f"  chain pcb {pcb.relative_to(REPO)}  exists={pcb.exists()}")
     print(f"  band     {chain['band']}  parts={chain['n_rf_parts']}  routed={chain['routed']}")
     print_parts(
         "  original placing and rotation",
@@ -101,6 +145,7 @@ def main() -> None:
         place = load_json(sdir / "placement.json")
         routes = load_json(sdir / "routes.json")
         print(f"\n  sample {sample_id}")
+        print_board("routed sample board", sdir / "board.kicad_pcb")
         print(f"  tag    {(place.get('family') or {}).get('tag')}")
         moves = place.get("moves_mm_deg") or {}
         if not moves:

@@ -35,6 +35,7 @@ rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/*
 !rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/
 rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/*
 !rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb
+!rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb
 
 # Nested routing-tool checkout (clone separately)
 rf-surrogate/tools/KiCadRoutingTools/
