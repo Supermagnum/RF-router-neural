@@ -433,7 +433,9 @@ That repository contains:
 - extracted RF chain JSON for the source boards
 - openEMS labeling, feature extraction, model training, and gate-check scripts
 - an end-to-end example on the `do1xx/sawfilter-mini-open` KiCad board in `examples/kicad-board/`
-- the example source PCB `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`
+- the before-routing test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`, which is copper-stripped, unrouted, and has no placed components
+- the finished test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, which has copper, routing, and placed components
+- the walkthrough boards after routing `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb` and `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`
 
 This Hugging Face dataset stores the completed sample records, electromagnetic labels, features, and trained model files. Other source KiCad clones stay local under `rf-surrogate/refs/` and are not stored in the GitHub repository.
 

@@ -1,6 +1,15 @@
 # End-to-end example: one real KiCad board
 
-This walkthrough uses the open `do1xx/sawfilter-mini-open` SAW filter board. The board is small: two u.FL connectors and one 869 MHz SAW filter. The committed chain file is `rf-surrogate/reference/chains/do1xx__sawfilter-mini-open_saw.json`. The committed KiCad PCB is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, taken from `do1xx/sawfilter-mini-open` at commit `8039068b460ef73f2b3181bd5ba4d0b6783d90a8`. That board is licensed CC-BY-NC-SA-4.0. Other clones under `rf-surrogate/refs/` stay local and uncommitted.
+This walkthrough uses the open `do1xx/sawfilter-mini-open` SAW filter board. The board is small: two u.FL connectors and one 869 MHz SAW filter. The committed chain file is `rf-surrogate/reference/chains/do1xx__sawfilter-mini-open_saw.json`. The finished KiCad PCB is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`, taken from `do1xx/sawfilter-mini-open` at commit `8039068b460ef73f2b3181bd5ba4d0b6783d90a8`. That board is licensed CC-BY-NC-SA-4.0. Other clones under `rf-surrogate/refs/` stay local and uncommitted.
+
+The example keeps these KiCad boards:
+
+- before routing: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. This is the copper-stripped unrouted test board before any routing or component placing.
+- finished test board: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. This board has copper, routing, and placed components.
+- after generated routing, source placing: `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb`
+- after generated routing, changed placing, rotation, and RF copper: `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`
+
+Generation reads the finished source PCB, strips the original toplevel copper, then writes a new `board.kicad_pcb` with the sample RF copper and placed components. The saved sample board is the after-routing file for that sample.
 
 The surrogate is trained on three layout degrees of freedom taken from boards like this one:
 
@@ -18,9 +27,11 @@ rf-surrogate/.venv/bin/python examples/kicad-board/walkthrough.py
 
 The script reads existing files only. It does not generate samples or run openEMS.
 
-## 1. Start from the source board
+## 1. Start from the test board
 
-The chain file records the original RF path:
+Before routing is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. That file keeps the board outline and has no copper traces, vias, zones, or placed components.
+
+The finished test board is `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. It has the original copper, routing, and placed components. The chain file records that original RF path:
 
 | Ref | Value | x mm | y mm | rotation deg |
 |---|---|---:|---:|---:|
@@ -28,19 +39,21 @@ The chain file records the original RF path:
 | X4 | SAW 869 MHz 3030 | 100.0 | 100.0 | 180 |
 | J7 | U.FL-R-SMT-1(80) | 104.7 | 100.0 | 180 |
 
-The source board copper has 2 RF segments, 40 vias, and a 4.260 mm routed length. Generation reads that chain and PCB, then writes a new sample under `rf-surrogate/samples/`.
+The finished board copper has 2 RF segments, 40 vias, and a 4.260 mm routed length. Generation reads that chain and finished PCB, then writes a new sample under `rf-surrogate/samples/`, including the routed `board.kicad_pcb`.
 
 ## 2. Generate placing, rotation, and RF copper variants
 
 The family anchor keeps the source placing and rotation, and writes a synthetic through-path:
 
 - sample `do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463`
+- routed board `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb`
 - `moves_mm_deg` is empty
 - RF copper is one 20.000 mm through segment from (90.000, 100.000) to (110.000, 100.000), width 0.300 mm, plus 4 ground vias
 
 A wide sample changes all three training inputs:
 
 - sample `do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4`
+- routed board `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`
 
 | Ref | dx mm | dy mm | drot deg | placed x mm | placed y mm | placed rotation deg |
 |---|---:|---:|---:|---:|---:|---:|

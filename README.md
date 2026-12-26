@@ -33,7 +33,7 @@ Current gated models live in `rf-surrogate/models/v22_comp_fixed`. Their inputs 
 
 ## End-to-end KiCad board example
 
-A complete walkthrough on the real `do1xx/sawfilter-mini-open` SAW filter board is in [`examples/kicad-board/README.md`](examples/kicad-board/README.md). It follows that board from source placing, rotation, and RF copper, through a generated wide sample, to an openEMS label and a trained-model prediction.
+A complete walkthrough on the real `do1xx/sawfilter-mini-open` SAW filter board is in [`examples/kicad-board/README.md`](examples/kicad-board/README.md). It follows that board from source placing, rotation, and RF copper, through a generated wide sample, to an openEMS label and a trained-model prediction. Before routing means the copper-stripped unrouted board with no placed components: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. The finished test board has copper, routing, and placed components: `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`. The generated walkthrough boards after routing are `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb` and `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`.
 
 ```bash
 rf-surrogate/.venv/bin/python examples/kicad-board/walkthrough.py
@@ -72,8 +72,8 @@ Additional repos marked **train-local only** or **skip** in `rf-surrogate/refere
 | `rf-surrogate/target/` | Local SDR-repeater board + chain metadata (`SOURCE_COMMIT.txt`). Route I/O only here. |
 | `rf-surrogate/target/out/` | RF-re-place and autoroute outputs for the target. |
 | `rf-surrogate/reference/` | `SOURCES.md`, extracted RF chains (`chains/`). No upstream checkouts. |
-| `rf-surrogate/refs/` | Local read-only clones of example repos. The do1xx SAW example PCB is committed; other clones are cloned separately. |
-| `rf-surrogate/samples/` | Generated placement variants + proxy labels / features for training. |
+| `rf-surrogate/refs/` | Local read-only clones of example repos. The do1xx SAW finished test board and the copper-stripped unrouted before-routing board are committed; other clones are cloned separately. |
+| `rf-surrogate/samples/` | Generated placement variants + proxy labels / features for training. The two walkthrough sample boards after routing are kept with the example. |
 | `rf-surrogate/index.parquet` | Sample index for the surrogate. |
 | `rf-surrogate/train/` | LightGBM surrogate (`surrogate_lgbm.py`) and placer proposals (`placer.py`). |
 | `rf-surrogate/train/out/` | Fitted models and reports. |
@@ -151,7 +151,7 @@ Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
 
 ## What is not in this repo
 
-- `rf-surrogate/refs/` example clones (multi-GB; see [`rf-surrogate/reference/SOURCES.md`](rf-surrogate/reference/SOURCES.md) for pins), except the committed do1xx SAW example board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb`
+- `rf-surrogate/refs/` example clones (multi-GB; see [`rf-surrogate/reference/SOURCES.md`](rf-surrogate/reference/SOURCES.md) for pins), except the committed do1xx SAW finished test board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb` and the before-routing board `rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb`. Before routing is the copper-stripped unrouted board with no placed components. The finished test board has copper, routing, and placed components. The walkthrough boards after routing are kept at `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_anchor_0__0bd09463/board.kicad_pcb` and `rf-surrogate/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__001875d4/board.kicad_pcb`.
 - `rf-surrogate/.venv/`, `rf-surrogate/tools/krt-venv/`, `__pycache__/`
 - Nested `rf-surrogate/tools/KiCadRoutingTools/` clone
 - Autoroute step dumps (`*.autoroute/`)
