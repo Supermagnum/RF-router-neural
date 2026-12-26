@@ -2,9 +2,13 @@
 
 Writable ML / RF cascade workspace for the SDR-repeater target board. This tree builds a placement/routing surrogate from open example boards, cascades vendor S-parameters for the target RF front-end, and routes **only** the local copy under `rf-surrogate/target/`.
 
+The surrogate is trained on component placing, component rotation, and routing of RF copper. Training samples start from open KiCad boards, then vary those three layout degrees of freedom. Electromagnetic labels come from simulating the resulting RF copper.
+
 ## Table of contents
 
 
+- [What the model is trained on](#what-the-model-is-trained-on)
+- [End-to-end KiCad board example](#end-to-end-kicad-board-example)
 - [Training / example boards](#training--example-boards)
 - [Layout](#layout)
 - [Setup (`.venv`)](#setup-venv)
@@ -13,6 +17,27 @@ Writable ML / RF cascade workspace for the SDR-repeater target board. This tree 
 - [Target routing](#target-routing)
 - [Known limitations](#known-limitations)
 - [What is not in this repo](#what-is-not-in-this-repo)
+
+
+## What the model is trained on
+
+Each training sample is a layout variant of a source KiCad board, or of a synthetic gen-v2.2 topology. Generation changes:
+
+- **component placing**: `placement.json` `moves_mm_deg` stores `dx` and `dy` in millimetres, and recovered placed coordinates `x_mm`, `y_mm`
+- **component rotation**: `moves_mm_deg` stores `drot` in degrees, and recovered parts store `rotation_deg`
+- **routing of RF copper**: `routes.json` stores the traces, segments, vias, and copper used for the simulation
+
+Labels are openEMS S-parameters of that RF copper, embedded with ideal parts. The gated models predict family-anchor deltas such as `dS21_435MHz` from features computed from the placed parts and routed copper. S-parameter labels are targets, not model inputs.
+
+Current gated models live in `rf-surrogate/models/v22_comp_fixed`. Their inputs are the RF-copper geometry features plus placing-move summaries (`comp_moves_n_log1p`, `comp_move_disp_log1p`) and missingness flags. Stored `features.json` records also include rotation summaries such as `comp_rot_abs_mean` and `comp_rot_nonzero_frac`.
+
+## End-to-end KiCad board example
+
+A complete walkthrough on the real `do1xx/sawfilter-mini-open` SAW filter board is in [`examples/kicad-board/README.md`](examples/kicad-board/README.md). It follows that board from source placing, rotation, and RF copper, through a generated wide sample, to an openEMS label and a trained-model prediction.
+
+```bash
+rf-surrogate/.venv/bin/python examples/kicad-board/walkthrough.py
+```
 
 
 ## Training / example boards
@@ -54,7 +79,8 @@ Additional repos marked **train-local only** or **skip** in `rf-surrogate/refere
 | `rf-surrogate/train/out/` | Fitted models and reports. |
 | `rf-surrogate/models/` | Vendor Touchstone S-parameter assets (project data). |
 | `rf-surrogate/models.py` / `rf-surrogate/cascade.py` | Load S-params and cascade TX/RX paths. |
-| `rf-surrogate/gen/` | Sample generation from reference chains. New samples write copper traces, copper zones, and placed component value, orientation, and placing. |
+| `rf-surrogate/gen/` | Sample generation from reference chains. New samples write RF copper traces, copper zones, and placed component value, rotation, and placing. |
+| `examples/kicad-board/` | End-to-end walkthrough on the do1xx SAW filter KiCad board. |
 | `rf-surrogate/tools/` | Feature extractors, proxy labeling, target route wrapper. |
 | `rf-surrogate/netlist/` | Exported netlist used by the cascade (not written into SDR-repeater). |
 | `rf-surrogate/out/` | Cascade sweep outputs (`cascade_sparams.*`). |
