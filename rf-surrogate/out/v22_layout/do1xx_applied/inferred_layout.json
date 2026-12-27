@@ -1,0 +1,349 @@
+{
+  "component_placement": [
+    {
+      "reference": "X4",
+      "footprint": "sawfilter:SAW_SMD3030-6P",
+      "kind": "crystal",
+      "value": "SAW 869 MHz 3030",
+      "rf_path": true,
+      "side": "top",
+      "x_mm": 99.37951242552359,
+      "y_mm": 99.87551128690842,
+      "rotation_deg": 160.86106210293366
+    },
+    {
+      "reference": "J8",
+      "footprint": "sawfilter:U.FL",
+      "kind": "connector",
+      "value": "U.FL-R-SMT-1(80)",
+      "rf_path": true,
+      "side": "top",
+      "x_mm": 97.08797542818384,
+      "y_mm": 99.73657522725125,
+      "rotation_deg": 358.9727601249874
+    },
+    {
+      "reference": "J7",
+      "footprint": "sawfilter:U.FL",
+      "kind": "connector",
+      "value": "U.FL-R-SMT-1(80)",
+      "rf_path": true,
+      "side": "top",
+      "x_mm": 103.45846322839839,
+      "y_mm": 99.79173681351098,
+      "rotation_deg": 172.36645080670468
+    }
+  ],
+  "component_rotation": [
+    {
+      "reference": "X4",
+      "rotation_deg": 160.86106210293366
+    },
+    {
+      "reference": "J8",
+      "rotation_deg": 358.9727601249874
+    },
+    {
+      "reference": "J7",
+      "rotation_deg": 172.36645080670468
+    }
+  ],
+  "copper_pour": {
+    "zones": [
+      {
+        "net": 0,
+        "net_name": "GND",
+        "layers": [
+          "F.Cu"
+        ],
+        "name": "GND",
+        "keepout": false,
+        "filled": false,
+        "outline": [
+          [
+            92.99977850429333,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            105.00022412528695
+          ],
+          [
+            92.99977850429333,
+            105.00022412528695
+          ]
+        ],
+        "n_outline_pts": 4,
+        "filled_polygons": [],
+        "n_filled_polygons": 0,
+        "n_filled_pts": 0
+      },
+      {
+        "net": 0,
+        "net_name": "GND",
+        "layers": [
+          "B.Cu"
+        ],
+        "name": "GND",
+        "keepout": false,
+        "filled": false,
+        "outline": [
+          [
+            92.99977850429333,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            105.00022412528695
+          ],
+          [
+            92.99977850429333,
+            105.00022412528695
+          ]
+        ],
+        "n_outline_pts": 4,
+        "filled_polygons": [],
+        "n_filled_polygons": 0,
+        "n_filled_pts": 0
+      }
+    ],
+    "pours": [
+      {
+        "net": 0,
+        "net_name": "GND",
+        "layers": [
+          "F.Cu"
+        ],
+        "name": "GND",
+        "keepout": false,
+        "filled": false,
+        "outline": [
+          [
+            92.99977850429333,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            105.00022412528695
+          ],
+          [
+            92.99977850429333,
+            105.00022412528695
+          ]
+        ],
+        "n_outline_pts": 4,
+        "filled_polygons": [],
+        "n_filled_polygons": 0,
+        "n_filled_pts": 0
+      },
+      {
+        "net": 0,
+        "net_name": "GND",
+        "layers": [
+          "B.Cu"
+        ],
+        "name": "GND",
+        "keepout": false,
+        "filled": false,
+        "outline": [
+          [
+            92.99977850429333,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            94.99980628572284
+          ],
+          [
+            107.00035814942967,
+            105.00022412528695
+          ],
+          [
+            92.99977850429333,
+            105.00022412528695
+          ]
+        ],
+        "n_outline_pts": 4,
+        "filled_polygons": [],
+        "n_filled_polygons": 0,
+        "n_filled_pts": 0
+      }
+    ],
+    "n_zones": 2,
+    "n_pours": 2,
+    "missing": false,
+    "source": "models/v22_layout",
+    "present_in_simulated_copper": false,
+    "note": "copper pour determined by the v22_layout neural model"
+  },
+  "rf_copper_paths": {
+    "segments": [
+      {
+        "x1_mm": 88.69936601994736,
+        "y1_mm": 100.10854416716228,
+        "x2_mm": 103.81558072753357,
+        "y2_mm": 100.93982088641793,
+        "width_mm": 0.3376349429365453,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": null,
+        "kind": "model_trace"
+      },
+      {
+        "x1_mm": 94.58951542697773,
+        "y1_mm": 98.22180329533758,
+        "x2_mm": 98.20129638812948,
+        "y2_mm": 96.84220094031299,
+        "width_mm": 0.16900914445141035,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": null,
+        "kind": "model_trace"
+      }
+    ],
+    "traces": [
+      {
+        "x1_mm": 88.69936601994736,
+        "y1_mm": 100.10854416716228,
+        "x2_mm": 103.81558072753357,
+        "y2_mm": 100.93982088641793,
+        "width_mm": 0.3376349429365453,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": null,
+        "kind": "model_trace"
+      },
+      {
+        "x1_mm": 94.58951542697773,
+        "y1_mm": 98.22180329533758,
+        "x2_mm": 98.20129638812948,
+        "y2_mm": 96.84220094031299,
+        "width_mm": 0.16900914445141035,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": null,
+        "kind": "model_trace"
+      }
+    ],
+    "vias": [
+      {
+        "x_mm": 89.8399275732587,
+        "y_mm": 100.2421956752828,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      },
+      {
+        "x_mm": 88.61638036473768,
+        "y_mm": 100.51621967700501,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      },
+      {
+        "x_mm": 105.00221413302118,
+        "y_mm": 100.88820249222769,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      },
+      {
+        "x_mm": 103.765278088266,
+        "y_mm": 101.15982010041265,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      },
+      {
+        "x_mm": 98.04071577322495,
+        "y_mm": 96.79143422512294,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      },
+      {
+        "x_mm": 97.27819516872145,
+        "y_mm": 96.84683169454011,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net": 0,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ]
+      }
+    ],
+    "n_segments": 2,
+    "n_traces": 2,
+    "n_vias": 6,
+    "missing": false,
+    "source": "models/v22_layout",
+    "traces_source": "v22_layout model"
+  },
+  "model_dir": "models/v22_layout",
+  "inference_file": "rf-surrogate/tools/infer_layout_v22.py",
+  "inference_function": "infer_layout",
+  "inputs": {
+    "n_parts": 3,
+    "board_outline_mm": [
+      93.0,
+      95.0,
+      107.0,
+      105.0
+    ],
+    "band": "UHF",
+    "part_fields": [
+      "reference",
+      "footprint",
+      "kind",
+      "value",
+      "rf_path",
+      "side"
+    ],
+    "unused_as_inputs": [
+      "x_mm",
+      "y_mm",
+      "rotation_deg",
+      "S-parameter labels"
+    ]
+  },
+  "outputs": [
+    "copper_pour",
+    "rf_copper_paths",
+    "component_placement",
+    "component_rotation"
+  ],
+  "pcb": "rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb"
+}

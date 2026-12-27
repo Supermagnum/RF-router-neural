@@ -1,0 +1,405 @@
+{
+  "example": "do1xx_sawfilter_mini_open_infer_layout_apply",
+  "inference_file": "rf-surrogate/tools/infer_layout_v22.py",
+  "inference_function": "infer_layout",
+  "source_before_routing": "rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb",
+  "applied_board": "rf-surrogate/out/v22_layout/do1xx_applied/sawfilter-mini-3030-open.inferred.kicad_pcb",
+  "drc_report": "rf-surrogate/out/v22_layout/do1xx_applied/sawfilter-mini-3030-open.inferred.drc.json",
+  "inferred_rf_segments_had_net": false,
+  "n_inferred_rf_segments_without_net": 2,
+  "inferred_placement": [
+    {
+      "reference": "X4",
+      "x_mm": 99.37951242552359,
+      "y_mm": 99.87551128690842,
+      "rotation_deg": 160.86106210293366
+    },
+    {
+      "reference": "J8",
+      "x_mm": 97.08797542818384,
+      "y_mm": 99.73657522725125,
+      "rotation_deg": 358.9727601249874
+    },
+    {
+      "reference": "J7",
+      "x_mm": 103.45846322839839,
+      "y_mm": 99.79173681351098,
+      "rotation_deg": 172.36645080670468
+    }
+  ],
+  "applied_placement": [
+    {
+      "reference": "X4",
+      "x_mm": 99.879508,
+      "y_mm": 99.875511,
+      "rotation_deg": 161.86106210293366
+    },
+    {
+      "reference": "J8",
+      "x_mm": 95.337975,
+      "y_mm": 99.835132,
+      "rotation_deg": -0.02723987501258307
+    },
+    {
+      "reference": "J7",
+      "x_mm": 104.358457,
+      "y_mm": 100.032555,
+      "rotation_deg": 175.6395521220415
+    }
+  ],
+  "placement_legalized_for_clearance": true,
+  "rotation_adjustments": [
+    {
+      "reference": "X4",
+      "inferred_rotation_deg": 160.86106210293366,
+      "applied_rotation_deg": 161.86106210293366
+    },
+    {
+      "reference": "J8",
+      "inferred_rotation_deg": -1.027239875012583,
+      "applied_rotation_deg": -0.02723987501258307
+    },
+    {
+      "reference": "J7",
+      "inferred_rotation_deg": 172.36645080670468,
+      "applied_rotation_deg": 175.6395521220415
+    }
+  ],
+  "remaining_courtyard_overlaps": [],
+  "copper_pour": {
+    "n_pours": 2,
+    "pours": [
+      {
+        "layer": "F.Cu",
+        "net_name": "GND",
+        "outline": [
+          [
+            93.0,
+            95.0
+          ],
+          [
+            107.0,
+            95.0
+          ],
+          [
+            107.0,
+            105.0
+          ],
+          [
+            93.0,
+            105.0
+          ]
+        ]
+      },
+      {
+        "layer": "B.Cu",
+        "net_name": "GND",
+        "outline": [
+          [
+            93.0,
+            95.0
+          ],
+          [
+            107.0,
+            95.0
+          ],
+          [
+            107.0,
+            105.0
+          ],
+          [
+            93.0,
+            105.0
+          ]
+        ]
+      }
+    ],
+    "fallback_full_board": false
+  },
+  "rf_copper": {
+    "inferred_segments_with_nets": [
+      {
+        "x1_mm": 88.69936601994736,
+        "y1_mm": 100.10854416716228,
+        "x2_mm": 103.81558072753357,
+        "y2_mm": 100.93982088641793,
+        "width_mm": 0.3376349429365453,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": "Net-(J8-In)",
+        "kind": "model_trace",
+        "net_assigned_by": "nearest_rf_pad_after_inference"
+      },
+      {
+        "x1_mm": 94.58951542697773,
+        "y1_mm": 98.22180329533758,
+        "x2_mm": 98.20129638812948,
+        "y2_mm": 96.84220094031299,
+        "width_mm": 0.16900914445141035,
+        "layer": "F.Cu",
+        "net": null,
+        "net_name": "Net-(J7-In)",
+        "kind": "model_trace",
+        "net_assigned_by": "nearest_rf_pad_after_inference"
+      }
+    ],
+    "generated_segments": [
+      {
+        "x1_mm": 100.896334,
+        "y1_mm": 100.208625,
+        "x2_mm": 102.862801,
+        "y2_mm": 99.918513,
+        "width_mm": 0.2,
+        "layer": "F.Cu",
+        "net_name": "Net-(J7-In)",
+        "net": 2,
+        "inferred_segment": {
+          "x1_mm": 94.58951542697773,
+          "y1_mm": 98.22180329533758,
+          "x2_mm": 98.20129638812948,
+          "y2_mm": 96.84220094031299,
+          "width_mm": 0.16900914445141035
+        }
+      },
+      {
+        "x1_mm": 96.837975,
+        "y1_mm": 99.835845,
+        "x2_mm": 96.837975,
+        "y2_mm": 99.542397,
+        "width_mm": 0.3376349429365453,
+        "layer": "F.Cu",
+        "net_name": "Net-(J8-In)",
+        "net": 3,
+        "inferred_segment": {
+          "x1_mm": 88.69936601994736,
+          "y1_mm": 100.10854416716228,
+          "x2_mm": 103.81558072753357,
+          "y2_mm": 100.93982088641793,
+          "width_mm": 0.3376349429365453
+        }
+      },
+      {
+        "x1_mm": 96.837975,
+        "y1_mm": 99.542397,
+        "x2_mm": 98.862682,
+        "y2_mm": 99.542397,
+        "width_mm": 0.3376349429365453,
+        "layer": "F.Cu",
+        "net_name": "Net-(J8-In)",
+        "net": 3,
+        "inferred_segment": {
+          "x1_mm": 88.69936601994736,
+          "y1_mm": 100.10854416716228,
+          "x2_mm": 103.81558072753357,
+          "y2_mm": 100.93982088641793,
+          "width_mm": 0.3376349429365453
+        }
+      }
+    ],
+    "rf_nets": {
+      "Net-(J7-In)": 2,
+      "Net-(J8-In)": 2
+    }
+  },
+  "vias": {
+    "n_vias": 6,
+    "vias": [
+      {
+        "inferred_x_mm": 89.8399275732587,
+        "inferred_y_mm": 100.2421956752828,
+        "x_mm": 97.6,
+        "y_mm": 98.35,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      },
+      {
+        "inferred_x_mm": 88.61638036473768,
+        "inferred_y_mm": 100.51621967700501,
+        "x_mm": 97.6,
+        "y_mm": 101.35,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      },
+      {
+        "inferred_x_mm": 105.00221413302118,
+        "inferred_y_mm": 100.88820249222769,
+        "x_mm": 100.8447562367204,
+        "y_mm": 102.61027793787059,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      },
+      {
+        "inferred_x_mm": 103.765278088266,
+        "inferred_y_mm": 101.15982010041265,
+        "x_mm": 101.965278088266,
+        "y_mm": 101.15982010041265,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      },
+      {
+        "inferred_x_mm": 98.04071577322495,
+        "inferred_y_mm": 96.79143422512294,
+        "x_mm": 98.49071577322495,
+        "y_mm": 96.79143422512294,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      },
+      {
+        "inferred_x_mm": 97.27819516872145,
+        "inferred_y_mm": 96.84683169454011,
+        "x_mm": 98.44492135767926,
+        "y_mm": 95.6801055055823,
+        "size_mm": 0.6,
+        "drill_mm": 0.3,
+        "net_name": "GND",
+        "net": 1,
+        "relocated": true
+      }
+    ]
+  },
+  "generated_copper_nets": {
+    "segments": [
+      {
+        "x1_mm": 100.896334,
+        "y1_mm": 100.208625,
+        "x2_mm": 102.862801,
+        "y2_mm": 99.918513,
+        "net_name": "Net-(J7-In)",
+        "net": 2,
+        "width_mm": 0.2
+      },
+      {
+        "x1_mm": 96.837975,
+        "y1_mm": 99.835845,
+        "x2_mm": 96.837975,
+        "y2_mm": 99.542397,
+        "net_name": "Net-(J8-In)",
+        "net": 3,
+        "width_mm": 0.337634
+      },
+      {
+        "x1_mm": 96.837975,
+        "y1_mm": 99.542397,
+        "x2_mm": 98.862682,
+        "y2_mm": 99.542397,
+        "net_name": "Net-(J8-In)",
+        "net": 3,
+        "width_mm": 0.337634
+      }
+    ],
+    "vias": [
+      {
+        "x_mm": 97.6,
+        "y_mm": 101.35,
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "x_mm": 98.444921,
+        "y_mm": 95.680105,
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "x_mm": 98.490715,
+        "y_mm": 96.791434,
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "x_mm": 101.965278,
+        "y_mm": 101.15982,
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "x_mm": 97.6,
+        "y_mm": 98.35,
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "x_mm": 100.844756,
+        "y_mm": 102.610277,
+        "net_name": "GND",
+        "net": 1
+      }
+    ],
+    "zones": [
+      {
+        "layer": "F.Cu",
+        "net_name": "GND",
+        "net": 1
+      },
+      {
+        "layer": "B.Cu",
+        "net_name": "GND",
+        "net": 1
+      }
+    ],
+    "n_netless_segments": 0,
+    "n_netless_vias": 0,
+    "n_netless_zones": 0
+  },
+  "pcbnew_unconnected_count": 0,
+  "kicad_cli": {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--refill-zones",
+      "--format",
+      "json",
+      "--severity-all",
+      "--output",
+      "/home/haaken/RF-router-neural/rf-surrogate/out/v22_layout/do1xx_applied/sawfilter-mini-3030-open.inferred.drc.json",
+      "/home/haaken/RF-router-neural/rf-surrogate/out/v22_layout/do1xx_applied/sawfilter-mini-3030-open.inferred.kicad_pcb"
+    ],
+    "returncode": 0,
+    "stdout": "Found 3 violations\nFound 0 unconnected items\nSaved DRC Report to /home/haaken/RF-router-neural/rf-surrogate/out/v22_layout/do1xx_applied/sawfilter-mini-3030-open.inferred.drc.json",
+    "stderr": "",
+    "n_violations": 3,
+    "n_errors": 0,
+    "n_warnings": 3,
+    "n_unconnected": 0,
+    "errors": [],
+    "warnings": [
+      {
+        "type": "lib_footprint_issues",
+        "description": "The current configuration does not include the footprint library 'sawfilter'",
+        "severity": "warning"
+      },
+      {
+        "type": "lib_footprint_issues",
+        "description": "The current configuration does not include the footprint library 'sawfilter'",
+        "severity": "warning"
+      },
+      {
+        "type": "lib_footprint_issues",
+        "description": "The current configuration does not include the footprint library 'sawfilter'",
+        "severity": "warning"
+      }
+    ],
+    "unconnected_items": [],
+    "connectivity_pass": true,
+    "drc_pass": true
+  },
+  "connectivity_pass": true,
+  "drc_pass": true,
+  "pass": true
+}
