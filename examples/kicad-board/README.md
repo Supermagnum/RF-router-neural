@@ -18,7 +18,7 @@ The surrogate is trained on layout degrees of freedom taken from boards like thi
 - copper pour
 - routing of RF copper
 
-Each completed sample stores those layouts, an openEMS label for the RF copper, and features computed from the placed parts and routed copper. The current gated S-parameter models in `rf-surrogate/models/v22_comp_fixed` read RF-copper geometry plus placing-move summaries. Layout inference uses the separate trained model in `rf-surrogate/models/v22_layout`.
+Each completed sample stores those layouts, an openEMS label for the RF copper, and features computed from the placed parts and routed copper. Current S-parameter models in `rf-surrogate/models/v23_measured` read measured RF-chain inputs from board copper. Those inputs come from `rf-surrogate/tools/measure_rf_chain.py`. Definitions are in `rf-surrogate/MEASURING.md`. The earlier `v22_comp_fixed` models still read generator `features.json` inputs and were left unchanged. Layout inference uses the separate trained model in `rf-surrogate/models/v22_layout`.
 
 Run the walkthrough from the repository root:
 
@@ -125,9 +125,9 @@ rf-surrogate/.venv/bin/python rf-surrogate/tools/infer_layout_v22.py --do1xx
 
 ## 5. Score the layout with the trained S-parameter model
 
-`features.json` stores RF-copper geometry from `routes.json` and component features from the placed parts, rotations, and moves. The gated `v22_comp_fixed` LightGBM models predict the same deltas from those layout features. Those models do not emit copper pour, RF paths, placement, or rotation.
+The walkthrough script still prints the earlier `v22_comp_fixed` score for this wide sample. `features.json` stores RF-copper geometry from `routes.json` and component features from the placed parts, rotations, and moves. The gated `v22_comp_fixed` LightGBM models predict the same deltas from those layout features. Those models do not emit copper pour, RF paths, placement, or rotation.
 
-On this wide sample the stored model predictions are:
+On this wide sample the stored `v22_comp_fixed` predictions are:
 
 | Target | Label dB | Prediction dB |
 |---|---:|---:|
@@ -136,4 +136,16 @@ On this wide sample the stored model predictions are:
 | dS21_870 | 0.2800 | 0.2152 |
 | dS11_870 | -0.0668 | -0.0520 |
 
-That is the end-to-end path: real KiCad board, generated placing and rotation, generated RF copper and pour, electromagnetic label, trained layout inference, trained S-parameter score.
+Current S-parameter models are `rf-surrogate/models/v23_measured`. They use measured copper from the board. Measure the finished do1xx board from the two connector pads:
+
+```bash
+python3 rf-surrogate/tools/measure_rf_chain.py \
+  rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb \
+  --start J8.1 --end J7.1
+```
+
+That command reads the KiCad board, `J8.1`, and `J7.1`. It does not read `features.json`. On this finished board the measured chain is connected, `path_length_mm` is 6.4, `chain_copper_length_mm` is 4.26, and `width_mean_mm` is 0.8.
+
+v23_measured then scores family-anchor deltas from the measured layout, the measured family reference layout, and their differences. Of 5285 labeled samples, 2405 were measured. Gen-v2.2 samples could not be measured, because those boards have no pads. Seven targets passed the unseen-board rule. `dS11_145` failed the no-change rule. Hold-out boards `cfbird/ULNA-Lband-2S` and `alicjamusial/LNA` were scored once at the end. SDR-repeater stayed out.
+
+That is the end-to-end path: real KiCad board, generated placing and rotation, generated RF copper and pour, electromagnetic label, trained layout inference, measured copper, trained S-parameter score.

@@ -1,0 +1,823 @@
+{
+  "model": "v23_measured",
+  "trained_utc": "2026-12-29T18:08:42Z",
+  "git_hash": "a17b0252773268b1a9aa1b909c4300668bb8cce4",
+  "algorithm": "LightGBM n_estimators=120 max_depth=5 learning_rate=0.07 random_state=22",
+  "input_keys_layout": [
+    "path_length_mm",
+    "chain_copper_length_mm",
+    "bend_count",
+    "stub_length_total_mm",
+    "return_via_count",
+    "return_via_min_mm",
+    "return_via_mean_mm",
+    "ground_gap_min_mm",
+    "ground_gap_mean_mm",
+    "width_mean_mm",
+    "width_min_mm",
+    "width_max_mm",
+    "z0_mean_ohm",
+    "z0_std_ohm",
+    "z0_min_ohm",
+    "z0_max_ohm",
+    "start_end_distance_mm",
+    "n_signal_vias",
+    "path_connected"
+  ],
+  "feature_names": [
+    "lay_path_length_mm",
+    "lay_chain_copper_length_mm",
+    "lay_bend_count",
+    "lay_stub_length_total_mm",
+    "lay_return_via_count",
+    "lay_return_via_min_mm",
+    "lay_return_via_mean_mm",
+    "lay_ground_gap_min_mm",
+    "lay_ground_gap_mean_mm",
+    "lay_width_mean_mm",
+    "lay_width_min_mm",
+    "lay_width_max_mm",
+    "lay_z0_mean_ohm",
+    "lay_z0_std_ohm",
+    "lay_z0_min_ohm",
+    "lay_z0_max_ohm",
+    "lay_start_end_distance_mm",
+    "lay_n_signal_vias",
+    "lay_path_connected",
+    "ref_path_length_mm",
+    "ref_chain_copper_length_mm",
+    "ref_bend_count",
+    "ref_stub_length_total_mm",
+    "ref_return_via_count",
+    "ref_return_via_min_mm",
+    "ref_return_via_mean_mm",
+    "ref_ground_gap_min_mm",
+    "ref_ground_gap_mean_mm",
+    "ref_width_mean_mm",
+    "ref_width_min_mm",
+    "ref_width_max_mm",
+    "ref_z0_mean_ohm",
+    "ref_z0_std_ohm",
+    "ref_z0_min_ohm",
+    "ref_z0_max_ohm",
+    "ref_start_end_distance_mm",
+    "ref_n_signal_vias",
+    "ref_path_connected",
+    "diff_path_length_mm",
+    "diff_chain_copper_length_mm",
+    "diff_bend_count",
+    "diff_stub_length_total_mm",
+    "diff_return_via_count",
+    "diff_return_via_min_mm",
+    "diff_return_via_mean_mm",
+    "diff_ground_gap_min_mm",
+    "diff_ground_gap_mean_mm",
+    "diff_width_mean_mm",
+    "diff_width_min_mm",
+    "diff_width_max_mm",
+    "diff_z0_mean_ohm",
+    "diff_z0_std_ohm",
+    "diff_z0_min_ohm",
+    "diff_z0_max_ohm",
+    "diff_start_end_distance_mm",
+    "diff_n_signal_vias",
+    "diff_path_connected"
+  ],
+  "units": {
+    "path_length_mm": "mm",
+    "chain_copper_length_mm": "mm",
+    "bend_count": "1",
+    "stub_length_total_mm": "mm",
+    "return_via_count": "1",
+    "return_via_min_mm": "mm",
+    "return_via_mean_mm": "mm",
+    "ground_gap_min_mm": "mm",
+    "ground_gap_mean_mm": "mm",
+    "width_mean_mm": "mm",
+    "width_min_mm": "mm",
+    "width_max_mm": "mm",
+    "z0_mean_ohm": "ohm",
+    "z0_std_ohm": "ohm",
+    "z0_min_ohm": "ohm",
+    "z0_max_ohm": "ohm",
+    "start_end_distance_mm": "mm",
+    "n_signal_vias": "1",
+    "series_hop_count": "1",
+    "path_connected": "1"
+  },
+  "allowed_range_training": {
+    "lay_path_length_mm": {
+      "min": 1.491591508232094,
+      "max": 25.39999999999999
+    },
+    "lay_chain_copper_length_mm": {
+      "min": 16.08534300000001,
+      "max": 49.514560203913646
+    },
+    "lay_bend_count": {
+      "min": 0.0,
+      "max": 4.0
+    },
+    "lay_stub_length_total_mm": {
+      "min": 0.0,
+      "max": 40.70769675593439
+    },
+    "lay_return_via_count": {
+      "min": 0.0,
+      "max": 12.0
+    },
+    "lay_return_via_min_mm": {
+      "min": 0.0005649861777976855,
+      "max": 4.840005796057708
+    },
+    "lay_return_via_mean_mm": {
+      "min": 0.5270233400806723,
+      "max": 22.42173295830308
+    },
+    "lay_ground_gap_min_mm": {
+      "min": 0.0,
+      "max": 34.46885796781339
+    },
+    "lay_ground_gap_mean_mm": {
+      "min": 0.0,
+      "max": 46.007178550516834
+    },
+    "lay_width_mean_mm": {
+      "min": 0.2,
+      "max": 0.7733333333333334
+    },
+    "lay_width_min_mm": {
+      "min": 0.2,
+      "max": 0.64
+    },
+    "lay_width_max_mm": {
+      "min": 0.2,
+      "max": 0.8
+    },
+    "lay_z0_mean_ohm": {
+      "min": 17.632972600542594,
+      "max": 129.79615751485414
+    },
+    "lay_z0_std_ohm": {
+      "min": 0.0,
+      "max": 3.7817332657563014
+    },
+    "lay_z0_min_ohm": {
+      "min": 17.087834869552225,
+      "max": 126.48330955763782
+    },
+    "lay_z0_max_ohm": {
+      "min": 20.358661255494443,
+      "max": 133.10900547207044
+    },
+    "lay_start_end_distance_mm": {
+      "min": 0.0,
+      "max": 67.91219724715027
+    },
+    "lay_n_signal_vias": {
+      "min": 0.0,
+      "max": 11.0
+    },
+    "lay_path_connected": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "ref_path_length_mm": {
+      "min": 1.9515255240126947,
+      "max": 20.32
+    },
+    "ref_chain_copper_length_mm": {
+      "min": 19.999999999999986,
+      "max": 28.029172775024865
+    },
+    "ref_bend_count": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "ref_stub_length_total_mm": {
+      "min": 0.0,
+      "max": 20.0
+    },
+    "ref_return_via_count": {
+      "min": 0.0,
+      "max": 6.0
+    },
+    "ref_return_via_min_mm": {
+      "min": 0.06654839160890089,
+      "max": 0.5099019513592802
+    },
+    "ref_return_via_mean_mm": {
+      "min": 2.485687368224511,
+      "max": 10.503540677342032
+    },
+    "ref_ground_gap_min_mm": {
+      "min": 0.0,
+      "max": 33.30125456200359
+    },
+    "ref_ground_gap_mean_mm": {
+      "min": 0.0,
+      "max": 40.09121786808817
+    },
+    "ref_width_mean_mm": {
+      "min": 0.3,
+      "max": 0.5
+    },
+    "ref_width_min_mm": {
+      "min": 0.3,
+      "max": 0.5
+    },
+    "ref_width_max_mm": {
+      "min": 0.3,
+      "max": 0.5
+    },
+    "ref_z0_mean_ohm": {
+      "min": 34.710540543522555,
+      "max": 121.095731459675
+    },
+    "ref_z0_std_ohm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "ref_z0_min_ohm": {
+      "min": 34.710540543522555,
+      "max": 121.095731459675
+    },
+    "ref_z0_max_ohm": {
+      "min": 34.710540543522555,
+      "max": 121.095731459675
+    },
+    "ref_start_end_distance_mm": {
+      "min": 0.0,
+      "max": 67.91219724715027
+    },
+    "ref_n_signal_vias": {
+      "min": 0.0,
+      "max": 2.0
+    },
+    "ref_path_connected": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "diff_path_length_mm": {
+      "min": -10.736150531882346,
+      "max": 11.28892908739424
+    },
+    "diff_chain_copper_length_mm": {
+      "min": -8.3850410705594,
+      "max": 29.514560203913646
+    },
+    "diff_bend_count": {
+      "min": -1.0,
+      "max": 4.0
+    },
+    "diff_stub_length_total_mm": {
+      "min": -20.0,
+      "max": 40.70769675593439
+    },
+    "diff_return_via_count": {
+      "min": -5.0,
+      "max": 10.0
+    },
+    "diff_return_via_min_mm": {
+      "min": -0.5087262650228322,
+      "max": 4.296114817789304
+    },
+    "diff_return_via_mean_mm": {
+      "min": -6.954070741201226,
+      "max": 18.593974011198192
+    },
+    "diff_ground_gap_min_mm": {
+      "min": -5.176123530975087,
+      "max": 4.463213573730964
+    },
+    "diff_ground_gap_mean_mm": {
+      "min": -5.960984952142034,
+      "max": 5.915960682428661
+    },
+    "diff_width_mean_mm": {
+      "min": -0.26,
+      "max": 0.47333333333333344
+    },
+    "diff_width_min_mm": {
+      "min": -0.3,
+      "max": 0.34
+    },
+    "diff_width_max_mm": {
+      "min": -0.25,
+      "max": 0.5
+    },
+    "diff_z0_mean_ohm": {
+      "min": -31.780596476468247,
+      "max": 19.858919523252283
+    },
+    "diff_z0_std_ohm": {
+      "min": 0.0,
+      "max": 3.7817332657563014
+    },
+    "diff_z0_min_ohm": {
+      "min": -33.028203760656126,
+      "max": 18.609557847975744
+    },
+    "diff_z0_max_ohm": {
+      "min": -25.542560055528853,
+      "max": 24.85636622435841
+    },
+    "diff_start_end_distance_mm": {
+      "min": -20.51619136224248,
+      "max": 30.55151594812011
+    },
+    "diff_n_signal_vias": {
+      "min": -2.0,
+      "max": 11.0
+    },
+    "diff_path_connected": {
+      "min": -1.0,
+      "max": 1.0
+    }
+  },
+  "missing_value_rules": "Missing values stay NaN. LightGBM treats NaN as missing. Do not replace missing values with 0.",
+  "frequencies_MHz": [
+    145,
+    435,
+    870,
+    1296
+  ],
+  "targets": [
+    "dS21_145",
+    "dS11_145",
+    "dS21_435",
+    "dS11_435",
+    "dS21_870",
+    "dS11_870",
+    "dS21_1296",
+    "dS11_1296"
+  ],
+  "passed_targets": [
+    "dS21_145",
+    "dS21_435",
+    "dS11_435",
+    "dS21_870",
+    "dS11_870",
+    "dS21_1296",
+    "dS11_1296"
+  ],
+  "dropped_inputs": [
+    {
+      "key": "stub_count",
+      "reason": "removed by rule before variance check"
+    },
+    {
+      "key": "series_hop_count",
+      "reason": "constant within source boards and therefore identifies the board"
+    },
+    {
+      "key": "dielectric_height_mm",
+      "reason": "removed by rule before variance check"
+    },
+    {
+      "key": "epsilon_r",
+      "reason": "removed by rule before variance check"
+    },
+    {
+      "key": "copper_thickness_mm",
+      "reason": "removed by rule before variance check"
+    }
+  ],
+  "n_train_rows": 2268,
+  "n_holdout_rows": 128,
+  "holdout_repos": [
+    "alicjamusial/LNA",
+    "cfbird/ULNA-Lband-2S"
+  ],
+  "cv_unseen_boards": {
+    "label": "cv_unseen_boards",
+    "n_rows": 2268,
+    "targets": {
+      "dS21_145": {
+        "n": 2268,
+        "mae_lgbm": 0.03895925450468273,
+        "mae_no_change": 0.12439413928886936,
+        "mae_linear": 0.07484384201689352,
+        "mae_v22_comp_fixed_measured": 0.11042244959320961,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8461353155757451,
+          "ci95": [
+            0.6970301306184917,
+            0.9328342273977117
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_145": {
+        "n": 2268,
+        "mae_lgbm": 0.010502331111044347,
+        "mae_no_change": 0.009385120963927544,
+        "mae_linear": 0.09062131845866926,
+        "mae_v22_comp_fixed_measured": 0.009390978398458611,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.7338426595085691,
+          "ci95": [
+            0.6092785035302263,
+            0.8339788389680981
+          ],
+          "n_source_boards": 17
+        },
+        "pass": false
+      },
+      "dS21_435": {
+        "n": 2268,
+        "mae_lgbm": 0.08094354921604752,
+        "mae_no_change": 0.16256282131038435,
+        "mae_linear": 0.2846892719251539,
+        "mae_v22_comp_fixed_measured": 0.15099782701624148,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.7932927248950375,
+          "ci95": [
+            0.6206459360408796,
+            0.9106094961301493
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_435": {
+        "n": 2268,
+        "mae_lgbm": 0.0912171311977353,
+        "mae_no_change": 0.24410306531461495,
+        "mae_linear": 0.26398906230508057,
+        "mae_v22_comp_fixed_measured": 0.19841337792233682,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8447845687934475,
+          "ci95": [
+            0.6900771268607726,
+            0.9382979317126539
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS21_870": {
+        "n": 2268,
+        "mae_lgbm": 0.19614864742803628,
+        "mae_no_change": 0.664332372615545,
+        "mae_linear": 0.5095654819120734,
+        "mae_v22_comp_fixed_measured": 0.6170249614513913,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8415754697501548,
+          "ci95": [
+            0.6828492223660869,
+            0.9343287083087817
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_870": {
+        "n": 2268,
+        "mae_lgbm": 0.03523828230288328,
+        "mae_no_change": 0.11089810135755372,
+        "mae_linear": 0.10587343368984506,
+        "mae_v22_comp_fixed_measured": 0.09356518605142232,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8341506641888636,
+          "ci95": [
+            0.67057288567178,
+            0.9358885219297439
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS21_1296": {
+        "n": 1379,
+        "mae_lgbm": 0.29880655317821914,
+        "mae_no_change": 0.5704383872707105,
+        "mae_linear": 6.15054149309019,
+        "mae_v22_comp_fixed_measured": 0.46942312688889254,
+        "pairs": {
+          "n_pairs": 45033,
+          "accuracy": 0.8078076077543135,
+          "ci95": [
+            0.6701332388131959,
+            0.9080255267125666
+          ],
+          "n_source_boards": 13
+        },
+        "pass": true
+      },
+      "dS11_1296": {
+        "n": 1379,
+        "mae_lgbm": 0.04791165316633409,
+        "mae_no_change": 0.11063596533577624,
+        "mae_linear": 0.5746536320514821,
+        "mae_v22_comp_fixed_measured": 0.07045675780139135,
+        "pairs": {
+          "n_pairs": 45033,
+          "accuracy": 0.8847067705904559,
+          "ci95": [
+            0.8524891765536508,
+            0.913772374540793
+          ],
+          "n_source_boards": 13
+        },
+        "pass": true
+      }
+    }
+  },
+  "cv_real_boards": {
+    "label": "cv_real_boards",
+    "n_rows": 2268,
+    "targets": {
+      "dS21_145": {
+        "n": 2268,
+        "mae_lgbm": 0.03895925450468273,
+        "mae_no_change": 0.12439413928886936,
+        "mae_linear": 0.07484384201689352,
+        "mae_v22_comp_fixed_measured": 0.11042244959320961,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8461353155757451,
+          "ci95": [
+            0.6970301306184917,
+            0.9328342273977117
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_145": {
+        "n": 2268,
+        "mae_lgbm": 0.010502331111044347,
+        "mae_no_change": 0.009385120963927544,
+        "mae_linear": 0.09062131845866926,
+        "mae_v22_comp_fixed_measured": 0.009390978398458611,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.7338426595085691,
+          "ci95": [
+            0.6092785035302263,
+            0.8339788389680981
+          ],
+          "n_source_boards": 17
+        },
+        "pass": false
+      },
+      "dS21_435": {
+        "n": 2268,
+        "mae_lgbm": 0.08094354921604752,
+        "mae_no_change": 0.16256282131038435,
+        "mae_linear": 0.2846892719251539,
+        "mae_v22_comp_fixed_measured": 0.15099782701624148,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.7932927248950375,
+          "ci95": [
+            0.6206459360408796,
+            0.9106094961301493
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_435": {
+        "n": 2268,
+        "mae_lgbm": 0.0912171311977353,
+        "mae_no_change": 0.24410306531461495,
+        "mae_linear": 0.26398906230508057,
+        "mae_v22_comp_fixed_measured": 0.19841337792233682,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8447845687934475,
+          "ci95": [
+            0.6900771268607726,
+            0.9382979317126539
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS21_870": {
+        "n": 2268,
+        "mae_lgbm": 0.19614864742803628,
+        "mae_no_change": 0.664332372615545,
+        "mae_linear": 0.5095654819120734,
+        "mae_v22_comp_fixed_measured": 0.6170249614513913,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8415754697501548,
+          "ci95": [
+            0.6828492223660869,
+            0.9343287083087817
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS11_870": {
+        "n": 2268,
+        "mae_lgbm": 0.03523828230288328,
+        "mae_no_change": 0.11089810135755372,
+        "mae_linear": 0.10587343368984506,
+        "mae_v22_comp_fixed_measured": 0.09356518605142232,
+        "pairs": {
+          "n_pairs": 116232,
+          "accuracy": 0.8341506641888636,
+          "ci95": [
+            0.67057288567178,
+            0.9358885219297439
+          ],
+          "n_source_boards": 17
+        },
+        "pass": true
+      },
+      "dS21_1296": {
+        "n": 1379,
+        "mae_lgbm": 0.29880655317821914,
+        "mae_no_change": 0.5704383872707105,
+        "mae_linear": 6.15054149309019,
+        "mae_v22_comp_fixed_measured": 0.46942312688889254,
+        "pairs": {
+          "n_pairs": 45033,
+          "accuracy": 0.8078076077543135,
+          "ci95": [
+            0.6701332388131959,
+            0.9080255267125666
+          ],
+          "n_source_boards": 13
+        },
+        "pass": true
+      },
+      "dS11_1296": {
+        "n": 1379,
+        "mae_lgbm": 0.04791165316633409,
+        "mae_no_change": 0.11063596533577624,
+        "mae_linear": 0.5746536320514821,
+        "mae_v22_comp_fixed_measured": 0.07045675780139135,
+        "pairs": {
+          "n_pairs": 45033,
+          "accuracy": 0.8847067705904559,
+          "ci95": [
+            0.8524891765536508,
+            0.913772374540793
+          ],
+          "n_source_boards": 13
+        },
+        "pass": true
+      }
+    }
+  },
+  "cv_gen_v22": {
+    "targets": {}
+  },
+  "holdout": {
+    "label": "holdout",
+    "n_rows": 128,
+    "targets": {
+      "dS21_145": {
+        "n": 128,
+        "mae_lgbm": 0.028309155545795807,
+        "mae_no_change": 0.12077190419716277,
+        "mae_linear": 0.07638200553912186,
+        "mae_v22_comp_fixed_measured": 0.11540652718395022,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.9371639784946236,
+          "ci95": [
+            0.9229756418696511,
+            0.9519560741249142
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS11_145": {
+        "n": 128,
+        "mae_lgbm": 0.0026219082672092778,
+        "mae_no_change": 0.0034556745308028736,
+        "mae_linear": 0.015759802395281207,
+        "mae_v22_comp_fixed_measured": 0.005606695721380575,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.8125,
+          "ci95": [
+            0.8110599078341014,
+            0.8140013726835964
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS21_435": {
+        "n": 128,
+        "mae_lgbm": 0.037657440750611657,
+        "mae_no_change": 0.15115794954726264,
+        "mae_linear": 0.11731491506653512,
+        "mae_v22_comp_fixed_measured": 0.17774103787854278,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.8978494623655914,
+          "ci95": [
+            0.8821593153390388,
+            0.9142072752230611
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS11_435": {
+        "n": 128,
+        "mae_lgbm": 0.05677636393858382,
+        "mae_no_change": 0.234774331527461,
+        "mae_linear": 0.15394877514047875,
+        "mae_v22_comp_fixed_measured": 0.23144608881831152,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.8948252688172043,
+          "ci95": [
+            0.8775510204081632,
+            0.91283459162663
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS21_870": {
+        "n": 128,
+        "mae_lgbm": 0.1369285912402871,
+        "mae_no_change": 0.6263616083065104,
+        "mae_linear": 0.3550590964844856,
+        "mae_v22_comp_fixed_measured": 0.5174520721470977,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.9391801075268817,
+          "ci95": [
+            0.9262672811059908,
+            0.9526424159231297
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS11_870": {
+        "n": 128,
+        "mae_lgbm": 0.02156429815317617,
+        "mae_no_change": 0.10661970113140234,
+        "mae_linear": 0.061680890240594206,
+        "mae_v22_comp_fixed_measured": 0.0770603775909958,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.9405241935483871,
+          "ci95": [
+            0.9313658201784488,
+            0.9493087557603687
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS21_1296": {
+        "n": 128,
+        "mae_lgbm": 0.15550373150089852,
+        "mae_no_change": 0.4895946123595768,
+        "mae_linear": 5.8229188961775105,
+        "mae_v22_comp_fixed_measured": 0.4790113416481229,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.917002688172043,
+          "ci95": [
+            0.9065174456879526,
+            0.9279341111873713
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      },
+      "dS11_1296": {
+        "n": 128,
+        "mae_lgbm": 0.03148722515825776,
+        "mae_no_change": 0.10046132660743001,
+        "mae_linear": 0.43225138976034105,
+        "mae_v22_comp_fixed_measured": 0.08907682355578261,
+        "pairs": {
+          "n_pairs": 2976,
+          "accuracy": 0.8874327956989247,
+          "ci95": [
+            0.8222514812376563,
+            0.9553877831159918
+          ],
+          "n_source_boards": 2
+        },
+        "pass": true
+      }
+    }
+  },
+  "license": "Training boards keep their source licenses. Model files are provided for local Freerouting use.",
+  "note": "Inputs are layout measurements, reference-layout measurements, and their differences. Reference S-parameters are not inputs."
+}

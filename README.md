@@ -4,10 +4,13 @@ Writable ML / RF cascade workspace for the SDR-repeater target board. This tree 
 
 The surrogate is trained on component placing, component rotation, copper pour, and routing of RF copper. Training samples start from open KiCad boards, then vary those layout degrees of freedom. Electromagnetic labels come from simulating the resulting RF copper. Neural layout records in `features.json` and `data/train.parquet` store per-part `x_mm`/`y_mm`, `rotation_deg`, recovered pour zones, and routed segments, traces, and vias.
 
+Current S-parameter models in `rf-surrogate/models/v23_measured` use measured RF-chain inputs from board copper. Those inputs come from `rf-surrogate/tools/measure_rf_chain.py`. Definitions are in `rf-surrogate/MEASURING.md`. The measuring tool reads the KiCad board, the start pad, and the end pad. Generator `features.json` is not an input to v23_measured.
+
 ## Table of contents
 
 
 - [What the model is trained on](#what-the-model-is-trained-on)
+- [Measured RF-chain inputs](#measured-rf-chain-inputs)
 - [Neural layout inference](#neural-layout-inference)
 - [End-to-end KiCad board example](#end-to-end-kicad-board-example)
 - [Training / example boards](#training--example-boards)
@@ -16,6 +19,8 @@ The surrogate is trained on component placing, component rotation, copper pour, 
 - [Current data status](#current-data-status)
 - [Cascade](#cascade)
 - [Target routing](#target-routing)
+- [v23 measured gates](#v23-measured-gates)
+- [v22 final gates](#v22-final-gates)
 - [Known limitations](#known-limitations)
 - [What is not in this repo](#what-is-not-in-this-repo)
 
@@ -29,9 +34,34 @@ Each training sample is a layout variant of a source KiCad board, or of a synthe
 - **routing of RF copper**: `routes.json` stores the traces, segments, vias, and copper used for the simulation
 - **copper pour**: recovered pour zones are stored in `features.json` `copper_pour` and in parquet `layout_copper_pour`
 
-Labels are openEMS S-parameters of that RF copper, embedded with ideal parts. The gated S-parameter models predict family-anchor deltas such as `dS21_435MHz` from features computed from the placed parts and routed copper. S-parameter labels are targets, not model inputs.
+Labels are openEMS S-parameters of that RF copper, embedded with ideal parts. S-parameter labels are targets, not model inputs.
 
-Current gated S-parameter models live in `rf-surrogate/models/v22_comp_fixed`. Their inputs are the RF-copper geometry features plus placing-move summaries (`comp_moves_n_log1p`, `comp_move_disp_log1p`) and missingness flags. Stored `features.json` records also include rotation summaries such as `comp_rot_abs_mean` and `comp_rot_nonzero_frac`. Those models keep the 47-input vector and predict S-parameter deltas only.
+Current S-parameter models live in `rf-surrogate/models/v23_measured`. They predict family-anchor deltas such as `dS21_435` from measured copper on the sample board and on the family reference board, plus the difference of those two measured vectors. Training used 2268 measured rows. Hold-out boards `cfbird/ULNA-Lband-2S` and `alicjamusial/LNA` were kept out of training and scored once at the end. SDR-repeater stayed out of training and validation.
+
+The earlier gated models in `rf-surrogate/models/v22_comp_fixed` still exist and were left unchanged. Their inputs are generator RF-copper geometry features plus placing-move summaries (`comp_moves_n_log1p`, `comp_move_disp_log1p`) and missingness flags. Stored `features.json` records also include rotation summaries such as `comp_rot_abs_mean` and `comp_rot_nonzero_frac`. Those models keep the 47-input vector and predict S-parameter deltas only. They are not the current measured-input models.
+
+## Measured RF-chain inputs
+
+`rf-surrogate/tools/measure_rf_chain.py` measures path length, chain copper length, bends, stub length, return vias, ground gap, width, characteristic impedance, start-end distance, signal vias, and whether the start-to-end copper path is connected. Missing values stay missing. Definitions are in `rf-surrogate/MEASURING.md`.
+
+```bash
+python3 rf-surrogate/tools/measure_rf_chain.py --self-test
+python3 rf-surrogate/tools/measure_rf_chain.py \
+  rf-surrogate/refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb \
+  --start J8.1 --end J7.1
+```
+
+The measuring tool requires KiCad `pcbnew`. It does not read `features.json`, `placement.json`, generator recipes, or stored S-parameters.
+
+Before training, `rf-surrogate/tools/check_label_geometry_v23.py` checked that stored openEMS labels match board copper and `routes.json`. The check set of 100 samples had 0 failures. The full labeled set of 5285 samples had 0 failures. The pass rule was a fail rate of at most 5 percent. The label check passed.
+
+`rf-surrogate/tools/measure_samples_v23.py` then measured labeled samples. Of 5285 labeled samples, 2405 were measured. The other 2880 could not be measured:
+
+- 2081 boards have no pads. Gen-v2.2 boards, and some stripped real-board samples, contain copper and vias but no footprints or pads. No gen-v2.2 sample could be measured, because those boards have no pads.
+- 703 remaining tracks sit only on power or ground nets.
+- 96 boards had pads, but the walked chain nets had no tracks.
+
+Training is `rf-surrogate/tools/train_v23_measured.py`. Delivery of the trained files, report, and test vectors is `rf-surrogate/tools/deliver_v23_measured.py`. The delivery directory is `/home/haaken/rf-neural-1357-work/v23_measured/`. That directory is outside this repository.
 
 ## Neural layout inference
 
@@ -105,12 +135,15 @@ Additional repos marked **train-local only** or **skip** in `rf-surrogate/refere
 | `rf-surrogate/index.parquet` | Sample index for the surrogate. |
 | `rf-surrogate/train/` | LightGBM surrogate (`surrogate_lgbm.py`) and placer proposals (`placer.py`). Layout inference is `rf-surrogate/tools/infer_layout_v22.py`. |
 | `rf-surrogate/models/v22_layout/` | Trained layout model that determines copper pour, RF copper paths, component placement, and component rotation. |
+| `rf-surrogate/models/v23_measured/` | Current S-parameter models trained on measured RF-chain inputs. |
+| `rf-surrogate/models/v22_comp_fixed/` | Earlier S-parameter models trained on generator `features.json` inputs. Left unchanged. |
+| `rf-surrogate/MEASURING.md` | Definitions for measured RF-chain inputs. |
 | `rf-surrogate/train/out/` | Fitted models and reports. |
 | `rf-surrogate/models/` | Vendor Touchstone S-parameter assets (project data). |
 | `rf-surrogate/models.py` / `rf-surrogate/cascade.py` | Load S-params and cascade TX/RX paths. |
 | `rf-surrogate/gen/` | Sample generation from reference chains. New samples write RF copper traces, copper zones, and placed component value, rotation, and placing. |
 | `examples/kicad-board/` | End-to-end walkthrough on the do1xx SAW filter KiCad board. |
-| `rf-surrogate/tools/` | Feature extractors, proxy labeling, target route wrapper. |
+| `rf-surrogate/tools/` | Measuring, feature extractors, proxy labeling, target route wrapper. Current measuring tool is `measure_rf_chain.py`. |
 | `rf-surrogate/netlist/` | Exported netlist used by the cascade (not written into SDR-repeater). |
 | `rf-surrogate/out/` | Cascade sweep outputs (`cascade_sparams.*`). |
 
@@ -133,6 +166,7 @@ pip install -r requirements.lock
 - **openEMS / CSXCAD:** **not installed** on this host (`ModuleNotFoundError`; no `openEMS` on PATH). Details in `rf-surrogate/tools/openems_status.md`. Replace proxy labels with openEMS when available.
 - **Surrogate:** LightGBM models in `rf-surrogate/train/out/` were fit on the proxy-labeled sample index (see `rf-surrogate/train/out/surrogate_report.json`).
 - **Target pin:** SDR-repeater @ `7e73d47` (`rf-surrogate/target/SOURCE_COMMIT.txt`). Entire `PCB/sdr-repeater/` tree is **excluded from training**.
+- **v23_measured:** stored v2.2 openEMS labels were kept. 2405 of 5285 labeled samples were measured from board copper. Current S-parameter models are `rf-surrogate/models/v23_measured`.
 
 ## Cascade
 
@@ -148,6 +182,27 @@ python tools/target_route.py
 
 Never run routers against boards under `rf-surrogate/refs/` or the upstream SDR-repeater checkout.
 
+## v23 measured gates
+
+The pass rule is applied to GroupKFold scores on source boards not used to fit that fold. A target passes when model error is lower than always answering no change, lower than the linear model, pairwise accuracy is at least 65 percent, and the 95 percent interval lower end is above 50 percent.
+
+On 2268 measured training rows, seven targets passed: `dS21_145`, `dS21_435`, `dS11_435`, `dS21_870`, `dS11_870`, `dS21_1296`, and `dS11_1296`. `dS11_145` failed the no-change rule: unseen-board MAE was 0.0105, while always answering no change had MAE 0.0094. Most `dS11_145` deltas are already near zero.
+
+Hold-out boards `cfbird/ULNA-Lband-2S` and `alicjamusial/LNA` contributed 128 rows and were scored once at the end. SDR-repeater stayed out. No gen-v2.2 score is available, because those boards have no pads and could not be measured.
+
+| Target | n | MAE | No-change MAE | Linear MAE | Pair accuracy | Pass |
+|---|---:|---:|---:|---:|---:|---|
+| dS21_145 | 2268 | 0.0390 | 0.1244 | 0.0748 | 0.846 | yes |
+| dS11_145 | 2268 | 0.0105 | 0.0094 | 0.0906 | 0.734 | no |
+| dS21_435 | 2268 | 0.0809 | 0.1626 | 0.2847 | 0.793 | yes |
+| dS11_435 | 2268 | 0.0912 | 0.2441 | 0.2640 | 0.845 | yes |
+| dS21_870 | 2268 | 0.1961 | 0.6643 | 0.5096 | 0.842 | yes |
+| dS11_870 | 2268 | 0.0352 | 0.1109 | 0.1059 | 0.834 | yes |
+| dS21_1296 | 1379 | 0.2988 | 0.5704 | 6.1505 | 0.808 | yes |
+| dS11_1296 | 1379 | 0.0479 | 0.1106 | 0.5747 | 0.885 | yes |
+
+Delivery of the report, models, measuring tool, and 120 test vectors is `/home/haaken/rf-neural-1357-work/v23_measured/`.
+
 ## v22 final gates
 
 Direct dB gates use shuffled GroupKFold by board and a board bootstrap for spread. Complex dS11 is excluded from the gates and the FLAT check. Rows with |S11| > 1 are kept and flagged as mesh artefacts.
@@ -158,7 +213,9 @@ Dataset: [https://huggingface.co/datasets/Supermag/rf-surrogate-openems](https:/
 
 ## Known limitations
 
-1296 MHz is the weakest band. Only boards that cover 1296 MHz contribute rows (3475 of 5269 scored rows), and few source boards are L-band. dS21_1296 has an average error under its gate, but the board-to-board spread is large, so the score is less reliable on a new board.
+For v23_measured, `dS11_145` failed the no-change rule. Measured training also covers 2405 of 5285 labeled samples. Gen-v2.2 samples could not be measured, because those boards have no pads.
+
+The v22 notes below describe the earlier generator-feature models. 1296 MHz is the weakest band. Only boards that cover 1296 MHz contribute rows (3475 of 5269 scored rows), and few source boards are L-band. dS21_1296 has an average error under its gate, but the board-to-board spread is large, so the score is less reliable on a new board.
 
 | Model | Target | MAE | Gate | Bootstrap std |
 |---|---|---:|---:|---:|
@@ -184,3 +241,4 @@ Suggested fix: add more L-band source boards covering 1.2-1.3 GHz.
 - `rf-surrogate/.venv/`, `rf-surrogate/tools/krt-venv/`, `__pycache__/`
 - Nested `rf-surrogate/tools/KiCadRoutingTools/` clone
 - Autoroute step dumps (`*.autoroute/`)
+- Delivery directory `/home/haaken/rf-neural-1357-work/v23_measured/` (outside this repository)
