@@ -356,6 +356,14 @@ def rotate_local(lx: float, ly: float, rot_deg: float) -> tuple[float, float]:
     return lx * c + ly * s, -lx * s + ly * c
 
 
+def unrotate_local(dx: float, dy: float, rot_deg: float) -> tuple[float, float]:
+    """Inverse of rotate_local: board offset back to footprint-local coords."""
+    th = math.radians(float(rot_deg))
+    c = math.cos(th)
+    s = math.sin(th)
+    return dx * c - dy * s, dx * s + dy * c
+
+
 def pad_world(
     fx: float, fy: float, frot: float, px: float, py: float
 ) -> tuple[float, float]:
@@ -775,6 +783,125 @@ def outline_from_pcbnew(path: Path) -> dict[str, Any] | None:
     }
 
 
+def _polyset_rings(poly) -> list[dict[str, Any]]:
+    rings = []
+    if poly is None:
+        return rings
+    n = int(poly.OutlineCount()) if hasattr(poly, "OutlineCount") else 0
+    for i in range(n):
+        ol = poly.COutline(i)
+        pts = [[ol.CPoint(j).x / 1e6, ol.CPoint(j).y / 1e6] for j in range(ol.PointCount())]
+        if pts and pts[0] != pts[-1]:
+            pts.append(pts[0])
+        holes = []
+        nh = int(poly.HoleCount(i)) if hasattr(poly, "HoleCount") else 0
+        for h in range(nh):
+            ho = poly.CHole(i, h)
+            hpts = [[ho.CPoint(j).x / 1e6, ho.CPoint(j).y / 1e6] for j in range(ho.PointCount())]
+            if hpts and hpts[0] != hpts[-1]:
+                hpts.append(hpts[0])
+            if len(hpts) >= 4:
+                holes.append(hpts)
+        if len(pts) >= 4:
+            rings.append({"pts": pts, "holes": holes})
+    return rings
+
+
+def attach_pcbnew_geometry(board_rec: dict[str, Any], path: Path) -> dict[str, Any]:
+    """Replace pad world positions and courtyard polygons with KiCad pcbnew values.
+
+    The text parser follows drawing centre-lines. KiCad courtyard DRC uses the
+    courtyard polygon from pcbnew, which differs by the courtyard stroke.
+    Pads are matched by footprint order so duplicate pad numbers stay distinct.
+    """
+    try:
+        import pcbnew
+    except ImportError:
+        return board_rec
+    board = pcbnew.LoadBoard(str(path))
+    if board is None:
+        return board_rec
+    by_fp = {fp.GetReference(): fp for fp in board.GetFootprints()}
+    for part in board_rec.get("parts") or []:
+        fp = by_fp.get(part.get("reference") or "")
+        if fp is None:
+            continue
+        kpads = list(fp.Pads())
+        pads = part.get("pads") or []
+        if len(kpads) == len(pads):
+            pairs = list(zip(pads, kpads))
+        else:
+            unused = list(kpads)
+            pairs = []
+            for pad in pads:
+                num = str(pad.get("number") or "")
+                best_i = None
+                best_d = 1e9
+                for i, kp in enumerate(unused):
+                    if str(kp.GetNumber()) != num:
+                        continue
+                    pos = kp.GetPosition()
+                    d = (float(pad.get("x_mm") or 0) - pos.x / 1e6) ** 2 + (
+                        float(pad.get("y_mm") or 0) - pos.y / 1e6
+                    ) ** 2
+                    if d < best_d:
+                        best_d = d
+                        best_i = i
+                if best_i is None:
+                    continue
+                pairs.append((pad, unused.pop(best_i)))
+        fx = float(fp.GetPosition().x) / 1e6
+        fy = float(fp.GetPosition().y) / 1e6
+        frot = float(fp.GetOrientationDegrees())
+        part["x_mm"] = fx
+        part["y_mm"] = fy
+        part["rotation_deg"] = frot
+        part["side"] = "bottom" if fp.IsFlipped() else "top"
+        part["layer"] = "B.Cu" if fp.IsFlipped() else "F.Cu"
+        for pad, kp in pairs:
+            pos = kp.GetPosition()
+            wx, wy = pos.x / 1e6, pos.y / 1e6
+            pad["x_mm"] = wx
+            pad["y_mm"] = wy
+            lx, ly = unrotate_local(wx - fx, wy - fy, frot)
+            pad["lx_mm"] = lx
+            pad["ly_mm"] = ly
+            try:
+                pad["net_name"] = kp.GetNetname() or pad.get("net_name") or ""
+            except Exception:
+                pass
+        layer = pcbnew.B_CrtYd if fp.IsFlipped() else pcbnew.F_CrtYd
+        rings = _polyset_rings(fp.GetCourtyard(layer))
+        if not rings:
+            part["courtyard"] = {
+                "pts": [],
+                "holes": [],
+                "rings": [],
+                "w_mm": 0.0,
+                "h_mm": 0.0,
+                "bbox": None,
+                "from_fp": False,
+                "source": "pcbnew",
+            }
+            continue
+        all_pts = [p for ring in rings for p in ring["pts"]]
+        xs = [p[0] for p in all_pts]
+        ys = [p[1] for p in all_pts]
+        bbox = [min(xs), min(ys), max(xs), max(ys)]
+        part["courtyard"] = {
+            "pts": rings[0]["pts"],
+            "holes": rings[0]["holes"],
+            "rings": rings,
+            "w_mm": float(bbox[2] - bbox[0]),
+            "h_mm": float(bbox[3] - bbox[1]),
+            "bbox": bbox,
+            "from_fp": True,
+            "source": "pcbnew",
+        }
+    board_rec["geometry_source"] = "pcbnew"
+    return board_rec
+
+
 def load_place_board(path: Path) -> dict[str, Any]:
     """Load a placement graph record straight from a .kicad_pcb file.
 
@@ -880,7 +1007,7 @@ def load_place_board(path: Path) -> dict[str, Any]:
         kicad_outline = outline_from_pcbnew(path)
         if kicad_outline and float(kicad_outline.get("area_mm2") or 0) > float(outline.get("area_mm2") or 0):
             outline = kicad_outline
-    return {
+    rec = {
         "path": str(path),
         "parts": parts,
         "nets": {str(k): v for k, v in nets.items()},
@@ -888,3 +1015,4 @@ def load_place_board(path: Path) -> dict[str, Any]:
         "keepouts": keepouts,
         "n_parts": len(parts),
     }
+    return attach_pcbnew_geometry(rec, path)

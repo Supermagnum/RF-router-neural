@@ -1,0 +1,3047 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T10:59:17",
+    "ignored_checks": [
+        {
+            "description": "Board edge clearance violation",
+            "key": "copper_edge_clearance"
+        },
+        {
+            "description": "Hole clearance violation",
+            "key": "hole_clearance"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "key": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "key": "silk_edge_clearance"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "linht-hw.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint U13",
+                    "pos": {
+                        "x": 115.065,
+                        "y": 70.23
+                    },
+                    "uuid": "001604b3-d5b1-448f-bfae-219c39997144"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 117.89,
+                        "y": 93.84
+                    },
+                    "uuid": "009e8e40-62e7-4ad4-a24b-c9671fed5ba4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L8",
+                    "pos": {
+                        "x": 132.4975,
+                        "y": 87.21
+                    },
+                    "uuid": "01bff9f8-7d7f-4636-a867-60c245650535"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 134.075,
+                        "y": 97.58
+                    },
+                    "uuid": "02337156-a029-4362-8fcb-24c2ffc90496"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 129.2725,
+                        "y": 93.2775
+                    },
+                    "uuid": "0452735c-4f7c-46d9-8394-7c3bc03bc665"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 116.355,
+                        "y": 91.475
+                    },
+                    "uuid": "0470c6f2-1261-439a-b3b1-4b8b99340d2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R44",
+                    "pos": {
+                        "x": 139.525,
+                        "y": 133.1175
+                    },
+                    "uuid": "0f5ac91b-a91b-4390-b3a2-5ac57399a9fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C54",
+                    "pos": {
+                        "x": 132.9825,
+                        "y": 85.81
+                    },
+                    "uuid": "0f9cce33-75d0-4d4a-8d12-81f45b789860"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB6",
+                    "pos": {
+                        "x": 145.6,
+                        "y": 130.0
+                    },
+                    "uuid": "120c62e7-2a02-4ca0-a959-f79a063f4641"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 122.8375,
+                        "y": 86.4125
+                    },
+                    "uuid": "12951a2c-0f64-4763-8c8c-8601ce99d464"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 107.325,
+                        "y": 88.75
+                    },
+                    "uuid": "139f8e5e-9962-4e31-b160-6daba51311ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 102.525,
+                        "y": 139.8
+                    },
+                    "uuid": "15f79054-8332-42d8-bb67-02d14155acfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C64",
+                    "pos": {
+                        "x": 105.6325,
+                        "y": 127.63
+                    },
+                    "uuid": "19792853-e2b9-4ae6-a953-fcea0cb08c86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 134.0225,
+                        "y": 88.61
+                    },
+                    "uuid": "19bae3d5-3684-4bb0-b942-37df8734f17b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C56",
+                    "pos": {
+                        "x": 133.4625,
+                        "y": 80.09
+                    },
+                    "uuid": "1a34cd97-af9f-4262-9b5f-a48e9af6bc8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 132.495,
+                        "y": 113.58
+                    },
+                    "uuid": "1a64c94d-1291-4bbe-9337-bf74a92e10dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint U9",
+                    "pos": {
+                        "x": 135.3725,
+                        "y": 69.47
+                    },
+                    "uuid": "1aca9dae-2486-4aa4-917a-071bb14df04a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 140.575,
+                        "y": 136.1675
+                    },
+                    "uuid": "1d480991-37b8-4491-bf52-30bc0a4c6196"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 138.725,
+                        "y": 93.34
+                    },
+                    "uuid": "1fe39dc7-8497-4911-8cd1-a9bb424ead5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 140.145,
+                        "y": 108.88
+                    },
+                    "uuid": "20ccbf88-9881-4d9b-8d23-2d0bc6f3be4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 113.5025,
+                        "y": 116.13
+                    },
+                    "uuid": "20d6277c-eacd-40d2-b60c-a9d5833a4235"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 135.175,
+                        "y": 97.58
+                    },
+                    "uuid": "220f7d0d-abcb-47f0-8f3b-3eefa468593c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 137.4225,
+                        "y": 69.94
+                    },
+                    "uuid": "24195368-e5af-4754-bd80-5d21480ffad9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB1",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 53.9
+                    },
+                    "uuid": "2484b052-5644-4de5-886c-54860d1ea83a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 128.005,
+                        "y": 84.94
+                    },
+                    "uuid": "2502ce4f-5918-4ee3-a05d-c3eb649295d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 138.2225,
+                        "y": 88.785
+                    },
+                    "uuid": "25419f5b-0d82-4475-a187-4870e0ba3cd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C63",
+                    "pos": {
+                        "x": 105.8725,
+                        "y": 122.03
+                    },
+                    "uuid": "2544fe86-11fe-46d8-b6ad-19d9e70dfc07"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 118.96,
+                        "y": 91.94
+                    },
+                    "uuid": "2b87b962-0b51-402b-86f1-3101c81ede0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J14",
+                    "pos": {
+                        "x": 106.125,
+                        "y": 82.0
+                    },
+                    "uuid": "301bc1ce-4051-48db-bf10-a31051b3a3af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C53",
+                    "pos": {
+                        "x": 133.8625,
+                        "y": 104.12
+                    },
+                    "uuid": "321ecfbf-b648-4849-9219-90c45319df16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint L9",
+                    "pos": {
+                        "x": 119.4775,
+                        "y": 104.06
+                    },
+                    "uuid": "335d41f9-b5b6-4c10-8130-3913752ea8f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C62",
+                    "pos": {
+                        "x": 105.8725,
+                        "y": 123.63
+                    },
+                    "uuid": "3502a07b-8cd2-4991-b2d8-0ab6f53e46ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C77",
+                    "pos": {
+                        "x": 116.1775,
+                        "y": 99.86
+                    },
+                    "uuid": "3858c470-c4f0-4f7b-9f2e-bf93656c5d1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 138.725,
+                        "y": 94.34
+                    },
+                    "uuid": "38755161-85b0-402a-9ad4-ca43d994b012"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 135.3725,
+                        "y": 66.91
+                    },
+                    "uuid": "3892914f-b563-415f-8769-1975e177c3a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 138.725,
+                        "y": 95.34
+                    },
+                    "uuid": "3975f0f0-9d11-4b27-832a-5cfd2e66b192"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L7",
+                    "pos": {
+                        "x": 132.9825,
+                        "y": 74.2825
+                    },
+                    "uuid": "3a35165b-c617-4fae-9d45-ef081894b86a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 136.915,
+                        "y": 104.145
+                    },
+                    "uuid": "3b12e60f-d7c2-44fe-b645-785ed7e4d7d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H9",
+                    "pos": {
+                        "x": 143.025,
+                        "y": 115.6
+                    },
+                    "uuid": "3b66a81b-f942-43ab-a202-12962498c275"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 143.025,
+                        "y": 68.3
+                    },
+                    "uuid": "3bff78d7-d67f-49e7-9486-b366d77a9822"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 131.3325,
+                        "y": 100.455
+                    },
+                    "uuid": "3dd4dbea-3d3f-48b4-a99d-c1ecedbc0d44"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DFN_QFN'",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 138.8825,
+                        "y": 75.53
+                    },
+                    "uuid": "3e755924-04d1-498e-85dc-85377a4ab5f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint FB1",
+                    "pos": {
+                        "x": 131.165,
+                        "y": 114.4225
+                    },
+                    "uuid": "3efe1a86-6980-4848-8b39-406acf79cca6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R29",
+                    "pos": {
+                        "x": 128.005,
+                        "y": 83.99
+                    },
+                    "uuid": "3f9a4c76-b135-4744-b647-10962ec7ea24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 117.265,
+                        "y": 63.19
+                    },
+                    "uuid": "40b9da71-54b7-48aa-a58c-73e8e1ae198a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Crystal'",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 128.695,
+                        "y": 96.08
+                    },
+                    "uuid": "452dec72-de30-4d40-bff1-05a1aa0e34ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C87",
+                    "pos": {
+                        "x": 115.645,
+                        "y": 108.18
+                    },
+                    "uuid": "47469c26-0e41-4d50-ac8a-e0b7f8b1c9f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 116.25,
+                        "y": 88.625
+                    },
+                    "uuid": "480b3d7d-b8c3-4274-9f80-36bb9732c597"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C71",
+                    "pos": {
+                        "x": 111.4975,
+                        "y": 98.4
+                    },
+                    "uuid": "4dd80b06-6b92-4ec1-b4a5-4bbab63c3890"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB4",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 150.1
+                    },
+                    "uuid": "4e68b5bb-7821-4ace-be24-31f3d46425a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 113.5025,
+                        "y": 114.26
+                    },
+                    "uuid": "4f0d5e66-d1be-4604-908f-598c918dc5c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C60",
+                    "pos": {
+                        "x": 110.8,
+                        "y": 61.1
+                    },
+                    "uuid": "5071085a-8639-4980-ab30-8f4075458c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 122.8375,
+                        "y": 85.4125
+                    },
+                    "uuid": "50df73be-af4a-4664-afc1-72b1a685ad11"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R58",
+                    "pos": {
+                        "x": 136.525,
+                        "y": 78.4
+                    },
+                    "uuid": "52f8d5ed-1f74-4dea-9542-3b6690290b15"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 114.735,
+                        "y": 84.14
+                    },
+                    "uuid": "541a4bc0-7713-4cb2-a911-bb66fac5ead3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C73",
+                    "pos": {
+                        "x": 111.2175,
+                        "y": 100.58
+                    },
+                    "uuid": "54347a71-7c3b-4a28-834f-012c9538c424"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 116.565,
+                        "y": 64.59
+                    },
+                    "uuid": "5444fc5d-afcc-4e93-a92b-4d71974f322f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R55",
+                    "pos": {
+                        "x": 141.705,
+                        "y": 79.79
+                    },
+                    "uuid": "56685719-9dff-4ce1-828a-ef501df26364"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C49",
+                    "pos": {
+                        "x": 129.1925,
+                        "y": 81.01
+                    },
+                    "uuid": "5731f2f1-5c18-4bdf-a50f-8c0ce46f5f6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 140.145,
+                        "y": 107.93
+                    },
+                    "uuid": "57921072-29fc-4bd6-9ba7-4afbcdbdda48"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 140.165,
+                        "y": 109.83
+                    },
+                    "uuid": "58d14694-2ed1-4c9d-a3b3-7175b1b3afd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R64",
+                    "pos": {
+                        "x": 111.005,
+                        "y": 108.3
+                    },
+                    "uuid": "5d93b07c-8164-46eb-a09c-77433ec7ce03"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R65",
+                    "pos": {
+                        "x": 111.955,
+                        "y": 108.3
+                    },
+                    "uuid": "5f561673-1c03-463b-a00f-8d5801df4aff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 128.0075,
+                        "y": 85.9
+                    },
+                    "uuid": "608ea3d1-bc9a-4ceb-af37-348ff7bfbff3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C84",
+                    "pos": {
+                        "x": 111.6675,
+                        "y": 111.6
+                    },
+                    "uuid": "6136845d-e197-4400-910a-83d8f88256a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 117.965,
+                        "y": 63.89
+                    },
+                    "uuid": "62473210-64e0-466d-85d9-0664786176db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C52",
+                    "pos": {
+                        "x": 132.9825,
+                        "y": 88.61
+                    },
+                    "uuid": "647f9b07-aaa7-4601-afa1-3f0fa22d506f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 132.975,
+                        "y": 97.58
+                    },
+                    "uuid": "66485fe1-8d54-4f05-99ee-29d7dc571d2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 131.7225,
+                        "y": 88.6175
+                    },
+                    "uuid": "6672a83d-65e8-4366-9de6-1ee7533442e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C51",
+                    "pos": {
+                        "x": 130.5925,
+                        "y": 79.14
+                    },
+                    "uuid": "6850d5a2-2b64-4bdb-b313-2db6b9eba368"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C76",
+                    "pos": {
+                        "x": 116.1775,
+                        "y": 97.86
+                    },
+                    "uuid": "68898aa3-e8dc-480d-aa3c-fe9496482b97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R36",
+                    "pos": {
+                        "x": 118.625,
+                        "y": 89.08
+                    },
+                    "uuid": "693808fc-a7f5-439c-83ab-a04c9cce084a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C66",
+                    "pos": {
+                        "x": 132.5025,
+                        "y": 72.32
+                    },
+                    "uuid": "6bda4c9a-d1bc-4f95-bd40-a0c37f1fb5ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 111.195,
+                        "y": 114.3
+                    },
+                    "uuid": "73f89549-1b5e-4217-a0cb-c3ae6fbe94d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 105.705,
+                        "y": 119.44
+                    },
+                    "uuid": "78a3c8b8-457a-4b9d-8938-17315f40f4cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R49",
+                    "pos": {
+                        "x": 110.825,
+                        "y": 62.07
+                    },
+                    "uuid": "7900b5a2-97b1-4b6c-8126-9403a1b62c67"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R63",
+                    "pos": {
+                        "x": 110.055,
+                        "y": 108.3
+                    },
+                    "uuid": "7a367a92-508c-4846-bebf-aebc9c8efc0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R50",
+                    "pos": {
+                        "x": 110.425,
+                        "y": 64.0
+                    },
+                    "uuid": "7c367a74-235c-4481-b01d-cca2a7212307"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 115.3925,
+                        "y": 114.28
+                    },
+                    "uuid": "7c923004-0395-43ce-9928-a98bfe893d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 127.8875,
+                        "y": 77.21
+                    },
+                    "uuid": "7e7d87a5-3e9f-482b-93ca-e0c3ef52d7e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 126.655,
+                        "y": 96.01
+                    },
+                    "uuid": "80d0e821-9f8c-4378-a33e-b814158a423d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 123.2725,
+                        "y": 82.9825
+                    },
+                    "uuid": "81003892-242c-4797-9f80-19ee8fb99c33"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L5",
+                    "pos": {
+                        "x": 128.005,
+                        "y": 83.03
+                    },
+                    "uuid": "830fcbe3-f8b9-477c-97f5-40acdff89871"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 105.705,
+                        "y": 120.44
+                    },
+                    "uuid": "831ec6c0-5370-47ca-92b5-e41648c4cff7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 135.755,
+                        "y": 83.84
+                    },
+                    "uuid": "83ac8fc7-9133-4dd3-ba1b-da346135f4e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 122.775,
+                        "y": 133.23
+                    },
+                    "uuid": "83ebd95b-cb75-4643-ae77-58fef415c704"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 143.525,
+                        "y": 139.8
+                    },
+                    "uuid": "84a4f8e0-1055-4647-a3ac-09a2670f62d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 136.175,
+                        "y": 97.56
+                    },
+                    "uuid": "893df3e1-eaac-4a41-9b0b-af9e7b69a5bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R48",
+                    "pos": {
+                        "x": 115.945,
+                        "y": 84.79
+                    },
+                    "uuid": "8aaf9398-df50-490a-abbc-9d14858ac828"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 130.7225,
+                        "y": 88.6175
+                    },
+                    "uuid": "8b0b478b-56b9-4c51-a5eb-21d9c2d18310"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R46",
+                    "pos": {
+                        "x": 108.5675,
+                        "y": 104.06
+                    },
+                    "uuid": "8b5a8d31-01c5-40a1-8302-cf712e02fc89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 116.155,
+                        "y": 92.975
+                    },
+                    "uuid": "8b986744-f4b5-49f6-9331-1e5e41fe40e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DFN_QFN'",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 135.6075,
+                        "y": 109.33
+                    },
+                    "uuid": "8d126d6e-5b54-4c3d-9679-f7b0cedda17b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R54",
+                    "pos": {
+                        "x": 130.9575,
+                        "y": 110.955
+                    },
+                    "uuid": "8de57684-23a0-4743-8f24-6cc187d71ff1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 114.265,
+                        "y": 62.29
+                    },
+                    "uuid": "8e7beb45-26c8-4fca-92ac-98c527d618c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C58",
+                    "pos": {
+                        "x": 133.4625,
+                        "y": 79.12
+                    },
+                    "uuid": "8fff1b44-39e3-49a4-87a6-f390edd73a98"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Oscillator'",
+            "items": [
+                {
+                    "description": "Footprint Y2",
+                    "pos": {
+                        "x": 137.945,
+                        "y": 114.66
+                    },
+                    "uuid": "9241517f-50dd-4717-8d0c-73d229164516"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 107.085,
+                        "y": 93.9
+                    },
+                    "uuid": "927eb5ec-9caf-4a6b-b1d0-16097b55cc01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DFN_QFN'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 138.8825,
+                        "y": 82.2425
+                    },
+                    "uuid": "94a13b8f-4d34-4c60-841d-3b1f251659fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C86",
+                    "pos": {
+                        "x": 113.6375,
+                        "y": 111.6
+                    },
+                    "uuid": "99a8a5fa-374d-4a63-8952-18626720f7e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 105.825,
+                        "y": 58.4
+                    },
+                    "uuid": "a0bbd9af-6c07-4323-814f-35eeefc97697"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Filter'",
+            "items": [
+                {
+                    "description": "Footprint FL1",
+                    "pos": {
+                        "x": 136.9975,
+                        "y": 64.76
+                    },
+                    "uuid": "a238bafd-f383-4061-a660-e4289f5aba1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 119.395,
+                        "y": 93.83
+                    },
+                    "uuid": "a26ddf66-9828-4c9f-b7a3-8270fae786fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L2",
+                    "pos": {
+                        "x": 135.3225,
+                        "y": 88.1975
+                    },
+                    "uuid": "a31ad15d-8076-4aab-afae-3b2401a36a69"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Diode_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 115.945,
+                        "y": 82.57
+                    },
+                    "uuid": "a4208a46-1b90-441c-b579-fc84a0a1477b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 138.725,
+                        "y": 91.84
+                    },
+                    "uuid": "a5af8670-a6fa-4904-8577-275e8ba02f32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 112.475,
+                        "y": 57.0
+                    },
+                    "uuid": "a9a59064-6137-403e-acf8-b0bad5dd924b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R43",
+                    "pos": {
+                        "x": 139.475,
+                        "y": 138.1075
+                    },
+                    "uuid": "a9c70dd8-3bb7-4d1a-b27c-3942bb73ee91"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R52",
+                    "pos": {
+                        "x": 140.165,
+                        "y": 110.78
+                    },
+                    "uuid": "aa8957ae-cb1c-4169-ba6b-f8ed0fb95dac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C65",
+                    "pos": {
+                        "x": 105.445,
+                        "y": 132.42
+                    },
+                    "uuid": "ad381639-4182-4240-8b92-c07f37bb7e70"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint FB2",
+                    "pos": {
+                        "x": 131.9875,
+                        "y": 103.545
+                    },
+                    "uuid": "b0cabb4e-f89b-41d2-9576-0558dfaf3161"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 129.595,
+                        "y": 104.98
+                    },
+                    "uuid": "b2e39dfa-db53-4002-9099-4ed774d5d23f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C83",
+                    "pos": {
+                        "x": 115.6175,
+                        "y": 111.6
+                    },
+                    "uuid": "b352f367-dfa9-4ff6-8cfa-f69a4b42f911"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C81",
+                    "pos": {
+                        "x": 115.9775,
+                        "y": 105.06
+                    },
+                    "uuid": "b3d51249-ce00-4bc4-b281-8e143dd34af5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 119.48,
+                        "y": 76.4
+                    },
+                    "uuid": "b4fc4e38-5b85-478e-871d-ada077bdf938"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 129.2725,
+                        "y": 90.2775
+                    },
+                    "uuid": "b9b4d521-e062-455c-8ee2-7a089db5fd13"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C78",
+                    "pos": {
+                        "x": 133.43,
+                        "y": 113.58
+                    },
+                    "uuid": "bc43fcaf-9e61-4d7f-a1b0-c15a0bb45e3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 129.595,
+                        "y": 104.03
+                    },
+                    "uuid": "bca72ce1-5d55-481a-8fd2-01c2cf58b419"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R51",
+                    "pos": {
+                        "x": 114.735,
+                        "y": 82.24
+                    },
+                    "uuid": "bdee06ca-a507-404e-a1c6-d2790fb62ee6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 108.565,
+                        "y": 106.04
+                    },
+                    "uuid": "be19051e-7af0-433b-831f-2677e628f714"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 105.935,
+                        "y": 90.4
+                    },
+                    "uuid": "bedd5fe5-dadd-4349-8909-636ef3773690"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 129.2725,
+                        "y": 92.2775
+                    },
+                    "uuid": "bf44364f-d2fb-4f4d-8029-81e9523f612c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C61",
+                    "pos": {
+                        "x": 137.115,
+                        "y": 116.89
+                    },
+                    "uuid": "bfc8df28-19a3-49c5-84e1-87bff04f2e6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 114.4425,
+                        "y": 114.28
+                    },
+                    "uuid": "c062102c-15dc-4c0c-a099-1f9ea86b75a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 123.425,
+                        "y": 91.9
+                    },
+                    "uuid": "c2454d87-45de-43f5-b9bc-815a1e56a33e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 138.825,
+                        "y": 61.6
+                    },
+                    "uuid": "c2cfd976-1272-4f57-b0d4-b0e7552c072a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 123.225,
+                        "y": 112.9
+                    },
+                    "uuid": "c38c49be-286e-41ef-86e7-b5afc8823dac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C50",
+                    "pos": {
+                        "x": 130.5925,
+                        "y": 75.19
+                    },
+                    "uuid": "c4b3a34f-9992-4a5f-858a-994219d2b0cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H10",
+                    "pos": {
+                        "x": 102.525,
+                        "y": 94.2
+                    },
+                    "uuid": "c6c93fe3-ea31-44ca-8565-c988cbd42d0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint FB3",
+                    "pos": {
+                        "x": 109.3275,
+                        "y": 98.45
+                    },
+                    "uuid": "c7477a36-ce9f-4f99-a183-faa0600945e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint IC1",
+                    "pos": {
+                        "x": 134.2225,
+                        "y": 93.085
+                    },
+                    "uuid": "c8727996-2b66-4e13-ac6c-c177df754e78"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 129.825,
+                        "y": 57.0
+                    },
+                    "uuid": "c9094fcf-1029-4b09-898c-dca387cba3d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB5",
+                    "pos": {
+                        "x": 99.9,
+                        "y": 130.0
+                    },
+                    "uuid": "ca0eae56-b94a-41e7-8337-7d365140e6da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C55",
+                    "pos": {
+                        "x": 133.321911,
+                        "y": 69.940589
+                    },
+                    "uuid": "d0eb08a3-468d-4744-b72f-1d4b791def71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C89",
+                    "pos": {
+                        "x": 113.465,
+                        "y": 108.18
+                    },
+                    "uuid": "d129458a-bff3-4211-bad6-b53e863fc580"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 129.595,
+                        "y": 105.93
+                    },
+                    "uuid": "d16d0de2-6b98-48bc-981e-f460d8ca5add"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 120.505,
+                        "y": 60.6
+                    },
+                    "uuid": "d16d0eca-11f5-4d50-8d51-92751eb787f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint U12",
+                    "pos": {
+                        "x": 112.5775,
+                        "y": 104.06
+                    },
+                    "uuid": "d27ee3b5-9125-457d-9bc1-6be449fd1ead"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C59",
+                    "pos": {
+                        "x": 119.46,
+                        "y": 77.4
+                    },
+                    "uuid": "d582a7ec-4adb-40ae-9573-988197d111ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 129.2725,
+                        "y": 91.2775
+                    },
+                    "uuid": "d608c2c3-9912-4d61-9804-b50453e46151"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 132.955,
+                        "y": 114.96
+                    },
+                    "uuid": "d688ed8e-c817-4ff3-8b5b-69c8652e784d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB3",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 150.1
+                    },
+                    "uuid": "d8f6f7fa-8b89-45a6-9416-ab15828fe828"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 117.89,
+                        "y": 91.98
+                    },
+                    "uuid": "da5eec69-924e-40be-97b7-dbd735bd1343"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 136.8225,
+                        "y": 88.185
+                    },
+                    "uuid": "dbbd8cc3-3c69-4ef4-afb0-c307cabcc064"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R37",
+                    "pos": {
+                        "x": 119.48,
+                        "y": 75.4
+                    },
+                    "uuid": "dc232358-a6b0-4424-8fa3-c2edf7030155"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 132.4825,
+                        "y": 82.7175
+                    },
+                    "uuid": "dc4576ad-5b6f-4191-8684-0fbddeb8da12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J13",
+                    "pos": {
+                        "x": 110.975,
+                        "y": 70.3
+                    },
+                    "uuid": "de8d5e43-fe92-4d95-abd0-4215c0f4cf6c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 137.175,
+                        "y": 97.56
+                    },
+                    "uuid": "e356f504-2290-4cdc-973b-f6d40cefbfe2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 134.355,
+                        "y": 113.58
+                    },
+                    "uuid": "e75e3bb8-3f6b-4e65-b0ba-70b22ccee3dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R45",
+                    "pos": {
+                        "x": 140.525,
+                        "y": 133.1175
+                    },
+                    "uuid": "ea4f81b0-3f6d-4354-8eab-4c6c9e4db44b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 116.88,
+                        "y": 94.975
+                    },
+                    "uuid": "eb6cfb76-c6dd-4863-8061-61da18afa48d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'kikit'",
+            "items": [
+                {
+                    "description": "Footprint TAB2",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 53.9
+                    },
+                    "uuid": "eba2f5ae-5b4e-4030-b2d5-dce325e41891"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R62",
+                    "pos": {
+                        "x": 141.745,
+                        "y": 73.09
+                    },
+                    "uuid": "ed761805-1d3d-4291-ad6e-2d3dffb3522c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 129.2725,
+                        "y": 94.2775
+                    },
+                    "uuid": "ee9e62ba-7cf0-4b84-83f8-db8242a20f1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C67",
+                    "pos": {
+                        "x": 132.5025,
+                        "y": 71.36
+                    },
+                    "uuid": "ef20f2eb-bc86-4f3c-9368-1897592995ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C57",
+                    "pos": {
+                        "x": 135.3625,
+                        "y": 104.12
+                    },
+                    "uuid": "efadb96e-eed9-4e6a-b7e1-f46bc131ed68"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C79",
+                    "pos": {
+                        "x": 130.9825,
+                        "y": 109.08
+                    },
+                    "uuid": "f0c055d1-ebd7-4a4a-aef3-2d74635e9288"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J12",
+                    "pos": {
+                        "x": 102.765,
+                        "y": 104.8
+                    },
+                    "uuid": "f0ca2b52-dbe4-4f6d-b505-f721cbc200c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C72",
+                    "pos": {
+                        "x": 113.5475,
+                        "y": 100.58
+                    },
+                    "uuid": "f641b982-1fcb-4d53-a97c-d9c79afcee12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 129.1325,
+                        "y": 101.13
+                    },
+                    "uuid": "f74f6eef-8cd7-4c1f-90ae-6dd640c5d645"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint L6",
+                    "pos": {
+                        "x": 132.0325,
+                        "y": 77.21
+                    },
+                    "uuid": "fc79f036-9a35-48fe-9219-0f4734a7005e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C80",
+                    "pos": {
+                        "x": 115.9775,
+                        "y": 103.06
+                    },
+                    "uuid": "fd1f96f2-7336-48cb-87c8-199dcd1c193e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C94",
+                    "pos": {
+                        "x": 116.215,
+                        "y": 74.97
+                    },
+                    "uuid": "fdc03f67-19d5-4f97-a2d3-bef38ecbe34e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C70",
+                    "pos": {
+                        "x": 113.4675,
+                        "y": 98.4
+                    },
+                    "uuid": "fdf70935-1879-4412-8df7-233c534deae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 130.9825,
+                        "y": 110.005
+                    },
+                    "uuid": "feb21771-dd43-442b-98b1-7d543bd66c41"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint L3",
+                    "pos": {
+                        "x": 106.3025,
+                        "y": 114.035
+                    },
+                    "uuid": "fef13758-7d6a-4444-9701-355b1ffec67c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint L4",
+                    "pos": {
+                        "x": 111.6,
+                        "y": 93.3
+                    },
+                    "uuid": "ff67eeb4-5f69-4e83-a850-8a22d49a3510"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP14",
+                    "pos": {
+                        "x": 115.495,
+                        "y": 71.67
+                    },
+                    "uuid": "0043b8d8-6229-4281-9ebe-1022d6210539"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 130.035,
+                        "y": 113.31
+                    },
+                    "uuid": "00e92b5d-adfc-4260-b1aa-1fe4e2dc01a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 143.425,
+                        "y": 106.2
+                    },
+                    "uuid": "07ad84ba-0379-4f8e-a3be-f791549ce7b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 139.5625,
+                        "y": 127.47
+                    },
+                    "uuid": "0b4be187-5d9e-4487-9356-3f777b279593"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP19",
+                    "pos": {
+                        "x": 140.515,
+                        "y": 142.87
+                    },
+                    "uuid": "0ec65d0c-0cac-4960-940f-17981566c90a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 123.345,
+                        "y": 84.46
+                    },
+                    "uuid": "1213198e-3cf6-4936-8b29-cb6e0550f5cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'parts'",
+            "items": [
+                {
+                    "description": "Footprint J11",
+                    "pos": {
+                        "x": 122.225,
+                        "y": 147.19
+                    },
+                    "uuid": "129a1c5e-c088-463c-bf5b-1a735022c499"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 106.725,
+                        "y": 135.29
+                    },
+                    "uuid": "12dcc54c-8e6e-495f-9f54-d0e14e90f1fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 123.775,
+                        "y": 88.21
+                    },
+                    "uuid": "133d5e9a-dfae-41ae-a443-63d5a632fb02"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP9",
+                    "pos": {
+                        "x": 111.23,
+                        "y": 127.67
+                    },
+                    "uuid": "14d8b817-33e2-42f5-8445-e4212abb4c17"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP18",
+                    "pos": {
+                        "x": 143.055,
+                        "y": 145.41
+                    },
+                    "uuid": "1522e4b5-3408-4972-add9-859aefea60bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 105.315,
+                        "y": 129.49
+                    },
+                    "uuid": "175baee5-ab4a-4faf-b6ea-9cb82584ecde"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 113.9575,
+                        "y": 95.755
+                    },
+                    "uuid": "22318dad-ae71-4450-9956-7d802ed35c41"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C90",
+                    "pos": {
+                        "x": 110.805,
+                        "y": 69.79
+                    },
+                    "uuid": "2c992439-9c23-4d5e-b62d-e6874096f646"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R30",
+                    "pos": {
+                        "x": 135.575,
+                        "y": 72.79
+                    },
+                    "uuid": "2d86548b-c4e9-4330-8b3e-652e37ab49b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 116.625,
+                        "y": 55.5
+                    },
+                    "uuid": "2fc561d3-e602-4918-b85f-f7ad93fdf62f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 119.5725,
+                        "y": 118.09
+                    },
+                    "uuid": "3246c76f-5801-46b8-beb6-408f6e839f97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 116.6025,
+                        "y": 57.79
+                    },
+                    "uuid": "394e1a21-2789-45ba-bfb9-8e29b64b635b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 132.2625,
+                        "y": 102.995
+                    },
+                    "uuid": "3c6ae07c-70dd-4bf8-ac4c-91fea60d1298"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R56",
+                    "pos": {
+                        "x": 135.975,
+                        "y": 83.42
+                    },
+                    "uuid": "435eff01-a734-4165-99c1-6982d650c286"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 127.275,
+                        "y": 88.7
+                    },
+                    "uuid": "44816f23-bebb-4097-a65d-c4883788341e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C82",
+                    "pos": {
+                        "x": 111.6675,
+                        "y": 111.6
+                    },
+                    "uuid": "46c22c99-549c-49ce-ad42-66dfcf36a18a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 116.625,
+                        "y": 56.6
+                    },
+                    "uuid": "4ebe68b6-9642-4c6f-8902-f23d13b96627"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 138.5825,
+                        "y": 127.47
+                    },
+                    "uuid": "50262710-4fb5-4b0b-bb91-ee97d48de6d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 132.575,
+                        "y": 113.31
+                    },
+                    "uuid": "54feb39f-0b2e-44ed-84f5-2069eb703151"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 105.87,
+                        "y": 118.025
+                    },
+                    "uuid": "5700838f-a533-42e6-b62a-3d1ebbb9c327"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 131.725,
+                        "y": 109.7
+                    },
+                    "uuid": "5b05c0e5-0b31-4965-9242-4e837689e07e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 128.785,
+                        "y": 87.32
+                    },
+                    "uuid": "5dd88a51-f7be-4c3a-965d-8b02e4352bc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Symbol'",
+            "items": [
+                {
+                    "description": "Footprint SYM1",
+                    "pos": {
+                        "x": 122.955582,
+                        "y": 133.1
+                    },
+                    "uuid": "5f69cd07-3706-48c1-b592-512d7ba73c48"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP10",
+                    "pos": {
+                        "x": 109.265,
+                        "y": 135.29
+                    },
+                    "uuid": "646bc84b-ce7f-4c27-81cc-94a85cfdc464"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 108.18,
+                        "y": 133.69
+                    },
+                    "uuid": "64ae1980-0104-46f0-89ef-b0d43e7d3371"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C68",
+                    "pos": {
+                        "x": 112.5675,
+                        "y": 102.15
+                    },
+                    "uuid": "67b17f5d-5fb6-43c3-9b21-00d09e2527ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

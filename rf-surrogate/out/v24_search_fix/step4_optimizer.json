@@ -1,0 +1,298 @@
+{
+  "orig_hop": 2.4053186531676856,
+  "orig_cost": 568.7098576107812,
+  "limit_1_5x": 3.6079779797515283,
+  "test_a": {
+    "start_cost": 568.7098576107812,
+    "result_cost": 568.7098576107812,
+    "start_hop": 2.4053186531676856,
+    "result_hop": 2.4053186531676856,
+    "legal": true,
+    "search": {
+      "cost": 568.7098576107812,
+      "start_cost": 568.7098576107812,
+      "best_legal_cost": 568.7098576107812,
+      "accepted": 33,
+      "tries": 253,
+      "moves_per_s": 4.952901307645979,
+      "reasons": {
+        "illegal": 172,
+        "reject_sa": 47,
+        "accept": 33,
+        "better": 1
+      },
+      "t_start": 13.396283243539642,
+      "t_end": 0.26792566487079283,
+      "step_start": 23.369940951097906,
+      "step_end": 0.25,
+      "step_min_seen": 23.04315454543001,
+      "step_max_seen": 23.04315454543001,
+      "legal": true,
+      "elapsed_s": 51.08117127418518,
+      "start_legal": true
+    },
+    "pass": true
+  },
+  "test_b": {
+    "1": {
+      "victims": [
+        "R17"
+      ],
+      "shoved_hop": 12.124932956216185,
+      "result_hop": 2.581194652303552,
+      "limit": 3.6079779797515283,
+      "legal": true,
+      "search": {
+        "cost": 727.5294267096037,
+        "start_cost": 2755.1327555445005,
+        "best_legal_cost": 727.5294267096037,
+        "accepted": 40,
+        "tries": 246,
+        "moves_per_s": 4.792267339164041,
+        "reasons": {
+          "illegal": 159,
+          "reject_sa": 44,
+          "accept": 40,
+          "better": 6
+        },
+        "t_start": 10.296042617236253,
+        "t_end": 0.20592085234472507,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 4.563787413529745,
+        "step_max_seen": 4.563787413529745,
+        "legal": true,
+        "elapsed_s": 51.33269548416138,
+        "start_legal": true
+      },
+      "pass": true
+    },
+    "3": {
+      "victims": [
+        "R17",
+        "FL1",
+        "U13"
+      ],
+      "shoved_hop": 22.570224707637383,
+      "result_hop": 2.581194652303552,
+      "limit": 3.6079779797515283,
+      "legal": true,
+      "search": {
+        "cost": 727.5294267096037,
+        "start_cost": 4529.252668592962,
+        "best_legal_cost": 727.5294267096037,
+        "accepted": 36,
+        "tries": 250,
+        "moves_per_s": 4.85779368350155,
+        "reasons": {
+          "illegal": 173,
+          "reject_sa": 38,
+          "accept": 36,
+          "better": 12
+        },
+        "t_start": 16.15521158865249,
+        "t_end": 0.32310423177304987,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 4.968469304059403,
+        "step_max_seen": 4.968469304059403,
+        "legal": true,
+        "elapsed_s": 51.46369242668152,
+        "start_legal": true
+      },
+      "pass": true
+    },
+    "5": {
+      "victims": [
+        "R17",
+        "FL1",
+        "U13",
+        "C15",
+        "U9"
+      ],
+      "shoved_hop": 27.57042147808465,
+      "result_hop": 2.581194652303552,
+      "limit": 3.6079779797515283,
+      "legal": true,
+      "search": {
+        "cost": 727.5294267096037,
+        "start_cost": 5276.296395649961,
+        "best_legal_cost": 727.5294267096037,
+        "accepted": 46,
+        "tries": 239,
+        "moves_per_s": 4.649572083784099,
+        "reasons": {
+          "illegal": 160,
+          "reject_sa": 30,
+          "accept": 46,
+          "better": 13
+        },
+        "t_start": 9.620873551268687,
+        "t_end": 0.19241747102537374,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 4.1544389247211075,
+        "step_max_seen": 4.1544389247211075,
+        "legal": true,
+        "elapsed_s": 51.40257978439331,
+        "start_legal": true
+      },
+      "pass": true
+    }
+  },
+  "test_c": [
+    {
+      "seed": 11,
+      "random_start_ok": true,
+      "start_hop": 31.760417608461864,
+      "result_hop": 2.581194652303552,
+      "legal": true,
+      "search": {
+        "cost": 727.529426709604,
+        "start_cost": 8247.875087953837,
+        "best_legal_cost": 727.529426709604,
+        "accepted": 65,
+        "tries": 223,
+        "moves_per_s": 4.378225026651883,
+        "reasons": {
+          "illegal": 130,
+          "reject_sa": 27,
+          "accept": 65,
+          "better": 34
+        },
+        "t_start": 10.01663292194462,
+        "t_end": 0.2003326584388924,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 23.01137958379008,
+        "step_max_seen": 23.01137958379008,
+        "legal": true,
+        "elapsed_s": 50.93388271331787,
+        "start_legal": true
+      }
+    },
+    {
+      "seed": 22,
+      "random_start_ok": true,
+      "start_hop": 37.12512475458692,
+      "result_hop": 2.581194652303552,
+      "legal": true,
+      "search": {
+        "cost": 727.529426709604,
+        "start_cost": 8777.175067639044,
+        "best_legal_cost": 727.529426709604,
+        "accepted": 54,
+        "tries": 227,
+        "moves_per_s": 4.44750267859516,
+        "reasons": {
+          "illegal": 148,
+          "reject_sa": 25,
+          "accept": 54,
+          "better": 32
+        },
+        "t_start": 7.9432028318060475,
+        "t_end": 0.15886405663612096,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 23.00846336701859,
+        "step_max_seen": 23.00846336701859,
+        "legal": true,
+        "elapsed_s": 51.039879322052,
+        "start_legal": true
+      }
+    },
+    {
+      "seed": 33,
+      "random_start_ok": true,
+      "start_hop": 46.110108702840584,
+      "result_hop": 2.581194652303552,
+      "legal": true,
+      "search": {
+        "cost": 727.529426709604,
+        "start_cost": 11252.61482799346,
+        "best_legal_cost": 727.529426709604,
+        "accepted": 65,
+        "tries": 222,
+        "moves_per_s": 4.352463830679222,
+        "reasons": {
+          "illegal": 123,
+          "reject_sa": 32,
+          "accept": 65,
+          "better": 36
+        },
+        "t_start": 7.7486769719444055,
+        "t_end": 0.1549735394388881,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 0.25,
+        "step_max_seen": 23.369940951097906,
+        "legal": true,
+        "elapsed_s": 51.00559329986572,
+        "start_legal": true
+      }
+    },
+    {
+      "seed": 44,
+      "random_start_ok": true,
+      "start_hop": 28.965983739015943,
+      "result_hop": 2.581194652303552,
+      "legal": true,
+      "search": {
+        "cost": 727.529426709604,
+        "start_cost": 8202.835376907622,
+        "best_legal_cost": 727.529426709604,
+        "accepted": 74,
+        "tries": 211,
+        "moves_per_s": 4.1304649240066365,
+        "reasons": {
+          "illegal": 106,
+          "reject_sa": 30,
+          "accept": 74,
+          "better": 42
+        },
+        "t_start": 6.5063275330403485,
+        "t_end": 0.13012655066080697,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 23.024749982928938,
+        "step_max_seen": 23.024749982928938,
+        "legal": true,
+        "elapsed_s": 51.08383774757385,
+        "start_legal": true
+      }
+    },
+    {
+      "seed": 55,
+      "random_start_ok": true,
+      "start_hop": 24.834595329035167,
+      "result_hop": 2.581194652303552,
+      "legal": true,
+      "search": {
+        "cost": 727.529426709604,
+        "start_cost": 6263.859669219384,
+        "best_legal_cost": 727.529426709604,
+        "accepted": 64,
+        "tries": 221,
+        "moves_per_s": 4.322282602481761,
+        "reasons": {
+          "illegal": 129,
+          "reject_sa": 27,
+          "accept": 64,
+          "better": 41
+        },
+        "t_start": 5.733772005035007,
+        "t_end": 0.11467544010070015,
+        "step_start": 23.369940951097906,
+        "step_end": 0.25,
+        "step_min_seen": 0.25,
+        "step_max_seen": 23.369940951097906,
+        "legal": true,
+        "elapsed_s": 51.130391120910645,
+        "start_legal": true
+      }
+    }
+  ],
+  "step_size_boardwide_to_under_0_5": true,
+  "temperature_calibrated": true,
+  "pass": true
+}

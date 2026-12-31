@@ -9,9 +9,10 @@ import time
 from typing import Any
 
 from shapely.geometry import Point, Polygon, box
+from shapely.ops import unary_union
 from shapely.strtree import STRtree
 
-from kicad_pcb_parse import rotate_local
+from kicad_pcb_parse import rotate_local, unrotate_local
 
 
 def _poly_from_pts(pts: list) -> Polygon | None:
@@ -47,47 +48,93 @@ def outline_shape(graph: dict) -> Polygon:
     return poly
 
 
-def local_courtyard(part: dict) -> Polygon:
-    pts = (part.get("courtyard") or {}).get("pts") or []
-    fx, fy, rot = float(part["x_mm"]), float(part["y_mm"]), float(part["rotation_deg"])
+def _ring_to_local(pts: list, fx: float, fy: float, rot: float) -> list[tuple[float, float]]:
     local = []
     for x, y in pts:
-        dx, dy = float(x) - fx, float(y) - fy
-        # inverse of rotate_local
-        th = math.radians(rot)
-        c, s = math.cos(th), math.sin(th)
-        lx = dx * c - dy * s
-        ly = dx * s + dy * c
+        lx, ly = unrotate_local(float(x) - fx, float(y) - fy, rot)
         local.append((lx, ly))
-    poly = _poly_from_pts(local)
-    if poly is None:
-        # fallback: pad bbox when the footprint has no courtyard drawing
-        pads = part.get("pads") or []
-        if pads:
-            xs, ys = [], []
-            for pad in pads:
-                dx, dy = float(pad["lx_mm"]), float(pad["ly_mm"])
-                hx = 0.5 * float(pad.get("sx_mm") or 0.6)
-                hy = 0.5 * float(pad.get("sy_mm") or 0.6)
-                xs.extend([dx - hx, dx + hx])
-                ys.extend([dy - hy, dy + hy])
-            poly = box(min(xs), min(ys), max(xs), max(ys))
-        else:
-            poly = box(-0.5, -0.5, 0.5, 0.5)
-    elif not poly.is_valid:
-        poly = poly.buffer(0)
-    return poly
+    return local
 
 
-def world_courtyard(local: Polygon, x: float, y: float, rot: float) -> Polygon:
+def _poly_from_ring(pts: list, holes: list | None = None) -> Polygon | None:
+    if not pts or len(pts) < 3:
+        return None
+    try:
+        hole_rings = []
+        for hole in holes or []:
+            if hole and len(hole) >= 3:
+                hole_rings.append([(float(x), float(y)) for x, y in hole])
+        p = Polygon([(float(x), float(y)) for x, y in pts], hole_rings)
+        if not p.is_valid:
+            p = p.buffer(0)
+        if p.is_empty:
+            return None
+        if p.geom_type == "MultiPolygon":
+            p = max(p.geoms, key=lambda g: g.area)
+        return p
+    except Exception:
+        return None
+
+
+def local_courtyard(part: dict):
+    cy = part.get("courtyard") or {}
+    fx, fy, rot = float(part["x_mm"]), float(part["y_mm"]), float(part["rotation_deg"])
+    rings = cy.get("rings") or []
+    if not rings and cy.get("pts"):
+        rings = [{"pts": cy.get("pts") or [], "holes": cy.get("holes") or []}]
+    geoms = []
+    for ring in rings:
+        local_pts = _ring_to_local(ring.get("pts") or [], fx, fy, rot)
+        local_holes = [_ring_to_local(h, fx, fy, rot) for h in (ring.get("holes") or [])]
+        poly = _poly_from_ring(local_pts, local_holes)
+        if poly is not None:
+            geoms.append(poly)
+    if geoms:
+        merged = unary_union(geoms)
+        if not merged.is_valid:
+            merged = merged.buffer(0)
+        return merged
+    # No courtyard drawing: KiCad DRC does not flag courtyard overlap.
+    # Keep a pad bbox only for outline / cutout tests.
+    pads = part.get("pads") or []
+    if pads:
+        xs, ys = [], []
+        for pad in pads:
+            dx, dy = float(pad["lx_mm"]), float(pad["ly_mm"])
+            hx = 0.5 * float(pad.get("sx_mm") or 0.6)
+            hy = 0.5 * float(pad.get("sy_mm") or 0.6)
+            xs.extend([dx - hx, dx + hx])
+            ys.extend([dy - hy, dy + hy])
+        return box(min(xs), min(ys), max(xs), max(ys))
+    return box(-0.5, -0.5, 0.5, 0.5)
+
+
+def _transform_polygon(local: Polygon, x: float, y: float, rot: float) -> Polygon:
     coords = []
     for lx, ly in local.exterior.coords:
         rx, ry = rotate_local(lx, ly, rot)
         coords.append((x + rx, y + ry))
-    out = Polygon(coords)
+    holes = []
+    for hole in local.interiors:
+        hcoords = []
+        for lx, ly in hole.coords:
+            rx, ry = rotate_local(lx, ly, rot)
+            hcoords.append((x + rx, y + ry))
+        holes.append(hcoords)
+    out = Polygon(coords, holes)
     if not out.is_valid:
         out = out.buffer(0)
     return out
+
+
+def world_courtyard(local, x: float, y: float, rot: float):
+    if local is None or local.is_empty:
+        return Polygon()
+    if local.geom_type == "Polygon":
+        return _transform_polygon(local, x, y, rot)
+    if local.geom_type == "MultiPolygon":
+        return unary_union([_transform_polygon(g, x, y, rot) for g in local.geoms])
+    return local
 
 
 def world_pads(part: dict, x: float, y: float, rot: float) -> list[tuple[float, float, dict]]:
@@ -127,20 +174,29 @@ class PlaceState:
         self.has_fp_courtyard = {
             ref: bool((p.get("courtyard") or {}).get("from_fp"))
             or bool((p.get("courtyard") or {}).get("pts"))
+            or bool((p.get("courtyard") or {}).get("rings"))
             for ref, p in self.parts.items()
         }
         # Movable parts start inactive so their original poses are unused.
         self.active = set(self.parts) - set(self.movable)
+        self._cy_cache: dict[str, tuple[tuple[float, float, float], object]] = {}
+        self._outline_pad = self.outline.buffer(0.05)
 
     def copy_pose(self) -> dict:
         return dict(self.pose)
 
     def set_pose(self, ref: str, x: float, y: float, rot: float) -> None:
         self.pose[ref] = (x, y, rot)
+        self._cy_cache.pop(ref, None)
 
-    def courtyard_of(self, ref: str) -> Polygon:
-        x, y, rot = self.pose[ref]
-        return world_courtyard(self.local[ref], x, y, rot)
+    def courtyard_of(self, ref: str):
+        pose = self.pose[ref]
+        cached = self._cy_cache.get(ref)
+        if cached is not None and cached[0] == pose:
+            return cached[1]
+        cy = world_courtyard(self.local[ref], pose[0], pose[1], pose[2])
+        self._cy_cache[ref] = (pose, cy)
+        return cy
 
     def legal_ref(self, ref: str, ignore: set[str] | None = None) -> bool:
         ignore = ignore or set()
@@ -157,7 +213,7 @@ class PlaceState:
         for px, py, _pad in world_pads(part, x, y, rot):
             if not self.outline.contains(Point(px, py)):
                 return False
-        if not self.outline.buffer(0.05).contains(cy):
+        if not self._outline_pad.contains(cy):
             return False
         for hole in self.keepouts:
             if cy.intersects(hole):
@@ -175,12 +231,61 @@ class PlaceState:
             ob = oc.bounds
             if cb[2] < ob[0] or cb[0] > ob[2] or cb[3] < ob[1] or cb[1] > ob[3]:
                 continue
-            if cy.intersects(oc) and cy.intersection(oc).area > 0.02:
-                return False
+            if not self.has_fp_courtyard.get(ref) or not self.has_fp_courtyard.get(other):
+                continue
+            # KiCad courtyard DRC flags any positive-area intersection.
+            if cy.intersects(oc):
+                inter = cy.intersection(oc)
+                if (not inter.is_empty) and inter.area > 1e-8:
+                    return False
         return True
 
     def all_movable_legal(self) -> bool:
         return all(self.legal_ref(ref) for ref in self.movable)
+
+    def overlap_area(self, ref: str) -> float:
+        part = self.parts[ref]
+        cy = self.courtyard_of(ref)
+        if cy.is_empty or not self.has_fp_courtyard.get(ref):
+            return 0.0
+        area = 0.0
+        side = part.get("side")
+        cb = cy.bounds
+        for other, op in self.parts.items():
+            if other == ref:
+                continue
+            if other not in self.active and other in self.movable:
+                continue
+            if op.get("side") != side:
+                continue
+            if not self.has_fp_courtyard.get(other):
+                continue
+            oc = self.courtyard_of(other)
+            ob = oc.bounds
+            if cb[2] < ob[0] or cb[0] > ob[2] or cb[3] < ob[1] or cb[1] > ob[3]:
+                continue
+            if cy.intersects(oc):
+                inter = cy.intersection(oc)
+                if not inter.is_empty:
+                    area += float(inter.area)
+        return area
+
+    def courtyard_overlap_pairs(self) -> list[tuple[str, str, float]]:
+        refs = [r for r in self.parts if self.has_fp_courtyard.get(r)]
+        out = []
+        for i, a in enumerate(refs):
+            ca = self.courtyard_of(a)
+            if ca.is_empty:
+                continue
+            for b in refs[i + 1 :]:
+                if self.parts[a].get("side") != self.parts[b].get("side"):
+                    continue
+                cb = self.courtyard_of(b)
+                if ca.intersects(cb):
+                    inter = ca.intersection(cb)
+                    if (not inter.is_empty) and inter.area > 1e-8:
+                        out.append((a, b, float(inter.area)))
+        return out
 
 
 def rf_hops(graph: dict) -> list[tuple[str, str, str]]:

@@ -1,0 +1,2157 @@
+{
+  "linht_starts": [
+    "J4",
+    "J1"
+  ],
+  "linht_order": [
+    "J4",
+    "J1",
+    "R17",
+    "FL1",
+    "U13",
+    "C15",
+    "U9",
+    "C55",
+    "C14",
+    "L7",
+    "U11",
+    "U7",
+    "U2",
+    "C54",
+    "L2",
+    "C52",
+    "IC1"
+  ],
+  "linht_shunts": [
+    "C20",
+    "C17",
+    "C66",
+    "C67",
+    "C56",
+    "C58",
+    "L6",
+    "L8",
+    "L1",
+    "C7",
+    "C9",
+    "C10",
+    "R5",
+    "C13",
+    "C12"
+  ],
+  "linht_rx_required": [
+    "J1",
+    "FL1",
+    "C15",
+    "U9",
+    "C14",
+    "U11",
+    "U2",
+    "L2",
+    "IC1"
+  ],
+  "linht_rx_print": [
+    "J1.1 -> Net-(FL1-OUT) -> FL1.3",
+    "FL1.1 -> Net-(FL1-IN) -> C15.2",
+    "C15.1 -> Net-(U9-RF1) -> U9.2",
+    "U9.11 -> Net-(U9-RF2) -> C14.2",
+    "C14.1 -> /RF/RF_IN -> U11.2",
+    "U11.14 -> /RF/ATT_IN_OUT -> U2.2",
+    "U2.14 -> /RF/RF_IN_ATT -> L2.1",
+    "L2.2 -> Net-(IC1-RFI) -> IC1.27"
+  ],
+  "linht_rx_match": true,
+  "linht_chain_print": [
+    "J4.1 -> Net-(J4-In) -> R17.2",
+    "J1.1 -> Net-(FL1-OUT) -> FL1.3",
+    "R17.1 -> Net-(U13-RF_{IN}) -> U13.1",
+    "FL1.1 -> Net-(FL1-IN) -> C15.2",
+    "C15.1 -> Net-(U9-RF1) -> U9.2",
+    "U9.5 -> Net-(U9-RF3) -> C55.2",
+    "U9.11 -> Net-(U9-RF2) -> C14.2",
+    "C55.1 -> Net-(C55-Pad1) -> L7.2",
+    "C14.1 -> /RF/RF_IN -> U11.2",
+    "L7.1 -> Net-(C56-Pad2) -> U7.9",
+    "L7.1 -> Net-(C56-Pad2) -> U7.10",
+    "U11.14 -> /RF/ATT_IN_OUT -> U2.2",
+    "U7.3 -> Net-(C54-Pad2) -> C54.2",
+    "U7.4 -> Net-(C54-Pad2) -> C54.2",
+    "U2.14 -> /RF/RF_IN_ATT -> L2.1",
+    "C54.1 -> Net-(C52-Pad2) -> C52.2",
+    "L2.2 -> Net-(IC1-RFI) -> IC1.27",
+    "C52.1 -> /RF/RF_OUT -> IC1.30"
+  ],
+  "linht_old_17hop_mean_mm": 2.314780572572408,
+  "linht_new_hop_mean_mm": 2.4053186531676856,
+  "linht_new_hops": [
+    {
+      "a": "J4.1",
+      "b": "R17.2",
+      "net": "Net-(J4-In)",
+      "mm": 1.2176923244255855
+    },
+    {
+      "a": "FL1.3",
+      "b": "J1.1",
+      "net": "Net-(FL1-OUT)",
+      "mm": 3.166481683193512
+    },
+    {
+      "a": "R17.1",
+      "b": "U13.1",
+      "net": "Net-(U13-RF_{IN})",
+      "mm": 2.254089727030621
+    },
+    {
+      "a": "C15.2",
+      "b": "FL1.1",
+      "net": "Net-(FL1-IN)",
+      "mm": 1.6700000000000017
+    },
+    {
+      "a": "C15.1",
+      "b": "U9.2",
+      "net": "Net-(U9-RF1)",
+      "mm": 1.1500000000000057
+    },
+    {
+      "a": "C55.2",
+      "b": "U9.5",
+      "net": "Net-(U9-RF3)",
+      "mm": 0.7921153548366391
+    },
+    {
+      "a": "C14.2",
+      "b": "U9.11",
+      "net": "Net-(U9-RF2)",
+      "mm": 0.7914370940523243
+    },
+    {
+      "a": "C55.1",
+      "b": "L7.2",
+      "net": "Net-(C55-Pad1)",
+      "mm": 3.2150000000000034
+    },
+    {
+      "a": "C14.1",
+      "b": "U11.2",
+      "net": "/RF/RF_IN",
+      "mm": 3.6882065328343554
+    },
+    {
+      "a": "L7.1",
+      "b": "U7.9",
+      "net": "Net-(C56-Pad2)",
+      "mm": 6.190050484446797
+    },
+    {
+      "a": "U11.14",
+      "b": "U2.2",
+      "net": "/RF/ATT_IN_OUT",
+      "mm": 2.8375000000000057
+    },
+    {
+      "a": "C54.2",
+      "b": "U7.3",
+      "net": "Net-(C54-Pad2)",
+      "mm": 1.1768602295939736
+    },
+    {
+      "a": "L2.1",
+      "b": "U2.14",
+      "net": "/RF/RF_IN_ATT",
+      "mm": 5.188111409752103
+    },
+    {
+      "a": "C52.2",
+      "b": "C54.1",
+      "net": "Net-(C52-Pad2)",
+      "mm": 1.8399999999999892
+    },
+    {
+      "a": "IC1.27",
+      "b": "L2.2",
+      "net": "Net-(IC1-RFI)",
+      "mm": 1.6867127793433043
+    },
+    {
+      "a": "C52.1",
+      "b": "IC1.30",
+      "net": "/RF/RF_OUT",
+      "mm": 1.6208408311737506
+    }
+  ],
+  "sdr_starts": [
+    "J1"
+  ],
+  "sdr_order": [
+    "J1",
+    "U3",
+    "C33",
+    "L13",
+    "FL1",
+    "L12",
+    "C31",
+    "U7",
+    "C29",
+    "L11",
+    "U6",
+    "U8",
+    "C12",
+    "C27",
+    "C13",
+    "U10",
+    "L9",
+    "L10",
+    "L4",
+    "U11",
+    "L8",
+    "U1",
+    "L16",
+    "U2",
+    "C3",
+    "U12",
+    "C17",
+    "C1",
+    "C78",
+    "R15",
+    "R17",
+    "C15",
+    "U5",
+    "R13",
+    "R16",
+    "C35",
+    "U4"
+  ],
+  "sdr_shunts": [
+    "C34",
+    "C32",
+    "C30",
+    "C28",
+    "C14",
+    "C26",
+    "C10",
+    "C24",
+    "C6",
+    "L3",
+    "C7",
+    "L7",
+    "L6",
+    "C21",
+    "C20",
+    "L15",
+    "L28",
+    "L29",
+    "L23",
+    "L26",
+    "L24",
+    "L1",
+    "L27",
+    "L25",
+    "L5",
+    "R11",
+    "R12",
+    "C36",
+    "L14",
+    "R14"
+  ],
+  "sdr_reasons": {
+    "J1": "RF connector",
+    "U3": "switch, attenuator, amplifier or radio IC on RF net RF-antenna",
+    "C33": "series part on RF net VHF{slash}UHF-OUT",
+    "L13": "series part on RF net VHF{slash}UHF-OUT",
+    "FL1": "filter on RF net VHF{slash}UHF-OUT",
+    "L12": "series part on RF net Net-(C31-Pad2)",
+    "C31": "series part on RF net Net-(C31-Pad2)",
+    "U7": "switch, attenuator, amplifier or radio IC on RF net UHF",
+    "C29": "series part on RF net Net-(C29-Pad2)",
+    "L11": "series part on RF net Net-(C29-Pad2)",
+    "U6": "switch, attenuator, amplifier or radio IC on RF net RFC",
+    "U8": "switch, attenuator, amplifier or radio IC on RF net RF1",
+    "C12": "series part on RF net RF2",
+    "C27": "series part on RF net PA_VHF_OUT",
+    "C13": "series part on RF net PA_UHF_OUT",
+    "U10": "switch, attenuator, amplifier or radio IC on RF net RF_IN",
+    "L9": "series part on RF net Net-(C26-Pad2)",
+    "L10": "series part on RF net Net-(C26-Pad2)",
+    "L4": "series part on RF net Net-(C10-Pad2)",
+    "U11": "switch, attenuator, amplifier or radio IC on RF net /Attunators/att-rf",
+    "L8": "series part on RF net Net-(C24-Pad2)",
+    "U1": "switch, attenuator, amplifier or radio IC on RF net Net-(C6-Pad2)",
+    "L16": "series part on RF net RF_IN_ATT",
+    "U2": "switch, attenuator, amplifier or radio IC on RF net Net-(C20-Pad2)",
+    "C3": "series part on RF net Net-(C3-Pad2)",
+    "U12": "switch, attenuator, amplifier or radio IC on RF net /RFIC/rf",
+    "C17": "series part on RF net Net-(C17-Pad2)",
+    "C1": "series part on RF net Net-(C1-Pad2)",
+    "C78": "series part on RF net Net-(C1-Pad2)",
+    "R15": "series part on RF net RF_OUT",
+    "R17": "series part on RF net RF_OUT",
+    "C15": "series part on RF net Net-(C15-Pad2)",
+    "U5": "switch, attenuator, amplifier or radio IC on RF net PA_UHF_IN",
+    "R13": "series part on RF net Net-(R11-Pad2)",
+    "R16": "series part on RF net Net-(U5-RFC)",
+    "C35": "series part on RF net Net-(C35-Pad1)",
+    "U4": "switch, attenuator, amplifier or radio IC on RF net Net-(C35-Pad2)"
+  },
+  "sdr_chain_print": [
+    "J1.1 -> RF-antenna -> U3.6",
+    "U3.1 -> VHF{slash}UHF-OUT -> C33.2",
+    "U3.1 -> VHF{slash}UHF-OUT -> L13.2",
+    "U3.1 -> VHF{slash}UHF-OUT -> FL1.3",
+    "C33.1 -> Net-(C31-Pad2) -> L13.1",
+    "C33.1 -> Net-(C31-Pad2) -> L12.2",
+    "C33.1 -> Net-(C31-Pad2) -> C31.2",
+    "L13.1 -> Net-(C31-Pad2) -> L12.2",
+    "L13.1 -> Net-(C31-Pad2) -> C31.2",
+    "FL1.1 -> UHF -> U7.23",
+    "FL1.3 -> VHF{slash}UHF-OUT -> C33.2",
+    "FL1.3 -> VHF{slash}UHF-OUT -> L13.2",
+    "L13.2 -> VHF{slash}UHF-OUT -> C33.2",
+    "L12.1 -> Net-(C29-Pad2) -> C29.2",
+    "L12.1 -> Net-(C29-Pad2) -> L11.2",
+    "L12.1 -> Net-(C29-Pad2) -> C31.1",
+    "C31.1 -> Net-(C29-Pad2) -> C29.2",
+    "C31.1 -> Net-(C29-Pad2) -> L11.2",
+    "U7.2 -> VHF -> C29.1",
+    "U7.2 -> VHF -> L11.1",
+    "U7.28 -> RFC -> U6.28",
+    "C29.1 -> VHF -> L11.1",
+    "C31.2 -> Net-(C31-Pad2) -> L12.2",
+    "C29.2 -> Net-(C29-Pad2) -> L11.2",
+    "U6.2 -> RF1 -> U8.28",
+    "U6.23 -> RF2 -> C12.2",
+    "U8.2 -> PA_VHF_OUT -> C27.2",
+    "U8.23 -> PA_UHF_OUT -> C13.2",
+    "C12.1 -> RF_IN -> U10.2",
+    "C27.1 -> Net-(C26-Pad2) -> L9.2",
+    "C27.1 -> Net-(C26-Pad2) -> L10.2",
+    "C13.1 -> Net-(C10-Pad2) -> L4.2",
+    "U10.14 -> /Attunators/att-rf -> U11.2",
+    "L9.1 -> Net-(C24-Pad2) -> L8.2",
+    "L9.1 -> Net-(C24-Pad2) -> L10.1",
+    "L10.1 -> Net-(C24-Pad2) -> L8.2",
+    "L4.1 -> Net-(C6-Pad2) -> U1.9",
+    "L4.1 -> Net-(C6-Pad2) -> U1.10",
+    "U11.14 -> RF_IN_ATT -> L16.1",
+    "L8.1 -> Net-(C20-Pad2) -> U2.9",
+    "L8.1 -> Net-(C20-Pad2) -> U2.10",
+    "L10.2 -> Net-(C26-Pad2) -> L9.2",
+    "U1.3 -> Net-(C3-Pad2) -> C3.2",
+    "U1.4 -> Net-(C3-Pad2) -> C3.2",
+    "L16.2 -> /RFIC/rf -> U12.27",
+    "U2.3 -> Net-(C17-Pad2) -> C17.2",
+    "U2.4 -> Net-(C17-Pad2) -> C17.2",
+    "C3.1 -> Net-(C1-Pad2) -> C1.2",
+    "C3.1 -> Net-(C1-Pad2) -> C78.2",
+    "U12.30 -> RF_OUT -> R15.2",
+    "U12.30 -> RF_OUT -> R17.1",
+    "C17.1 -> Net-(C15-Pad2) -> C15.2",
+    "C1.1 -> PA_UHF_IN -> U5.2",
+    "C1.1 -> PA_UHF_IN -> C78.1",
+    "C78.1 -> PA_UHF_IN -> U5.2",
+    "R15.1 -> Net-(R11-Pad2) -> R13.1",
+    "R17.2 -> Net-(U5-RFC) -> U5.28",
+    "R17.2 -> Net-(U5-RFC) -> R16.2",
+    "C15.1 -> PA_VHF_IN -> U5.23",
+    "U5.28 -> Net-(U5-RFC) -> R16.2",
+    "C78.2 -> Net-(C1-Pad2) -> C1.2",
+    "R13.2 -> Net-(C35-Pad1) -> C35.1",
+    "R17.1 -> RF_OUT -> R15.2",
+    "C35.2 -> Net-(C35-Pad2) -> U4.1"
+  ],
+  "sdr_new_hop_mean_mm": 14.450578529517532,
+  "sdr_old_80": [
+    {
+      "ref": "Q3",
+      "kind": "transistor",
+      "value": "SI23333",
+      "pads": [
+        [
+          "1",
+          "Net-(Q2-D)"
+        ],
+        [
+          "2",
+          "+5V"
+        ],
+        [
+          "3",
+          "Net-(Q3-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q2-D), +5V, Net-(Q3-D)"
+    },
+    {
+      "ref": "Q6",
+      "kind": "transistor",
+      "value": "SI23333",
+      "pads": [
+        [
+          "1",
+          "Net-(Q5-D)"
+        ],
+        [
+          "2",
+          "+5V"
+        ],
+        [
+          "3",
+          "Net-(Q6-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q5-D), +5V, Net-(Q6-D)"
+    },
+    {
+      "ref": "C58",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "PA_TEMP_UHF"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, PA_TEMP_UHF"
+    },
+    {
+      "ref": "C61",
+      "kind": "capacitor",
+      "value": "100nF",
+      "pads": [
+        [
+          "1",
+          "Net-(U9-AIN2)"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(U9-AIN2), GND"
+    },
+    {
+      "ref": "C24",
+      "kind": "capacitor",
+      "value": "27p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C24-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "R38",
+      "kind": "resistor",
+      "value": "1k",
+      "pads": [
+        [
+          "1",
+          "PA_TEMP_UHF"
+        ],
+        [
+          "2",
+          "Net-(U9-AIN1)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_TEMP_UHF, Net-(U9-AIN1)"
+    },
+    {
+      "ref": "C33",
+      "kind": "capacitor",
+      "value": "15pF",
+      "pads": [
+        [
+          "1",
+          "Net-(C31-Pad2)"
+        ],
+        [
+          "2",
+          "VHF{slash}UHF-OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net VHF{slash}UHF-OUT"
+    },
+    {
+      "ref": "R6",
+      "kind": "resistor",
+      "value": "100k",
+      "pads": [
+        [
+          "1",
+          "PA_EN_VHF"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN_VHF, GND"
+    },
+    {
+      "ref": "L7",
+      "kind": "inductor",
+      "value": "56nH",
+      "pads": [
+        [
+          "1",
+          "Net-(L6-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C20-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C34",
+      "kind": "capacitor",
+      "value": "27pF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "VHF{slash}UHF-OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "R2",
+      "kind": "resistor",
+      "value": "22k",
+      "pads": [
+        [
+          "1",
+          "Net-(Q1-D)"
+        ],
+        [
+          "2",
+          "+3V3"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q1-D), +3V3"
+    },
+    {
+      "ref": "C30",
+      "kind": "capacitor",
+      "value": "75pF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C29-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C14",
+      "kind": "capacitor",
+      "value": "1.8p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "PA_UHF_OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C29",
+      "kind": "capacitor",
+      "value": "2.7pF",
+      "pads": [
+        [
+          "1",
+          "VHF"
+        ],
+        [
+          "2",
+          "Net-(C29-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C29-Pad2)"
+    },
+    {
+      "ref": "L5",
+      "kind": "inductor",
+      "value": "47nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C15-Pad2)"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "L13",
+      "kind": "inductor",
+      "value": "24nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C31-Pad2)"
+        ],
+        [
+          "2",
+          "VHF{slash}UHF-OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net VHF{slash}UHF-OUT"
+    },
+    {
+      "ref": "R19",
+      "kind": "resistor",
+      "value": "33",
+      "pads": [
+        [
+          "1",
+          "Net-(C41-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(D2-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(C41-Pad2), Net-(D2-A)"
+    },
+    {
+      "ref": "C4",
+      "kind": "capacitor",
+      "value": "1n",
+      "pads": [
+        [
+          "1",
+          "Net-(U1-V_{EN2})"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(U1-V_{EN2}), GND"
+    },
+    {
+      "ref": "C16",
+      "kind": "capacitor",
+      "value": "1n",
+      "pads": [
+        [
+          "1",
+          "Net-(U2-V_{EN1})"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(U2-V_{EN1}), GND"
+    },
+    {
+      "ref": "FL1",
+      "kind": "filter",
+      "value": "LFCN-490+",
+      "pads": [
+        [
+          "1",
+          "UHF"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "VHF{slash}UHF-OUT"
+        ],
+        [
+          "4",
+          "GND"
+        ],
+        [
+          "4",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "filter on RF net VHF{slash}UHF-OUT"
+    },
+    {
+      "ref": "R5",
+      "kind": "resistor",
+      "value": "6k04",
+      "pads": [
+        [
+          "1",
+          "Net-(Q3-D)"
+        ],
+        [
+          "2",
+          "Net-(U1-V_{EN2})"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q3-D), Net-(U1-V_{EN2})"
+    },
+    {
+      "ref": "FB1",
+      "kind": "ferrite",
+      "value": "FerriteBead_Small",
+      "pads": [
+        [
+          "1",
+          "Net-(D1-K)"
+        ],
+        [
+          "2",
+          "/SWR voltage reader/Forward DC"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(D1-K), /SWR voltage reader/Forward DC"
+    },
+    {
+      "ref": "R7",
+      "kind": "resistor",
+      "value": "22k",
+      "pads": [
+        [
+          "1",
+          "Net-(Q4-D)"
+        ],
+        [
+          "2",
+          "+3V3"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q4-D), +3V3"
+    },
+    {
+      "ref": "C3",
+      "kind": "capacitor",
+      "value": "33p",
+      "pads": [
+        [
+          "1",
+          "Net-(C1-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C3-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C3-Pad2)"
+    },
+    {
+      "ref": "C15",
+      "kind": "capacitor",
+      "value": "33p",
+      "pads": [
+        [
+          "1",
+          "PA_VHF_IN"
+        ],
+        [
+          "2",
+          "Net-(C15-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C15-Pad2)"
+    },
+    {
+      "ref": "C6",
+      "kind": "capacitor",
+      "value": "47p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C6-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "Q2",
+      "kind": "transistor",
+      "value": "BSS138",
+      "pads": [
+        [
+          "1",
+          "PA_EN"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(Q2-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN, GND, Net-(Q2-D)"
+    },
+    {
+      "ref": "C28",
+      "kind": "capacitor",
+      "value": "33pF",
+      "pads": [
+        [
+          "1",
+          "VHF"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "L3",
+      "kind": "inductor",
+      "value": "56nH",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(C6-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "U2",
+      "kind": "ic",
+      "value": "GRF5604",
+      "pads": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "1",
+          "Net-(Q4-D)"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(C17-Pad2)"
+        ],
+        [
+          "4",
+          "Net-(C17-Pad2)"
+        ],
+        [
+          "5",
+          "GND"
+        ],
+        [
+          "6",
+          "GND"
+        ],
+        [
+          "7",
+          "GND"
+        ],
+        [
+          "8",
+          "GND"
+        ],
+        [
+          "9",
+          "Net-(C20-Pad2)"
+        ],
+        [
+          "10",
+          "Net-(C20-Pad2)"
+        ],
+        [
+          "11",
+          "GND"
+        ],
+        [
+          "12",
+          "+5V"
+        ],
+        [
+          "13",
+          "Net-(U2-VCC_{1})"
+        ],
+        [
+          "14",
+          "GND"
+        ],
+        [
+          "15",
+          "Net-(U2-V_{EN2})"
+        ],
+        [
+          "16",
+          "Net-(U2-V_{EN1})"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "switch, attenuator, amplifier or radio IC on RF net Net-(C20-Pad2)"
+    },
+    {
+      "ref": "L12",
+      "kind": "inductor",
+      "value": "22nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C29-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C31-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C31-Pad2)"
+    },
+    {
+      "ref": "L9",
+      "kind": "inductor",
+      "value": "20nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C24-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C26-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C26-Pad2)"
+    },
+    {
+      "ref": "C41",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "Reverse_vswr"
+        ],
+        [
+          "2",
+          "Net-(C41-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Reverse_vswr, Net-(C41-Pad2)"
+    },
+    {
+      "ref": "C17",
+      "kind": "capacitor",
+      "value": "47p",
+      "pads": [
+        [
+          "1",
+          "Net-(C15-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C17-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C17-Pad2)"
+    },
+    {
+      "ref": "L6",
+      "kind": "inductor",
+      "value": "82nH",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(L6-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C26",
+      "kind": "capacitor",
+      "value": "20p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C26-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "R18",
+      "kind": "resistor",
+      "value": "33",
+      "pads": [
+        [
+          "1",
+          "Net-(C40-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(D1-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(C40-Pad2), Net-(D1-A)"
+    },
+    {
+      "ref": "R20",
+      "kind": "resistor",
+      "value": "18",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D1-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D1-A)"
+    },
+    {
+      "ref": "L8",
+      "kind": "inductor",
+      "value": "8.2nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C20-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C24-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C24-Pad2)"
+    },
+    {
+      "ref": "R22",
+      "kind": "resistor",
+      "value": "10K",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D1-K)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D1-K)"
+    },
+    {
+      "ref": "C32",
+      "kind": "capacitor",
+      "value": "68pF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C31-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C7",
+      "kind": "capacitor",
+      "value": "2.0p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C6-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "C13",
+      "kind": "capacitor",
+      "value": "39p",
+      "pads": [
+        [
+          "1",
+          "Net-(C10-Pad2)"
+        ],
+        [
+          "2",
+          "PA_UHF_OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net PA_UHF_OUT"
+    },
+    {
+      "ref": "C40",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "Forward_vswr"
+        ],
+        [
+          "2",
+          "Net-(C40-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Forward_vswr, Net-(C40-Pad2)"
+    },
+    {
+      "ref": "L11",
+      "kind": "inductor",
+      "value": "36nH",
+      "pads": [
+        [
+          "1",
+          "VHF"
+        ],
+        [
+          "2",
+          "Net-(C29-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C29-Pad2)"
+    },
+    {
+      "ref": "R9",
+      "kind": "resistor",
+      "value": "1k96",
+      "pads": [
+        [
+          "1",
+          "Net-(Q6-D)"
+        ],
+        [
+          "2",
+          "Net-(U2-V_{EN1})"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q6-D), Net-(U2-V_{EN1})"
+    },
+    {
+      "ref": "C10",
+      "kind": "capacitor",
+      "value": "22p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C10-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "L2",
+      "kind": "inductor",
+      "value": "20nH",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(U1-VCC_{1})"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +5V, Net-(U1-VCC_{1})"
+    },
+    {
+      "ref": "D1",
+      "kind": "diode",
+      "value": "BAT1503WE6327HTSA1",
+      "pads": [
+        [
+          "1",
+          "Net-(D1-K)"
+        ],
+        [
+          "2",
+          "Net-(D1-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(D1-K), Net-(D1-A)"
+    },
+    {
+      "ref": "Q5",
+      "kind": "transistor",
+      "value": "BSS138",
+      "pads": [
+        [
+          "1",
+          "PA_EN_VHF"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(Q5-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN_VHF, GND, Net-(Q5-D)"
+    },
+    {
+      "ref": "R23",
+      "kind": "resistor",
+      "value": "10K",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D2-K)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D2-K)"
+    },
+    {
+      "ref": "L10",
+      "kind": "inductor",
+      "value": "33nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C24-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C26-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C26-Pad2)"
+    },
+    {
+      "ref": "U1",
+      "kind": "ic",
+      "value": "GRF5604",
+      "pads": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "1",
+          "Net-(Q1-D)"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(C3-Pad2)"
+        ],
+        [
+          "4",
+          "Net-(C3-Pad2)"
+        ],
+        [
+          "5",
+          "GND"
+        ],
+        [
+          "6",
+          "GND"
+        ],
+        [
+          "7",
+          "GND"
+        ],
+        [
+          "8",
+          "GND"
+        ],
+        [
+          "9",
+          "Net-(C6-Pad2)"
+        ],
+        [
+          "10",
+          "Net-(C6-Pad2)"
+        ],
+        [
+          "11",
+          "GND"
+        ],
+        [
+          "12",
+          "+5V"
+        ],
+        [
+          "13",
+          "Net-(U1-VCC_{1})"
+        ],
+        [
+          "14",
+          "GND"
+        ],
+        [
+          "15",
+          "Net-(U1-V_{EN2})"
+        ],
+        [
+          "16",
+          "Net-(U1-V_{EN1})"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ],
+        [
+          "17",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "switch, attenuator, amplifier or radio IC on RF net Net-(C6-Pad2)"
+    },
+    {
+      "ref": "R10",
+      "kind": "resistor",
+      "value": "6k04",
+      "pads": [
+        [
+          "1",
+          "Net-(Q6-D)"
+        ],
+        [
+          "2",
+          "Net-(U2-V_{EN2})"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(Q6-D), Net-(U2-V_{EN2})"
+    },
+    {
+      "ref": "C43",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D2-K)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D2-K)"
+    },
+    {
+      "ref": "C42",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D1-K)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D1-K)"
+    },
+    {
+      "ref": "D2",
+      "kind": "diode",
+      "value": "BAT1503WE6327HTSA1",
+      "pads": [
+        [
+          "1",
+          "Net-(D2-K)"
+        ],
+        [
+          "2",
+          "Net-(D2-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(D2-K), Net-(D2-A)"
+    },
+    {
+      "ref": "R3",
+      "kind": "resistor",
+      "value": "100k",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(Q2-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +5V, Net-(Q2-D)"
+    },
+    {
+      "ref": "FB2",
+      "kind": "ferrite",
+      "value": "FerriteBead_Small",
+      "pads": [
+        [
+          "1",
+          "Net-(D2-K)"
+        ],
+        [
+          "2",
+          "/SWR voltage reader/reverse DC"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(D2-K), /SWR voltage reader/reverse DC"
+    },
+    {
+      "ref": "Q4",
+      "kind": "transistor",
+      "value": "BSS138",
+      "pads": [
+        [
+          "1",
+          "PA_EN_VHF"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(Q4-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN_VHF, GND, Net-(Q4-D)"
+    },
+    {
+      "ref": "TH1",
+      "kind": "resistor",
+      "value": "10k NTC",
+      "pads": [
+        [
+          "1",
+          "PA_TEMP_UHF"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_TEMP_UHF, GND"
+    },
+    {
+      "ref": "U3",
+      "kind": "ic",
+      "value": "RDC-20-52-10W+",
+      "pads": [
+        [
+          "1",
+          "VHF{slash}UHF-OUT"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Forward_vswr"
+        ],
+        [
+          "4",
+          "Reverse_vswr"
+        ],
+        [
+          "5",
+          "unconnected-(U3-NC-Pad5)"
+        ],
+        [
+          "6",
+          "RF-antenna"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "switch, attenuator, amplifier or radio IC on RF net RF-antenna"
+    },
+    {
+      "ref": "C21",
+      "kind": "capacitor",
+      "value": "100p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C20-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "L4",
+      "kind": "inductor",
+      "value": "10nH",
+      "pads": [
+        [
+          "1",
+          "Net-(C6-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C10-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C10-Pad2)"
+    },
+    {
+      "ref": "C20",
+      "kind": "capacitor",
+      "value": "100p",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(C20-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_shunt",
+      "reason": "shunt or bias part attached to a chain node"
+    },
+    {
+      "ref": "R21",
+      "kind": "resistor",
+      "value": "18",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(D2-A)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(D2-A)"
+    },
+    {
+      "ref": "TH2",
+      "kind": "resistor",
+      "value": "10k NTC",
+      "pads": [
+        [
+          "1",
+          "PA_TEMP_VHF"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_TEMP_VHF, GND"
+    },
+    {
+      "ref": "C27",
+      "kind": "capacitor",
+      "value": "39p",
+      "pads": [
+        [
+          "1",
+          "Net-(C26-Pad2)"
+        ],
+        [
+          "2",
+          "PA_VHF_OUT"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net PA_VHF_OUT"
+    },
+    {
+      "ref": "R39",
+      "kind": "resistor",
+      "value": "10k",
+      "pads": [
+        [
+          "1",
+          "+3V3"
+        ],
+        [
+          "2",
+          "PA_TEMP_VHF"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +3V3, PA_TEMP_VHF"
+    },
+    {
+      "ref": "R40",
+      "kind": "resistor",
+      "value": "1k",
+      "pads": [
+        [
+          "1",
+          "PA_TEMP_VHF"
+        ],
+        [
+          "2",
+          "Net-(U9-AIN2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_TEMP_VHF, Net-(U9-AIN2)"
+    },
+    {
+      "ref": "Q1",
+      "kind": "transistor",
+      "value": "BSS138",
+      "pads": [
+        [
+          "1",
+          "PA_EN"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "Net-(Q1-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN, GND, Net-(Q1-D)"
+    },
+    {
+      "ref": "R8",
+      "kind": "resistor",
+      "value": "100k",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(Q5-D)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +5V, Net-(Q5-D)"
+    },
+    {
+      "ref": "L22",
+      "kind": "inductor",
+      "value": "20nH",
+      "pads": [
+        [
+          "1",
+          "+5V"
+        ],
+        [
+          "2",
+          "Net-(U2-VCC_{1})"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +5V, Net-(U2-VCC_{1})"
+    },
+    {
+      "ref": "U9",
+      "kind": "ic",
+      "value": "ADS1118IDGS",
+      "pads": [
+        [
+          "1",
+          "SPI_CLK"
+        ],
+        [
+          "2",
+          "SPI_CS_ADC_N"
+        ],
+        [
+          "3",
+          "GND"
+        ],
+        [
+          "4",
+          "/SWR voltage reader/Forward DC"
+        ],
+        [
+          "5",
+          "Net-(U9-AIN1)"
+        ],
+        [
+          "6",
+          "Net-(U9-AIN2)"
+        ],
+        [
+          "7",
+          "/SWR voltage reader/reverse DC"
+        ],
+        [
+          "8",
+          "+3V3"
+        ],
+        [
+          "9",
+          "SPI_MISO"
+        ],
+        [
+          "10",
+          "SPI_MOSI"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets SPI_CLK, SPI_CS_ADC_N, GND, /SWR voltage reader/Forward DC, Net-(U9-AIN1), Net-(U9-AIN2), /SWR voltage reader/reverse DC, +3V3, SPI_MISO, SPI_MOSI"
+    },
+    {
+      "ref": "C18",
+      "kind": "capacitor",
+      "value": "1n",
+      "pads": [
+        [
+          "1",
+          "Net-(U2-V_{EN2})"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets Net-(U2-V_{EN2}), GND"
+    },
+    {
+      "ref": "C59",
+      "kind": "capacitor",
+      "value": "100nF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "Net-(U9-AIN1)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, Net-(U9-AIN1)"
+    },
+    {
+      "ref": "R1",
+      "kind": "resistor",
+      "value": "100k",
+      "pads": [
+        [
+          "1",
+          "PA_EN"
+        ],
+        [
+          "2",
+          "GND"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets PA_EN, GND"
+    },
+    {
+      "ref": "C31",
+      "kind": "capacitor",
+      "value": "12pF",
+      "pads": [
+        [
+          "1",
+          "Net-(C29-Pad2)"
+        ],
+        [
+          "2",
+          "Net-(C31-Pad2)"
+        ]
+      ],
+      "old_included": true,
+      "decision": "keep_chain",
+      "reason": "series part on RF net Net-(C31-Pad2)"
+    },
+    {
+      "ref": "C60",
+      "kind": "capacitor",
+      "value": "10nF",
+      "pads": [
+        [
+          "1",
+          "GND"
+        ],
+        [
+          "2",
+          "PA_TEMP_VHF"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets GND, PA_TEMP_VHF"
+    },
+    {
+      "ref": "R37",
+      "kind": "resistor",
+      "value": "10k",
+      "pads": [
+        [
+          "1",
+          "+3V3"
+        ],
+        [
+          "2",
+          "PA_TEMP_UHF"
+        ]
+      ],
+      "old_included": true,
+      "decision": "remove",
+      "reason": "not on the RF series/switch/filter/amplifier chain; nets +3V3, PA_TEMP_UHF"
+    }
+  ],
+  "sdr_old_order_errors_recomputed": 61,
+  "sdr_old_order_errors_reported": 61,
+  "pass": true
+}

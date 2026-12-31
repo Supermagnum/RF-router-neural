@@ -1,0 +1,29 @@
+LinHT UHF RX
+J1.1 -> Net-(FL1-OUT) -> FL1.3
+FL1.1 -> Net-(FL1-IN) -> C15.2
+C15.1 -> Net-(U9-RF1) -> U9.2
+U9.11 -> Net-(U9-RF2) -> C14.2
+C14.1 -> /RF/RF_IN -> U11.2
+U11.14 -> /RF/ATT_IN_OUT -> U2.2
+U2.14 -> /RF/RF_IN_ATT -> L2.1
+L2.2 -> Net-(IC1-RFI) -> IC1.27
+
+All chain links
+J4.1 -> Net-(J4-In) -> R17.2
+J1.1 -> Net-(FL1-OUT) -> FL1.3
+R17.1 -> Net-(U13-RF_{IN}) -> U13.1
+FL1.1 -> Net-(FL1-IN) -> C15.2
+C15.1 -> Net-(U9-RF1) -> U9.2
+U9.5 -> Net-(U9-RF3) -> C55.2
+U9.11 -> Net-(U9-RF2) -> C14.2
+C55.1 -> Net-(C55-Pad1) -> L7.2
+C14.1 -> /RF/RF_IN -> U11.2
+L7.1 -> Net-(C56-Pad2) -> U7.9
+L7.1 -> Net-(C56-Pad2) -> U7.10
+U11.14 -> /RF/ATT_IN_OUT -> U2.2
+U7.3 -> Net-(C54-Pad2) -> C54.2
+U7.4 -> Net-(C54-Pad2) -> C54.2
+U2.14 -> /RF/RF_IN_ATT -> L2.1
+C54.1 -> Net-(C52-Pad2) -> C52.2
+L2.2 -> Net-(IC1-RFI) -> IC1.27
+C52.1 -> /RF/RF_OUT -> IC1.30

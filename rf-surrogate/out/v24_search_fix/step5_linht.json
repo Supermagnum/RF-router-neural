@@ -1,0 +1,1825 @@
+{
+  "orig_hop_old_metric_mm": 2.314780572572408,
+  "orig_hop_new_metric_mm": 2.4053186531676856,
+  "limit_mm": 3.6079779797515283,
+  "original": {
+    "mean_rf_hop_mm": 2.4053186531676856,
+    "max_rf_hop_mm": 6.190050484446797,
+    "cost": {
+      "hop_sum_mm": 38.48509845068297,
+      "max_hop_mm": 6.190050484446797,
+      "shunt_sum_mm": 57.15959071168598,
+      "crossings": 0.0,
+      "overlap_area_mm2": 0.0,
+      "w_hop": 384.8509845068297,
+      "w_max_hop": 12.380100968893593,
+      "w_shunt": 171.47877213505794,
+      "w_cross": 0.0,
+      "w_overlap": 0.0,
+      "cost": 568.7098576107812
+    },
+    "checker_overlaps": 0,
+    "overlap_pairs": [],
+    "pads_outside": 0,
+    "parts_in_cutout": 0,
+    "locked_moved": [],
+    "u11_u2": {
+      "ok": true,
+      "intruders": [],
+      "hop_mm": 2.8375000000000057
+    },
+    "legal": true
+  },
+  "old_search": {
+    "rows": [
+      {
+        "seed": 11,
+        "metrics": {
+          "mean_rf_hop_mm": 28.49205588421784,
+          "max_rf_hop_mm": 66.41497803301831,
+          "cost": {
+            "hop_sum_mm": 455.87289414748545,
+            "max_hop_mm": 66.41497803301831,
+            "shunt_sum_mm": 388.7499472590637,
+            "crossings": 21.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 4558.728941474855,
+            "w_max_hop": 132.82995606603663,
+            "w_shunt": 1166.249841777191,
+            "w_cross": 42.0,
+            "w_overlap": 0.0,
+            "cost": 5899.808739318083
+          },
+          "checker_overlaps": 3,
+          "overlap_pairs": [
+            [
+              "U13",
+              "C10",
+              0.012722085437022098
+            ],
+            [
+              "R6",
+              "R23",
+              0.007789020191840823
+            ],
+            [
+              "U7",
+              "L6",
+              0.013395705424943945
+            ]
+          ],
+          "pads_outside": 0,
+          "parts_in_cutout": 6,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 12.294679050245772
+          },
+          "legal": false
+        },
+        "pcb": "out/v24_netplace/linht_compare_test_no_linht/random_search_s11/linht.kicad_pcb"
+      },
+      {
+        "seed": 22,
+        "metrics": {
+          "mean_rf_hop_mm": 30.31424253592044,
+          "max_rf_hop_mm": 73.73958998560326,
+          "cost": {
+            "hop_sum_mm": 485.027880574727,
+            "max_hop_mm": 73.73958998560326,
+            "shunt_sum_mm": 822.8808293729651,
+            "crossings": 25.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 4850.27880574727,
+            "w_max_hop": 147.47917997120652,
+            "w_shunt": 2468.642488118895,
+            "w_cross": 50.0,
+            "w_overlap": 0.0,
+            "cost": 7516.4004738373715
+          },
+          "checker_overlaps": 1,
+          "overlap_pairs": [
+            [
+              "R7",
+              "H2",
+              0.006649116866166836
+            ]
+          ],
+          "pads_outside": 0,
+          "parts_in_cutout": 6,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 11.89188572585265
+          },
+          "legal": false
+        },
+        "pcb": "out/v24_netplace/linht_compare_test_no_linht/random_search_s22/linht.kicad_pcb"
+      },
+      {
+        "seed": 33,
+        "metrics": {
+          "mean_rf_hop_mm": 24.523547573202393,
+          "max_rf_hop_mm": 48.66533745604817,
+          "cost": {
+            "hop_sum_mm": 392.3767611712383,
+            "max_hop_mm": 48.66533745604817,
+            "shunt_sum_mm": 571.5537832528839,
+            "crossings": 19.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 3923.767611712383,
+            "w_max_hop": 97.33067491209634,
+            "w_shunt": 1714.6613497586518,
+            "w_cross": 38.0,
+            "w_overlap": 0.0,
+            "cost": 5773.759636383131
+          },
+          "checker_overlaps": 3,
+          "overlap_pairs": [
+            [
+              "C12",
+              "U11",
+              0.0008352511999946661
+            ],
+            [
+              "H6",
+              "C66",
+              1.6879604331173983e-05
+            ],
+            [
+              "U5",
+              "C48",
+              0.014931823246003702
+            ]
+          ],
+          "pads_outside": 0,
+          "parts_in_cutout": 6,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 13.702102789266904
+          },
+          "legal": false
+        },
+        "pcb": "out/v24_netplace/linht_compare_test_no_linht/random_search_s33/linht.kicad_pcb"
+      },
+      {
+        "seed": 44,
+        "metrics": {
+          "mean_rf_hop_mm": 19.799731641938056,
+          "max_rf_hop_mm": 61.31085136259391,
+          "cost": {
+            "hop_sum_mm": 316.7957062710089,
+            "max_hop_mm": 61.31085136259391,
+            "shunt_sum_mm": 683.9623820342256,
+            "crossings": 9.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 3167.957062710089,
+            "w_max_hop": 122.62170272518782,
+            "w_shunt": 2051.8871461026765,
+            "w_cross": 18.0,
+            "w_overlap": 0.0,
+            "cost": 5360.465911537953
+          },
+          "checker_overlaps": 1,
+          "overlap_pairs": [
+            [
+              "R19",
+              "R42",
+              0.008796799651998878
+            ]
+          ],
+          "pads_outside": 0,
+          "parts_in_cutout": 6,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 5.485430629665619
+          },
+          "legal": false
+        },
+        "pcb": "out/v24_netplace/linht_compare_test_no_linht/random_search_s44/linht.kicad_pcb"
+      },
+      {
+        "seed": 55,
+        "metrics": {
+          "mean_rf_hop_mm": 20.820062626428676,
+          "max_rf_hop_mm": 62.930607411449984,
+          "cost": {
+            "hop_sum_mm": 333.1210020228588,
+            "max_hop_mm": 62.930607411449984,
+            "shunt_sum_mm": 839.9562569277726,
+            "crossings": 13.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 3331.2100202285883,
+            "w_max_hop": 125.86121482289997,
+            "w_shunt": 2519.868770783318,
+            "w_cross": 26.0,
+            "w_overlap": 0.0,
+            "cost": 6002.940005834806
+          },
+          "checker_overlaps": 5,
+          "overlap_pairs": [
+            [
+              "L8",
+              "C64",
+              0.011084073056002295
+            ],
+            [
+              "R29",
+              "U6",
+              0.0019215711150031487
+            ],
+            [
+              "C52",
+              "J12",
+              0.004672846571563766
+            ],
+            [
+              "Q1",
+              "TP5",
+              0.005366438811836936
+            ],
+            [
+              "R19",
+              "TP20",
+              0.003509854390567869
+            ]
+          ],
+          "pads_outside": 0,
+          "parts_in_cutout": 6,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 29.268343958472414
+          },
+          "legal": false
+        },
+        "pcb": "out/v24_netplace/linht_compare_test_no_linht/random_search_s55/linht.kicad_pcb"
+      }
+    ],
+    "hop": {
+      "mean": 24.78992805234148,
+      "best": 19.799731641938056,
+      "worst": 30.31424253592044,
+      "n": 5
+    }
+  },
+  "random_start": {
+    "rows": [
+      {
+        "method": "random",
+        "seed": 11,
+        "start": {
+          "random_start_ok": true,
+          "start_hop": 31.760417608461864
+        },
+        "search": {
+          "cost": 727.529426709604,
+          "start_cost": 8247.875087953837,
+          "best_legal_cost": 727.529426709604,
+          "accepted": 64,
+          "tries": 225,
+          "moves_per_s": 4.425791690436797,
+          "reasons": {
+            "illegal": 131,
+            "reject_sa": 30,
+            "accept": 64,
+            "better": 33
+          },
+          "t_start": 10.01663292194462,
+          "t_end": 0.2003326584388924,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 23.009162667732504,
+          "step_max_seen": 23.009162667732504,
+          "legal": true,
+          "elapsed_s": 50.838361978530884,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.5811945112223778,
+          "max_rf_hop_mm": 17.349114780008378,
+          "cost": {
+            "hop_sum_mm": 41.299112179558044,
+            "max_hop_mm": 17.349114780008378,
+            "shunt_sum_mm": 92.61335474430193,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 412.99112179558045,
+            "w_max_hop": 34.698229560016756,
+            "w_shunt": 277.8400642329058,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 727.529415588503
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 249,
+              "shorting_items": 68,
+              "silk_overlap": 45,
+              "lib_footprint_issues": 199,
+              "track_dangling": 69,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/random_s11.kicad_pcb",
+        "runtime_s": 63.11961889266968
+      },
+      {
+        "method": "random",
+        "seed": 22,
+        "start": {
+          "random_start_ok": true,
+          "start_hop": 37.12512475458692
+        },
+        "search": {
+          "cost": 727.529426709604,
+          "start_cost": 8777.175067639044,
+          "best_legal_cost": 727.529426709604,
+          "accepted": 57,
+          "tries": 232,
+          "moves_per_s": 4.562894414094033,
+          "reasons": {
+            "illegal": 147,
+            "reject_sa": 28,
+            "accept": 57,
+            "better": 33
+          },
+          "t_start": 7.9432028318060475,
+          "t_end": 0.15886405663612096,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 22.99607689976921,
+          "step_max_seen": 22.99607689976921,
+          "legal": true,
+          "elapsed_s": 50.84491968154907,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.5811945112223778,
+          "max_rf_hop_mm": 17.349114780008378,
+          "cost": {
+            "hop_sum_mm": 41.299112179558044,
+            "max_hop_mm": 17.349114780008378,
+            "shunt_sum_mm": 92.61335474430193,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 412.99112179558045,
+            "w_max_hop": 34.698229560016756,
+            "w_shunt": 277.8400642329058,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 727.529415588503
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 249,
+              "shorting_items": 68,
+              "silk_overlap": 45,
+              "lib_footprint_issues": 199,
+              "track_dangling": 69,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/random_s22.kicad_pcb",
+        "runtime_s": 63.19145178794861
+      },
+      {
+        "method": "random",
+        "seed": 33,
+        "start": {
+          "random_start_ok": true,
+          "start_hop": 46.110108702840584
+        },
+        "search": {
+          "cost": 727.529426709604,
+          "start_cost": 11252.61482799346,
+          "best_legal_cost": 727.529426709604,
+          "accepted": 62,
+          "tries": 226,
+          "moves_per_s": 4.435369242535415,
+          "reasons": {
+            "illegal": 124,
+            "reject_sa": 37,
+            "accept": 62,
+            "better": 34
+          },
+          "t_start": 7.7486769719444055,
+          "t_end": 0.1549735394388881,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 2.8064800478073035,
+          "step_max_seen": 2.8064800478073035,
+          "legal": true,
+          "elapsed_s": 50.95404410362244,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.5811945112223778,
+          "max_rf_hop_mm": 17.349114780008378,
+          "cost": {
+            "hop_sum_mm": 41.299112179558044,
+            "max_hop_mm": 17.349114780008378,
+            "shunt_sum_mm": 92.61335474430193,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 412.99112179558045,
+            "w_max_hop": 34.698229560016756,
+            "w_shunt": 277.8400642329058,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 727.529415588503
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 249,
+              "shorting_items": 68,
+              "silk_overlap": 45,
+              "lib_footprint_issues": 199,
+              "track_dangling": 69,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/random_s33.kicad_pcb",
+        "runtime_s": 63.12329602241516
+      },
+      {
+        "method": "random",
+        "seed": 44,
+        "start": {
+          "random_start_ok": true,
+          "start_hop": 28.965983739015943
+        },
+        "search": {
+          "cost": 727.529426709604,
+          "start_cost": 8202.835376907622,
+          "best_legal_cost": 727.529426709604,
+          "accepted": 75,
+          "tries": 208,
+          "moves_per_s": 4.078562914182368,
+          "reasons": {
+            "illegal": 101,
+            "reject_sa": 31,
+            "accept": 75,
+            "better": 44
+          },
+          "t_start": 6.5063275330403485,
+          "t_end": 0.13012655066080697,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 23.010756451982306,
+          "step_max_seen": 23.010756451982306,
+          "legal": true,
+          "elapsed_s": 50.99835515022278,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.5811945112223778,
+          "max_rf_hop_mm": 17.349114780008378,
+          "cost": {
+            "hop_sum_mm": 41.299112179558044,
+            "max_hop_mm": 17.349114780008378,
+            "shunt_sum_mm": 92.61335474430193,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 412.99112179558045,
+            "w_max_hop": 34.698229560016756,
+            "w_shunt": 277.8400642329058,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 727.529415588503
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 249,
+              "shorting_items": 68,
+              "silk_overlap": 45,
+              "lib_footprint_issues": 199,
+              "track_dangling": 69,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/random_s44.kicad_pcb",
+        "runtime_s": 63.28251075744629
+      },
+      {
+        "method": "random",
+        "seed": 55,
+        "start": {
+          "random_start_ok": true,
+          "start_hop": 24.834595329035167
+        },
+        "search": {
+          "cost": 727.529426709604,
+          "start_cost": 6263.859669219384,
+          "best_legal_cost": 727.529426709604,
+          "accepted": 64,
+          "tries": 221,
+          "moves_per_s": 4.326621603280346,
+          "reasons": {
+            "illegal": 129,
+            "reject_sa": 27,
+            "accept": 64,
+            "better": 41
+          },
+          "t_start": 5.733772005035007,
+          "t_end": 0.11467544010070015,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 0.25,
+          "step_max_seen": 23.369940951097906,
+          "legal": true,
+          "elapsed_s": 51.07911443710327,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.5811945112223778,
+          "max_rf_hop_mm": 17.349114780008378,
+          "cost": {
+            "hop_sum_mm": 41.299112179558044,
+            "max_hop_mm": 17.349114780008378,
+            "shunt_sum_mm": 92.61335474430193,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 412.99112179558045,
+            "w_max_hop": 34.698229560016756,
+            "w_shunt": 277.8400642329058,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 727.529415588503
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 68,
+              "clearance": 249,
+              "silk_overlap": 45,
+              "lib_footprint_issues": 199,
+              "track_dangling": 69,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/random_s55.kicad_pcb",
+        "runtime_s": 63.07000494003296
+      }
+    ],
+    "hop": {
+      "mean": 2.581194652303552,
+      "best": 2.581194652303552,
+      "worst": 2.581194652303552,
+      "n": 5
+    }
+  },
+  "chain_built_start": {
+    "rows": [
+      {
+        "method": "chain",
+        "seed": 11,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "legal": true,
+          "cost": 677.8261867918411,
+          "tries": 0
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.308453700092175,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 36.9352592014748,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 91.30570354503821,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 369.352592014748,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 273.9171106351146,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 677.8261624457252
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 840,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 68,
+              "clearance": 247,
+              "silk_overlap": 52,
+              "lib_footprint_issues": 199,
+              "track_dangling": 67,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_s11.kicad_pcb",
+        "runtime_s": 59.37039852142334
+      },
+      {
+        "method": "chain",
+        "seed": 22,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "legal": true,
+          "cost": 677.8261867918411,
+          "tries": 0
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.308453700092175,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 36.9352592014748,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 91.30570354503821,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 369.352592014748,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 273.9171106351146,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 677.8261624457252
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 840,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 68,
+              "clearance": 247,
+              "silk_overlap": 52,
+              "lib_footprint_issues": 199,
+              "track_dangling": 67,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_s22.kicad_pcb",
+        "runtime_s": 59.76982283592224
+      },
+      {
+        "method": "chain",
+        "seed": 33,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "legal": true,
+          "cost": 702.660384822545,
+          "tries": 0
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.4186639272635437,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 38.6986228362167,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 93.70588815005765,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 386.986228362167,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 281.1176644501729,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 702.6603526082026
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 839,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 67,
+              "clearance": 247,
+              "silk_overlap": 51,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_s33.kicad_pcb",
+        "runtime_s": 59.52472758293152
+      },
+      {
+        "method": "chain",
+        "seed": 44,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "legal": true,
+          "cost": 702.660384822545,
+          "tries": 0
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.4186639272635437,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 38.6986228362167,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 93.70588815005765,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 386.986228362167,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 281.1176644501729,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 702.6603526082026
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 839,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 67,
+              "clearance": 247,
+              "silk_overlap": 51,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_s44.kicad_pcb",
+        "runtime_s": 59.169814348220825
+      },
+      {
+        "method": "chain",
+        "seed": 55,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "legal": true,
+          "cost": 702.660384822545,
+          "tries": 0
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.4186639272635437,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 38.6986228362167,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 93.70588815005765,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 386.986228362167,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 281.1176644501729,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 702.6603526082026
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 839,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 247,
+              "shorting_items": 67,
+              "silk_overlap": 51,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_s55.kicad_pcb",
+        "runtime_s": 59.393965005874634
+      }
+    ],
+    "hop": {
+      "mean": 2.374580093186368,
+      "best": 2.3084539293634854,
+      "worst": 2.418664202401623,
+      "n": 5
+    }
+  },
+  "chain_built_start_search": {
+    "rows": [
+      {
+        "method": "chain_search",
+        "seed": 11,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "cost": 675.2469227673853,
+          "start_cost": 677.8261867918411,
+          "best_legal_cost": 675.2469227673853,
+          "accepted": 40,
+          "tries": 244,
+          "moves_per_s": 4.7084345221857395,
+          "reasons": {
+            "illegal": 165,
+            "reject_sa": 37,
+            "accept": 40,
+            "better": 5
+          },
+          "t_start": 14.763450110687302,
+          "t_end": 0.295269002213746,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 23.104508348768107,
+          "step_max_seen": 23.104508348768107,
+          "legal": true,
+          "elapsed_s": 51.821895122528076,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.306503431961938,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 36.90405491139101,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 90.54996430439199,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 369.04054911391006,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 271.64989291317596,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 675.2469018229486
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 838,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 244,
+              "shorting_items": 65,
+              "silk_overlap": 55,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_search_s11.kicad_pcb",
+        "runtime_s": 111.69663834571838
+      },
+      {
+        "method": "chain_search",
+        "seed": 22,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "cost": 674.1319546162536,
+          "start_cost": 677.8261867918411,
+          "best_legal_cost": 674.1319546162536,
+          "accepted": 42,
+          "tries": 238,
+          "moves_per_s": 4.602913318248265,
+          "reasons": {
+            "illegal": 157,
+            "reject_sa": 37,
+            "accept": 42,
+            "better": 7
+          },
+          "t_start": 4.723223759175994,
+          "t_end": 0.09446447518351989,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 23.12633900871169,
+          "step_max_seen": 23.12633900871169,
+          "legal": true,
+          "elapsed_s": 51.706383228302,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.308453700092175,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 36.9352592014748,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 90.07429262137642,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 369.352592014748,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 270.22287786412926,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 674.1319296747399
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 840,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 68,
+              "clearance": 247,
+              "silk_overlap": 52,
+              "lib_footprint_issues": 199,
+              "track_dangling": 67,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_search_s22.kicad_pcb",
+        "runtime_s": 111.68839621543884
+      },
+      {
+        "method": "chain_search",
+        "seed": 33,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "cost": 684.4800519008966,
+          "start_cost": 702.660384822545,
+          "best_legal_cost": 684.4800519008966,
+          "accepted": 23,
+          "tries": 265,
+          "moves_per_s": 5.143902841304566,
+          "reasons": {
+            "illegal": 200,
+            "reject_sa": 40,
+            "accept": 23,
+            "better": 3
+          },
+          "t_start": 8.161184434182132,
+          "t_end": 0.16322368868364265,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 0.25,
+          "step_max_seen": 23.369940951097906,
+          "legal": true,
+          "elapsed_s": 51.51730275154114,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.3747119179133827,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 37.99539068661412,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 89.98988813726902,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 379.9539068661412,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 269.96966441180706,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 684.4800310738109
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 837,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "starved_thermal": 1,
+              "shorting_items": 65,
+              "clearance": 249,
+              "silk_overlap": 50,
+              "lib_footprint_issues": 199,
+              "track_dangling": 66,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_search_s33.kicad_pcb",
+        "runtime_s": 110.91392350196838
+      },
+      {
+        "method": "chain_search",
+        "seed": 44,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "cost": 702.660384822545,
+          "start_cost": 702.660384822545,
+          "best_legal_cost": 702.660384822545,
+          "accepted": 33,
+          "tries": 247,
+          "moves_per_s": 4.7715025836385045,
+          "reasons": {
+            "illegal": 189,
+            "reject_sa": 25,
+            "accept": 33,
+            "better": 7
+          },
+          "t_start": 38.351096176913586,
+          "t_end": 0.7670219235382717,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 4.896477410534518,
+          "step_max_seen": 4.896477410534518,
+          "legal": true,
+          "elapsed_s": 51.76566410064697,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.4186639272635437,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 38.6986228362167,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 93.70588815005765,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 386.986228362167,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 281.1176644501729,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 702.6603526082026
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 839,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "shorting_items": 67,
+              "clearance": 247,
+              "silk_overlap": 51,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_search_s44.kicad_pcb",
+        "runtime_s": 111.89201140403748
+      },
+      {
+        "method": "chain_search",
+        "seed": 55,
+        "start": {
+          "placed": [
+            "R17",
+            "FL1",
+            "U13",
+            "C15",
+            "U9",
+            "C55",
+            "C14",
+            "L7",
+            "U11",
+            "U7",
+            "U2",
+            "C54",
+            "L2",
+            "C52",
+            "IC1",
+            "C20",
+            "C17",
+            "C66",
+            "C67",
+            "C56",
+            "C58",
+            "L6",
+            "L8",
+            "L1",
+            "C7",
+            "C9",
+            "C10",
+            "R5",
+            "C13",
+            "C12"
+          ],
+          "failed": [],
+          "legal": true
+        },
+        "search": {
+          "cost": 683.2821896175118,
+          "start_cost": 702.660384822545,
+          "best_legal_cost": 683.2821896175118,
+          "accepted": 28,
+          "tries": 254,
+          "moves_per_s": 4.897733603660503,
+          "reasons": {
+            "illegal": 181,
+            "reject_sa": 44,
+            "accept": 28,
+            "better": 4
+          },
+          "t_start": 8.537704280273203,
+          "t_end": 0.17075408560546407,
+          "step_start": 23.369940951097906,
+          "step_end": 0.25,
+          "step_min_seen": 0.25,
+          "step_max_seen": 23.369940951097906,
+          "legal": true,
+          "elapsed_s": 51.860721826553345,
+          "start_legal": true
+        },
+        "metrics": {
+          "mean_rf_hop_mm": 2.4186639272635437,
+          "max_rf_hop_mm": 16.278229897931315,
+          "cost": {
+            "hop_sum_mm": 38.6986228362167,
+            "max_hop_mm": 16.278229897931315,
+            "shunt_sum_mm": 87.24648985987386,
+            "crossings": 1.0,
+            "overlap_area_mm2": 0.0,
+            "w_hop": 386.986228362167,
+            "w_max_hop": 32.55645979586263,
+            "w_shunt": 261.7394695796216,
+            "w_cross": 2.0,
+            "w_overlap": 0.0,
+            "cost": 683.2821577376512
+          },
+          "checker_overlaps": 0,
+          "overlap_pairs": [],
+          "pads_outside": 0,
+          "parts_in_cutout": 0,
+          "locked_moved": [],
+          "u11_u2": {
+            "ok": true,
+            "intruders": [],
+            "hop_mm": 2.0
+          },
+          "legal": true,
+          "drc": {
+            "returncode": 0,
+            "n_violations": 835,
+            "n_courtyard": 0,
+            "courtyard": [],
+            "types": {
+              "solder_mask_bridge": 199,
+              "clearance": 241,
+              "shorting_items": 67,
+              "silk_overlap": 53,
+              "lib_footprint_issues": 199,
+              "track_dangling": 68,
+              "isolated_copper": 8
+            },
+            "pads_out_unused": 0
+          }
+        },
+        "pcb": "out/v24_search_fix/linht/chain_search_s55.kicad_pcb",
+        "runtime_s": 111.70925784111023
+      }
+    ],
+    "hop": {
+      "mean": 2.3653996288629995,
+      "best": 2.306503663619328,
+      "worst": 2.418664202401623,
+      "n": 5
+    }
+  },
+  "chain_search_seed_pass": {
+    "11": true,
+    "22": true,
+    "33": true,
+    "44": true,
+    "55": true
+  },
+  "pass": true,
+  "sdr": {
+    "start_mean_hop_mm": 14.450578529517532,
+    "result_mean_hop_mm": 2.5663477794399743,
+    "not_worse": true,
+    "legal": true,
+    "pads_outside": 0,
+    "parts_in_cutout": 0,
+    "locked_moved": [],
+    "drc_courtyard": 8,
+    "drc": {
+      "returncode": 0,
+      "n_violations": 897,
+      "n_courtyard": 8,
+      "types": {
+        "solder_mask_bridge": 9,
+        "track_width": 18,
+        "invalid_outline": 1,
+        "copper_edge_clearance": 60,
+        "courtyards_overlap": 8,
+        "clearance": 192,
+        "hole_clearance": 39,
+        "shorting_items": 13,
+        "nonmirrored_text_on_back_layer": 2,
+        "silk_overlap": 145,
+        "silk_over_copper": 199,
+        "text_height": 1,
+        "lib_footprint_issues": 181,
+        "hole_to_hole": 22,
+        "silk_edge_clearance": 5,
+        "track_dangling": 2
+      },
+      "pads_out_unused": 0
+    },
+    "search": {
+      "cost": 2313.5816865711913,
+      "start_cost": 10965.575656567504,
+      "best_legal_cost": 2313.5816865711913,
+      "accepted": 45,
+      "tries": 147,
+      "moves_per_s": 1.2226407013597755,
+      "reasons": {
+        "illegal": 11,
+        "reject_sa": 91,
+        "accept": 45,
+        "better": 25
+      },
+      "t_start": 11.04168296388616,
+      "t_end": 0.2208336592777232,
+      "step_start": 41.50951698104905,
+      "step_end": 0.25,
+      "step_min_seen": 41.07291344423915,
+      "step_max_seen": 41.07291344423915,
+      "legal": true,
+      "elapsed_s": 120.23156094551086,
+      "start_legal": false
+    },
+    "pcb": "out/v24_search_fix/sdr/sdr-repeater_search.kicad_pcb",
+    "n_movable": 66,
+    "movable": [
+      "C12",
+      "R15",
+      "L28",
+      "U5",
+      "R14",
+      "L16",
+      "R16",
+      "L29",
+      "C1",
+      "R12",
+      "C24",
+      "U7",
+      "C33",
+      "L7",
+      "C34",
+      "L15",
+      "U10",
+      "C30",
+      "L23",
+      "C14",
+      "C29",
+      "L26",
+      "L5",
+      "L13",
+      "L24",
+      "FL1",
+      "C3",
+      "C15",
+      "C6",
+      "C28",
+      "U8",
+      "L3",
+      "U2",
+      "L12",
+      "L9",
+      "R13",
+      "C17",
+      "L6",
+      "C26",
+      "U4",
+      "L8",
+      "C32",
+      "C35",
+      "C36",
+      "U6",
+      "C7",
+      "L14",
+      "C13",
+      "U12",
+      "L11",
+      "L1",
+      "C10",
+      "L27",
+      "L10",
+      "U1",
+      "L25",
+      "U3",
+      "C21",
+      "L4",
+      "C20",
+      "C27",
+      "R11",
+      "U11",
+      "R17",
+      "C31",
+      "C78"
+    ]
+  },
+  "cutout_check": "Moved RF parts: courtyard intersection with cutout polygons. Original board has J13 courtyard overlapping a mounting hole; J13 is not an RF search part and was not moved."
+}

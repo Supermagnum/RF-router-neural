@@ -1,0 +1,18 @@
+{
+  "held_files": 68,
+  "held_groups": 57,
+  "n_boards_scored": 68,
+  "n_hidden_parts": 3451,
+  "neighbour_centre_mae_mm": 49.431069036983956,
+  "neighbour_centre_mae_share_of_board": 0.3591204818137326,
+  "gnn_held_out_mae_mm": 47.72181836087404,
+  "split_check": {
+    "ok": true,
+    "n_train_groups": 132,
+    "n_held_groups": 57,
+    "leaked_groups": [],
+    "n_train_files": 269,
+    "n_held_files": 68
+  },
+  "note": "Hidden parts placed at the unweighted centre of visible connected parts. Same held-out split and seed-7 hide protocol as the GNN eval. No training."
+}

@@ -1,0 +1,101 @@
+{
+  "rows": {
+    "original": {
+      "old_cost": {
+        "hop_len_mm": 38.48509845068297,
+        "order_pen_mm": 164.94867732092874,
+        "crossings": 0,
+        "shunt_mm": 67.68083874839351,
+        "max_hop_mm": 6.190050484446797,
+        "w_hop": 153.94039380273188,
+        "w_order": 247.42301598139312,
+        "w_cross": 0.0,
+        "w_shunt": 81.21700649807221,
+        "w_hop_small": 1.9242549225341485,
+        "w_max_hop": 3.0950252422233984,
+        "cost": 487.5996964469548
+      },
+      "new_cost": {
+        "hop_sum_mm": 38.48509845068297,
+        "max_hop_mm": 6.190050484446797,
+        "shunt_sum_mm": 57.15959071168598,
+        "crossings": 0.0,
+        "overlap_area_mm2": 0.0,
+        "w_hop": 384.8509845068297,
+        "w_max_hop": 12.380100968893593,
+        "w_shunt": 171.47877213505794,
+        "w_cross": 0.0,
+        "w_overlap": 0.0,
+        "cost": 568.7098576107812
+      },
+      "mean_hop_mm": 2.4053186531676856,
+      "old_cost_of": 487.5996964469548
+    },
+    "old_search_s33": {
+      "old_cost": {
+        "hop_len_mm": 392.37676117123834,
+        "order_pen_mm": 404.79316889913474,
+        "crossings": 19,
+        "shunt_mm": 364.11545889982483,
+        "max_hop_mm": 48.66533745604817,
+        "w_hop": 1569.5070446849534,
+        "w_order": 607.1897533487021,
+        "w_cross": 152.0,
+        "w_shunt": 436.9385506797898,
+        "w_hop_small": 19.61883805856192,
+        "w_max_hop": 24.332668728024085,
+        "cost": 2809.586855500031
+      },
+      "new_cost": {
+        "hop_sum_mm": 392.3767611712383,
+        "max_hop_mm": 48.66533745604817,
+        "shunt_sum_mm": 571.5537832528839,
+        "crossings": 19.0,
+        "overlap_area_mm2": 0.0,
+        "w_hop": 3923.767611712383,
+        "w_max_hop": 97.33067491209634,
+        "w_shunt": 1714.6613497586518,
+        "w_cross": 38.0,
+        "w_overlap": 0.0,
+        "cost": 5773.759636383131
+      },
+      "mean_hop_mm": 24.523547573202393,
+      "old_cost_of": 2809.586855500031
+    },
+    "old_gnn_search_s33": {
+      "old_cost": {
+        "hop_len_mm": 428.60268608431204,
+        "order_pen_mm": 448.59811281891933,
+        "crossings": 8,
+        "shunt_mm": 421.1833801080442,
+        "max_hop_mm": 65.26395560581955,
+        "w_hop": 1714.4107443372482,
+        "w_order": 672.897169228379,
+        "w_cross": 64.0,
+        "w_shunt": 505.42005612965306,
+        "w_hop_small": 21.430134304215603,
+        "w_max_hop": 32.63197780290977,
+        "cost": 3010.7900818024054
+      },
+      "new_cost": {
+        "hop_sum_mm": 428.6026860843121,
+        "max_hop_mm": 65.26395560581955,
+        "shunt_sum_mm": 722.9147735135284,
+        "crossings": 8.0,
+        "overlap_area_mm2": 0.0,
+        "w_hop": 4286.026860843121,
+        "w_max_hop": 130.5279112116391,
+        "w_shunt": 2168.7443205405852,
+        "w_cross": 16.0,
+        "w_overlap": 0.0,
+        "cost": 6601.299092595345
+      },
+      "mean_hop_mm": 26.787667880269506,
+      "old_cost_of": 3010.7900818024054
+    }
+  },
+  "original_better_old_cost": true,
+  "original_better_new_cost": true,
+  "incremental_cost": "not used; full recalculation on every accepted candidate",
+  "pass": true
+}

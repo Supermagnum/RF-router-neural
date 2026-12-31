@@ -1,0 +1,13 @@
+{
+  "step1": {"pass": true},
+  "step2": {"pass": true},
+  "step3": {"pass": true},
+  "step4": {"pass": true},
+  "step5": {"pass": true},
+  "sdr_ran": true,
+  "sdr_hop_not_worse": true,
+  "step6": {
+    "neighbour_centre_mae_mm": 49.431069036983956,
+    "gnn_held_out_mae_mm": 47.72181836087404
+  }
+}
