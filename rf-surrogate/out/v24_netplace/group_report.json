@@ -1,0 +1,212 @@
+{
+  "n_files": 360,
+  "n_designs": 246,
+  "n_groups": 203,
+  "n_meshsat_files": 112,
+  "linht_groups": [
+    "g0105",
+    "g0192"
+  ],
+  "largest_groups": [
+    {
+      "group_id": "g_meshsat",
+      "n_files": 112,
+      "n_designs": 26,
+      "design_ids": [
+        "d0009",
+        "d0100",
+        "d0127",
+        "d0136",
+        "d0155",
+        "d0162",
+        "d0177",
+        "d0182",
+        "d0183",
+        "d0186",
+        "d0192",
+        "d0195",
+        "d0196",
+        "d0200",
+        "d0208",
+        "d0209",
+        "d0215",
+        "d0216",
+        "d0220",
+        "d0221",
+        "d0225",
+        "d0228",
+        "d0232",
+        "d0244",
+        "d0245",
+        "d0246"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+        "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+        "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+        "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+        "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+        "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0193",
+      "n_files": 15,
+      "n_designs": 4,
+      "design_ids": [
+        "d0230",
+        "d0236",
+        "d0240",
+        "d0243"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE/PA300ONE.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S1/PA300ONE_S1.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S2/PA300ONE_S2.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S3/PA300ONE_S3.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S4/PA300ONE_S4.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S5/PA300ONE_S5.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0172",
+      "n_files": 6,
+      "n_designs": 4,
+      "design_ids": [
+        "d0193",
+        "d0198",
+        "d0199",
+        "d0201"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c1/hardware/PA300.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c2/hardware/PA300.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3/hardware/PA300.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3-dfm3/hardware/PA300.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-dfm4/hardware/PA300.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/01-Main/PA300FULL.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0013",
+      "n_files": 4,
+      "n_designs": 1,
+      "design_ids": [
+        "d0014"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf10.kicad_pcb",
+        "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf15.kicad_pcb",
+        "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf20.kicad_pcb",
+        "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf40.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0031",
+      "n_files": 3,
+      "n_designs": 3,
+      "design_ids": [
+        "d0033",
+        "d0036",
+        "d0037"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v1/pen-mixer.kicad_pcb",
+        "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/pen-mixer.kicad_pcb",
+        "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v2/pen-mixer.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0160",
+      "n_files": 3,
+      "n_designs": 3,
+      "design_ids": [
+        "d0172",
+        "d0185",
+        "d0188"
+      ],
+      "example_pcbs": [
+        "refs/new_sources/kv4p_ht/pcb/KiCAD/kv4p-ht/kv4p-ht.kicad_pcb",
+        "refs/new_sources/kv4p_ht/pcb/v2.0e/kv4p-ht/kv4p-ht.kicad_pcb",
+        "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/kv4p-ht/kv4p-ht-metal-case.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0164",
+      "n_files": 3,
+      "n_designs": 3,
+      "design_ids": [
+        "d0176",
+        "d0184",
+        "d0190"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-guard/hardware/PA300_Guard.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-Guard/PA300FULL_Guard.kicad_pcb",
+        "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-GuardMonitor/PA300FULL_GuardMonitor.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0008",
+      "n_files": 2,
+      "n_designs": 1,
+      "design_ids": [
+        "d0008"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb",
+        "refs/maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0014",
+      "n_files": 2,
+      "n_designs": 1,
+      "design_ids": [
+        "d0015"
+      ],
+      "example_pcbs": [
+        "out/v24_netplace/boards/maelh__radio-frequency-prototype-boards/RF_ProtoBoard_Extended/RF_ProtoBoard_Extended.kicad_pcb",
+        "refs/maelh__radio-frequency-prototype-boards/RF_ProtoBoard_Extended/RF_ProtoBoard_Extended.kicad_pcb"
+      ]
+    },
+    {
+      "group_id": "g0029",
+      "n_files": 2,
+      "n_designs": 2,
+      "design_ids": [
+        "d0030",
+        "d0031"
+      ],
+      "example_pcbs": [
+        "refs/new_sources/hackrf/hardware/LNA915/LNA915.kicad_pcb",
+        "refs/new_sources/lna1109/LNA1109.kicad_pcb"
+      ]
+    }
+  ],
+  "weights": {
+    "design_total_weight": 1.0,
+    "meshsat_file_share": 0.3111111111111111,
+    "meshsat_share_before": 0.10569105691056911,
+    "meshsat_share_after": 0.10000000000000057,
+    "meshsat_weight_before": 26.0,
+    "meshsat_weight_after": 24.4444444444446,
+    "total_weight_before_cap": 246.0,
+    "total_weight_after_cap": 244.4444444444446
+  },
+  "excluded_content_check": {
+    "targets": {
+      "SDR-repeater": "/home/haaken/RF-router-neural/rf-surrogate/target/sdr-repeater.kicad_pcb",
+      "OpenHT-hw": "/home/haaken/RF-router-neural/rf-surrogate/refs/new_sources/openht_hw/OpenHT-RF/OpenHT-RF.kicad_pcb"
+    },
+    "sha256": {
+      "SDR-repeater": "15371efbedc075ce49d1c15aaebf0bad16c561bc766984aae63103853505681d",
+      "OpenHT-hw": "b195744993bce9c8a1219bbd73b0176314f1962574a2056daff1f27029c79e53"
+    },
+    "hits": {
+      "SDR-repeater": [],
+      "OpenHT-hw": []
+    }
+  },
+  "n_graphs_missing": 0
+}

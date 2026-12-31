@@ -1,0 +1,7 @@
+{
+  "locks": [
+    "J1",
+    "J4"
+  ],
+  "reason": "no lock flags on LinHT-hw"
+}

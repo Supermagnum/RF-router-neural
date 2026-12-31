@@ -483,6 +483,7 @@ def main() -> None:
         report_path = OUT / "train_report_with_linht.json"
     else:
         report_path = model_dir / "train_report.json"
+    Path(report_path).parent.mkdir(parents=True, exist_ok=True)
     Path(report_path).write_text(json.dumps(meta, indent=2) + "\n")
     print(json.dumps({k: meta[k] for k in meta if k != "history"}, indent=2))
 

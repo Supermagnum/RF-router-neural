@@ -1,0 +1,107 @@
+{
+  "mode": "final_all",
+  "n_manifest_boards": 360,
+  "n_graphs": 339,
+  "n_train": 339,
+  "n_held": 0,
+  "n_groups": 191,
+  "n_designs": 232,
+  "held_groups": [],
+  "split_check": {
+    "ok": true,
+    "mode": "final_all",
+    "note": "final model trains on all remaining graphs; no validation split"
+  },
+  "excluded_linht_files": [],
+  "included_linht_files": [],
+  "linht_in_training": true,
+  "excluded_content_ids": [],
+  "rotation": {
+    "n_parts": 44005,
+    "n_near_45": 371,
+    "frac_45": 0.008430860129530735,
+    "use_45": false
+  },
+  "train_metrics": {
+    "loss": 98.86878280600928,
+    "pos_mae_mm": 64.5477204616206,
+    "rot_acc": 0.08355132778438366,
+    "n": 25230
+  },
+  "held_out_metrics": {},
+  "best_epoch": null,
+  "epochs_requested": 6,
+  "epochs_ran": 6,
+  "history": [
+    {
+      "epoch": 0,
+      "train": {
+        "loss": 98.98164414658419,
+        "pos_mae_mm": 75.26414363871264,
+        "rot_acc": 0.26905829596412556,
+        "n": 75374
+      }
+    },
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 95.65715212016542,
+        "pos_mae_mm": 73.6633393323523,
+        "rot_acc": 0.24537883959044368,
+        "n": 73250
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 94.90282785551695,
+        "pos_mae_mm": 67.49378806233344,
+        "rot_acc": 0.2385098447869248,
+        "n": 72932
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 90.31070170728488,
+        "pos_mae_mm": 68.48659976391693,
+        "rot_acc": 0.23757745191596888,
+        "n": 74401
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "loss": 88.6389176205551,
+        "pos_mae_mm": 71.095965540976,
+        "rot_acc": 0.24669057183683374,
+        "n": 74182
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "loss": 96.00952066330615,
+        "pos_mae_mm": 70.807901927202,
+        "rot_acc": 0.22980788145039668,
+        "n": 76255
+      }
+    }
+  ],
+  "framework": "numpy_message_passing",
+  "note": "PyTorch was not installed. The GNN uses NumPy message passing. Final model trained on all usable graphs from the 360-file manifest, including LinHT-hw and the LinHT side PCB.",
+  "manifest_path": "/home/haaken/RF-router-neural/rf-surrogate/out/v24_netplace/board_manifest.json",
+  "seconds": 560.4024913311005,
+  "n_distinct_boards": 360,
+  "model_path": "/home/haaken/RF-router-neural/rf-surrogate/models/v24_netplace/final_all/gnn_place.json",
+  "weights": {
+    "design_total_weight": 1.0,
+    "meshsat_file_share": 0.3111111111111111,
+    "meshsat_share_before": 0.10569105691056911,
+    "meshsat_share_after": 0.10000000000000057,
+    "meshsat_weight_before": 26.0,
+    "meshsat_weight_after": 24.4444444444446,
+    "total_weight_before_cap": 246.0,
+    "total_weight_after_cap": 244.4444444444446
+  }
+}
