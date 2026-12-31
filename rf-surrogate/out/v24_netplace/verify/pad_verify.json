@@ -1,0 +1,32 @@
+{
+  "source": "/home/haaken/RF-router-neural/rf-surrogate/refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+  "copy": "/home/haaken/RF-router-neural/rf-surrogate/out/v24_netplace/verify/linht-hw.roundtrip.kicad_pcb",
+  "parser_vs_kicad": {
+    "n_checked": 974,
+    "n_rotated_pads": 799,
+    "n_bottom_pads": 210,
+    "n_miss": 0,
+    "misses": [],
+    "pass": true
+  },
+  "roundtrip_copy_vs_kicad": {
+    "n_checked": 974,
+    "n_rotated_pads": 799,
+    "n_bottom_pads": 210,
+    "n_miss": 0,
+    "misses": [],
+    "pass": true
+  },
+  "outline_cutouts": 10,
+  "outline_area_mm2": 4248.120524314169,
+  "outline_source": "kicad_pcb_pcbnew",
+  "outline_bbox": [
+    100.022792,
+    54.0,
+    145.5,
+    150.0
+  ],
+  "u11_rot": -90.0,
+  "u11_side": "top",
+  "pass": true
+}

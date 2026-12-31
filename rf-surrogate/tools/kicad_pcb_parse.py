@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -339,4 +340,551 @@ def _zone_record(
         "outline": outline,
         "filled_polygons": filled,
         "n_outline_pts": len(outline),
+    }
+
+
+def rotate_local(lx: float, ly: float, rot_deg: float) -> tuple[float, float]:
+    """Rotate a footprint-local point into board space.
+
+    KiCad stores footprint orientation in degrees and uses a Y-down board
+    frame. The matching transform is clockwise in mathematical Y-up terms:
+    x' = x cos + y sin, y' = -x sin + y cos.
+    """
+    th = math.radians(float(rot_deg))
+    c = math.cos(th)
+    s = math.sin(th)
+    return lx * c + ly * s, -lx * s + ly * c
+
+
+def pad_world(
+    fx: float, fy: float, frot: float, px: float, py: float
+) -> tuple[float, float]:
+    rx, ry = rotate_local(px, py, frot)
+    return fx + rx, fy + ry
+
+
+def _layer_of(node: list[Any], default: str = "") -> str:
+    layer = _prop(node, "layer", default)
+    return str(layer) if layer is not None else default
+
+
+def _size_xy(node: list[Any]) -> tuple[float, float]:
+    size = None
+    for ch in node[1:]:
+        if isinstance(ch, list) and ch and ch[0] == "size" and len(ch) >= 3:
+            size = ch
+            break
+    if not size:
+        return 0.0, 0.0
+    try:
+        return float(size[1]), float(size[2])
+    except (TypeError, ValueError):
+        return 0.0, 0.0
+
+
+def _locked_of(node: list[Any]) -> bool:
+    for ch in node[1:]:
+        if ch == "locked":
+            return True
+        if isinstance(ch, list) and ch and ch[0] == "locked":
+            if len(ch) == 1:
+                return True
+            return str(ch[1]).lower() in ("yes", "true", "1")
+    return False
+
+
+def _pts_from_node(node: list[Any]) -> list[tuple[float, float]]:
+    pts: list[tuple[float, float]] = []
+    for item in node[1:]:
+        if isinstance(item, list) and item and item[0] == "xy" and len(item) >= 3:
+            try:
+                pts.append((float(item[1]), float(item[2])))
+            except (TypeError, ValueError):
+                continue
+        elif isinstance(item, list) and item and item[0] == "pts":
+            pts.extend(_pts_from_node(item))
+    return pts
+
+
+def _start_end_mid(node: list[Any]) -> tuple[tuple[float, float] | None, ...]:
+    start = end = mid = center = None
+    for ch in node[1:]:
+        if not (isinstance(ch, list) and ch):
+            continue
+        if ch[0] == "start" and len(ch) >= 3:
+            start = (float(ch[1]), float(ch[2]))
+        elif ch[0] == "end" and len(ch) >= 3:
+            end = (float(ch[1]), float(ch[2]))
+        elif ch[0] == "mid" and len(ch) >= 3:
+            mid = (float(ch[1]), float(ch[2]))
+        elif ch[0] == "center" and len(ch) >= 3:
+            center = (float(ch[1]), float(ch[2]))
+    return start, end, mid, center
+
+
+def _discretize_arc(
+    start: tuple[float, float],
+    mid: tuple[float, float] | None,
+    end: tuple[float, float],
+    center: tuple[float, float] | None = None,
+    n: int = 12,
+) -> list[tuple[float, float]]:
+    if center is None and mid is not None:
+        # Circumcenter of start/mid/end.
+        ax, ay = start
+        bx, by = mid
+        cx, cy = end
+        d = 2 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by))
+        if abs(d) < 1e-12:
+            return [start, end]
+        ux = (
+            (ax * ax + ay * ay) * (by - cy)
+            + (bx * bx + by * by) * (cy - ay)
+            + (cx * cx + cy * cy) * (ay - by)
+        ) / d
+        uy = (
+            (ax * ax + ay * ay) * (cx - bx)
+            + (bx * bx + by * by) * (ax - cx)
+            + (cx * cx + cy * cy) * (bx - ax)
+        ) / d
+        center = (ux, uy)
+    if center is None:
+        return [start, end]
+    cx, cy = center
+    a0 = math.atan2(start[1] - cy, start[0] - cx)
+    a1 = math.atan2(end[1] - cy, end[0] - cx)
+    if mid is not None:
+        am = math.atan2(mid[1] - cy, mid[0] - cx)
+        # Choose sweep that passes near mid.
+        def _norm(a: float) -> float:
+            while a <= -math.pi:
+                a += 2 * math.pi
+            while a > math.pi:
+                a -= 2 * math.pi
+            return a
+
+        sweep = _norm(a1 - a0)
+        mid_sweep = _norm(am - a0)
+        if sweep == 0:
+            sweep = 2 * math.pi
+        if sweep > 0 and not (0 <= mid_sweep <= sweep + 1e-9):
+            sweep -= 2 * math.pi
+        elif sweep < 0 and not (sweep - 1e-9 <= mid_sweep <= 0):
+            sweep += 2 * math.pi
+    else:
+        sweep = a1 - a0
+        while sweep <= -math.pi:
+            sweep += 2 * math.pi
+        while sweep > math.pi:
+            sweep -= 2 * math.pi
+    r = math.hypot(start[0] - cx, start[1] - cy)
+    pts = []
+    steps = max(n, 4)
+    for i in range(steps + 1):
+        a = a0 + sweep * (i / steps)
+        pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    return pts
+
+
+def _circle_pts(center: tuple[float, float], end: tuple[float, float], n: int = 24) -> list[tuple[float, float]]:
+    r = math.hypot(end[0] - center[0], end[1] - center[1])
+    pts = []
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        pts.append((center[0] + r * math.cos(a), center[1] + r * math.sin(a)))
+    pts.append(pts[0])
+    return pts
+
+
+def _rect_pts(start: tuple[float, float], end: tuple[float, float]) -> list[tuple[float, float]]:
+    x0, y0 = start
+    x1, y1 = end
+    return [(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)]
+
+
+def _edge_segments(tree: list[Any]) -> list[list[tuple[float, float]]]:
+    segs: list[list[tuple[float, float]]] = []
+    for node in tree[1:]:
+        if not (isinstance(node, list) and node):
+            continue
+        kind = node[0]
+        if kind not in ("gr_line", "gr_arc", "gr_rect", "gr_circle", "gr_poly", "gr_curve"):
+            continue
+        if "Edge.Cuts" not in _layer_of(node) and "Edge.Cuts" not in str(_prop(node, "layer", "")):
+            layers = []
+            for ch in node[1:]:
+                if isinstance(ch, list) and ch and ch[0] == "layer":
+                    layers.append(str(ch[1]) if len(ch) > 1 else "")
+                if isinstance(ch, list) and ch and ch[0] == "layers":
+                    layers.extend(str(x) for x in ch[1:])
+            if not any("Edge.Cuts" in lyr for lyr in layers):
+                continue
+        start, end, mid, center = _start_end_mid(node)
+        if kind == "gr_line" and start and end:
+            segs.append([start, end])
+        elif kind == "gr_arc" and start and end:
+            segs.append(_discretize_arc(start, mid, end, center))
+        elif kind == "gr_rect" and start and end:
+            segs.append(_rect_pts(start, end))
+        elif kind == "gr_circle" and center and end:
+            segs.append(_circle_pts(center, end))
+        elif kind in ("gr_poly", "gr_curve"):
+            pts = _pts_from_node(node)
+            if len(pts) >= 2:
+                if pts[0] != pts[-1]:
+                    pts = pts + [pts[0]]
+                segs.append(pts)
+    return segs
+
+
+def _snap_segs(segs: list[list[tuple[float, float]]], tol: float = 0.05) -> list[list[tuple[float, float]]]:
+    """Snap nearby Edge.Cuts endpoints so arcs and lines close into a polygon."""
+    pts: list[tuple[float, float]] = []
+    for seg in segs:
+        pts.extend(seg)
+    clusters: list[tuple[float, float]] = []
+    for x, y in pts:
+        found = None
+        for i, (cx, cy) in enumerate(clusters):
+            if (x - cx) ** 2 + (y - cy) ** 2 <= tol * tol:
+                found = i
+                break
+        if found is None:
+            clusters.append((x, y))
+    def _snap(p: tuple[float, float]) -> tuple[float, float]:
+        x, y = p
+        best = p
+        best_d = tol * tol
+        for cx, cy in clusters:
+            d = (x - cx) ** 2 + (y - cy) ** 2
+            if d <= best_d:
+                best = (cx, cy)
+                best_d = d
+        return best
+    out = []
+    for seg in segs:
+        snapped = [_snap(p) for p in seg]
+        cleaned = [snapped[0]]
+        for p in snapped[1:]:
+            if p != cleaned[-1]:
+                cleaned.append(p)
+        if len(cleaned) >= 2:
+            out.append(cleaned)
+    return out
+
+
+def outline_polygons_from_tree(tree: list[Any]) -> dict[str, Any]:
+    """Return the true board outline polygon, including cutouts, from Edge.Cuts."""
+    from shapely.geometry import LineString, Polygon
+    from shapely.ops import polygonize, unary_union
+
+    raw_segs = _edge_segments(tree)
+    circle_rings = []
+    path_segs = []
+    for seg in raw_segs:
+        if len(seg) >= 8 and seg[0] == seg[-1]:
+            # Closed rings from circles/rects/polys. Circles are usually holes.
+            xs = [p[0] for p in seg]
+            ys = [p[1] for p in seg]
+            w = max(xs) - min(xs)
+            h = max(ys) - min(ys)
+            if w < 12 and h < 12 and abs(w - h) < 0.4:
+                circle_rings.append(seg)
+                continue
+        path_segs.append(seg)
+    segs = _snap_segs(path_segs)
+    lines = [LineString(s) for s in segs if len(s) >= 2]
+    outline = []
+    holes = []
+    poly = None
+    if lines:
+        merged = unary_union(lines)
+        polys = list(polygonize(merged))
+        if not polys:
+            # Last resort: buffer the linework into a thin shell and take exterior.
+            try:
+                shell_buf = merged.buffer(0.02)
+                if shell_buf.geom_type == "Polygon":
+                    polys = [shell_buf]
+                elif shell_buf.geom_type == "MultiPolygon":
+                    polys = list(shell_buf.geoms)
+            except Exception:
+                polys = []
+        if polys:
+            polys.sort(key=lambda p: p.area, reverse=True)
+            shell = polys[0]
+            cutouts = []
+            for p in polys[1:]:
+                if shell.contains(p.centroid) and p.area < shell.area * 0.95:
+                    cutouts.append(p)
+            for ring in circle_rings:
+                hole = Polygon(ring)
+                if hole.is_valid and shell.contains(hole.centroid) and hole.area < shell.area * 0.5:
+                    cutouts.append(hole)
+            if cutouts:
+                interiors = []
+                for c in cutouts:
+                    if c.exterior is not None:
+                        interiors.append(list(c.exterior.coords))
+                poly = Polygon(shell.exterior.coords, interiors)
+                if not poly.is_valid:
+                    poly = poly.buffer(0)
+            else:
+                poly = shell
+            if poly.geom_type == "MultiPolygon":
+                poly = max(poly.geoms, key=lambda g: g.area)
+            outline = [[float(x), float(y)] for x, y in poly.exterior.coords]
+            holes = [[[float(x), float(y)] for x, y in ring.coords] for ring in poly.interiors]
+    bbox = None
+    if poly is not None and not poly.is_empty:
+        minx, miny, maxx, maxy = poly.bounds
+        bbox = [float(minx), float(miny), float(maxx), float(maxy)]
+    return {
+        "outline": outline,
+        "cutouts": holes,
+        "bbox": bbox,
+        "n_edge_segments": len(raw_segs),
+        "area_mm2": float(poly.area) if poly is not None else 0.0,
+        "wkt": poly.wkt if poly is not None else None,
+    }
+
+
+def _fp_draw_pts(node: list[Any], fx: float, fy: float, frot: float) -> list[tuple[float, float]]:
+    kind = node[0]
+    start, end, mid, center = _start_end_mid(node)
+    local: list[tuple[float, float]] = []
+    if kind in ("fp_line", "fp_rect") and start and end:
+        local = _rect_pts(start, end) if kind == "fp_rect" else [start, end]
+    elif kind == "fp_arc" and start and end:
+        local = _discretize_arc(start, mid, end, center)
+    elif kind == "fp_circle" and center and end:
+        local = _circle_pts(center, end)
+    elif kind in ("fp_poly", "fp_curve"):
+        local = _pts_from_node(node)
+    world = []
+    for lx, ly in local:
+        world.append(pad_world(fx, fy, frot, lx, ly))
+    return world
+
+
+def courtyard_from_footprint(
+    node: list[Any], fx: float, fy: float, frot: float, side: str
+) -> dict[str, Any]:
+    want = "B.CrtYd" if side == "bottom" else "F.CrtYd"
+    pts: list[tuple[float, float]] = []
+    rings: list[list[tuple[float, float]]] = []
+    for ch in node[1:]:
+        if not (isinstance(ch, list) and ch):
+            continue
+        if ch[0] not in ("fp_line", "fp_rect", "fp_poly", "fp_circle", "fp_arc", "fp_curve"):
+            continue
+        layer = _layer_of(ch)
+        if want not in layer and "CrtYd" not in layer:
+            continue
+        if side == "bottom" and "F.CrtYd" in layer:
+            continue
+        if side == "top" and "B.CrtYd" in layer:
+            continue
+        item_pts = _fp_draw_pts(ch, fx, fy, frot)
+        pts.extend(item_pts)
+        if item_pts:
+            rings.append(item_pts)
+    if len(pts) < 2:
+        return {"pts": [], "w_mm": 0.0, "h_mm": 0.0, "bbox": None, "from_fp": False}
+    try:
+        from shapely.geometry import LineString, Polygon
+        from shapely.ops import polygonize, unary_union
+
+        segs = []
+        for ring in rings:
+            if len(ring) >= 4 and ring[0] == ring[-1]:
+                poly = Polygon(ring)
+                if poly.is_valid and poly.area > 0:
+                    pts = list(poly.exterior.coords)
+                    break
+            for i in range(len(ring) - 1):
+                segs.append(LineString([ring[i], ring[i + 1]]))
+        else:
+            if segs:
+                polys = [p for p in polygonize(unary_union(segs)) if p.area > 0]
+                if polys:
+                    poly = max(polys, key=lambda p: p.area)
+                    pts = list(poly.exterior.coords)
+    except Exception:
+        pass
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    bbox = [min(xs), min(ys), max(xs), max(ys)]
+    return {
+        "pts": [[float(x), float(y)] for x, y in pts],
+        "w_mm": float(bbox[2] - bbox[0]),
+        "h_mm": float(bbox[3] - bbox[1]),
+        "bbox": bbox,
+        "from_fp": True,
+    }
+
+
+def outline_from_pcbnew(path: Path) -> dict[str, Any] | None:
+    try:
+        import pcbnew
+    except ImportError:
+        return None
+    board = pcbnew.LoadBoard(str(path))
+    poly = pcbnew.SHAPE_POLY_SET()
+    if not board.GetBoardPolygonOutlines(poly, False) or poly.OutlineCount() < 1:
+        return None
+    outline = []
+    chain = poly.COutline(0)
+    for i in range(chain.PointCount()):
+        pt = chain.CPoint(i)
+        outline.append([pt.x / 1e6, pt.y / 1e6])
+    if outline and outline[0] != outline[-1]:
+        outline.append(outline[0])
+    holes = []
+    for h in range(poly.HoleCount(0)):
+        ring = []
+        hole = poly.CHole(0, h)
+        for i in range(hole.PointCount()):
+            pt = hole.CPoint(i)
+            ring.append([pt.x / 1e6, pt.y / 1e6])
+        if ring and ring[0] != ring[-1]:
+            ring.append(ring[0])
+        holes.append(ring)
+    bbox = None
+    area = 0.0
+    try:
+        from shapely.geometry import Polygon
+
+        shp = Polygon(outline, holes)
+        area = float(shp.area)
+        minx, miny, maxx, maxy = shp.bounds
+        bbox = [float(minx), float(miny), float(maxx), float(maxy)]
+    except Exception:
+        xs = [p[0] for p in outline]
+        ys = [p[1] for p in outline]
+        if xs:
+            bbox = [min(xs), min(ys), max(xs), max(ys)]
+    return {
+        "outline": outline,
+        "cutouts": holes,
+        "bbox": bbox,
+        "n_edge_segments": None,
+        "area_mm2": area,
+        "wkt": None,
+        "source": "kicad_pcb_pcbnew",
+    }
+
+
+def load_place_board(path: Path) -> dict[str, Any]:
+    """Load a placement graph record straight from a .kicad_pcb file.
+
+    Pad coordinates use the KiCad rotation transform. Tracks and vias are
+    omitted so a placement model cannot leak copper geometry.
+    """
+    text = path.read_text(encoding="utf-8", errors="replace")
+    if "(footprint " not in text and "(module " in text:
+        text = text.replace("(module ", "(footprint ")
+    tree = parse_pcb_text(text)
+    nets: dict[int, str] = {}
+    name_to_id: dict[str, int] = {}
+    for n in _find_all(tree, "net"):
+        if len(n) >= 3:
+            try:
+                nid = int(n[1])
+                name = str(n[2])
+                nets[nid] = name
+                name_to_id[name] = nid
+            except (TypeError, ValueError):
+                pass
+
+    parts: list[dict[str, Any]] = []
+    for ch in tree[1:]:
+        if not (isinstance(ch, list) and ch and ch[0] in ("footprint", "module")):
+            continue
+        ref = ""
+        value = ""
+        for pr in _find_all(ch, "property"):
+            if len(pr) >= 3 and pr[1] == "Reference":
+                ref = str(pr[2])
+            if len(pr) >= 3 and pr[1] == "Value":
+                value = str(pr[2])
+        for ft in _find_all(ch, "fp_text"):
+            if len(ft) >= 3 and ft[1] == "reference":
+                ref = str(ft[2])
+            if len(ft) >= 3 and ft[1] == "value":
+                value = str(ft[2])
+        fx, fy, frot = _at(ch)
+        layer = str(_prop(ch, "layer", "F.Cu"))
+        side = "bottom" if str(layer).startswith("B") else "top"
+        pads = []
+        for pad in ch[1:]:
+            if not (isinstance(pad, list) and pad and pad[0] == "pad" and len(pad) >= 4):
+                continue
+            px, py, prot = _at(pad)
+            wx, wy = pad_world(fx, fy, frot, px, py)
+            nid = _net_id(pad, name_to_id=name_to_id, nets=nets)
+            net_name = nets.get(nid, "")
+            for pch in pad[1:]:
+                if isinstance(pch, list) and pch and pch[0] == "net":
+                    if len(pch) >= 3:
+                        net_name = str(pch[2])
+                    elif len(pch) == 2 and not str(pch[1]).isdigit():
+                        net_name = str(pch[1])
+            sx, sy = _size_xy(pad)
+            pads.append(
+                {
+                    "number": str(pad[1]),
+                    "type": str(pad[2]),
+                    "shape": str(pad[3]),
+                    "x_mm": wx,
+                    "y_mm": wy,
+                    "lx_mm": px,
+                    "ly_mm": py,
+                    "rot_deg": frot + prot,
+                    "net": nid,
+                    "net_name": net_name,
+                    "sx_mm": sx,
+                    "sy_mm": sy,
+                }
+            )
+        courtyard = courtyard_from_footprint(ch, fx, fy, frot, side)
+        parts.append(
+            {
+                "reference": ref,
+                "value": value,
+                "footprint": str(ch[1]) if len(ch) > 1 else "",
+                "layer": layer,
+                "side": side,
+                "locked": _locked_of(ch),
+                "x_mm": fx,
+                "y_mm": fy,
+                "rotation_deg": frot,
+                "pads": pads,
+                "courtyard": courtyard,
+                "n_pads": len(pads),
+            }
+        )
+
+    keepouts = []
+    for z in tree[1:]:
+        if not (isinstance(z, list) and z and z[0] == "zone"):
+            continue
+        rec = _zone_record(z, name_to_id=name_to_id, nets=nets)
+        if rec.get("keepout"):
+            keepouts.append(rec)
+
+    outline = outline_polygons_from_tree(tree)
+    # If Edge.Cuts polygonize fails to close, take the outline from the same
+    # .kicad_pcb through KiCad, which preserves cutouts.
+    if not outline.get("outline") or float(outline.get("area_mm2") or 0) < 20:
+        kicad_outline = outline_from_pcbnew(path)
+        if kicad_outline and float(kicad_outline.get("area_mm2") or 0) > float(outline.get("area_mm2") or 0):
+            outline = kicad_outline
+    return {
+        "path": str(path),
+        "parts": parts,
+        "nets": {str(k): v for k, v in nets.items()},
+        "outline": outline,
+        "keepouts": keepouts,
+        "n_parts": len(parts),
     }
