@@ -390,6 +390,57 @@ def _size_xy(node: list[Any]) -> tuple[float, float]:
         return 0.0, 0.0
 
 
+def _custom_copper_box(pad: list[Any], sx: float, sy: float) -> tuple[float, float, float, float]:
+    """Collision box for a pad. Custom pads use primitive copper, not the anchor size."""
+    if len(pad) < 4 or str(pad[3]) != "custom":
+        return 0.0, 0.0, sx, sy
+    xs: list[float] = []
+    ys: list[float] = []
+    prim = next((c for c in pad[1:] if isinstance(c, list) and c and c[0] == "primitives"), None)
+    if prim is None:
+        return 0.0, 0.0, max(sx, 0.01), max(sy, 0.01)
+    for item in prim[1:]:
+        if not (isinstance(item, list) and item):
+            continue
+        width = 0.0
+        for ch in item[1:]:
+            if isinstance(ch, list) and ch and ch[0] == "width" and len(ch) >= 2:
+                try:
+                    width = float(ch[1])
+                except (TypeError, ValueError):
+                    width = 0.0
+        half = 0.5 * width
+        kind = str(item[0])
+        if kind in ("gr_poly", "gr_line", "gr_curve"):
+            for ch in item[1:]:
+                if isinstance(ch, list) and ch and ch[0] == "pts":
+                    for pt in ch[1:]:
+                        if isinstance(pt, list) and pt and pt[0] == "xy" and len(pt) >= 3:
+                            xs.extend([float(pt[1]) - half, float(pt[1]) + half])
+                            ys.extend([float(pt[2]) - half, float(pt[2]) + half])
+        elif kind == "gr_rect":
+            start = next((c for c in item[1:] if isinstance(c, list) and c and c[0] == "start"), None)
+            end = next((c for c in item[1:] if isinstance(c, list) and c and c[0] == "end"), None)
+            if start and end:
+                xs.extend([float(start[1]) - half, float(start[1]) + half, float(end[1]) - half, float(end[1]) + half])
+                ys.extend([float(start[2]) - half, float(start[2]) + half, float(end[2]) - half, float(end[2]) + half])
+        elif kind == "gr_circle":
+            center = next((c for c in item[1:] if isinstance(c, list) and c and c[0] == "center"), None)
+            end = next((c for c in item[1:] if isinstance(c, list) and c and c[0] == "end"), None)
+            if center and end:
+                rad = math.hypot(float(end[1]) - float(center[1]), float(end[2]) - float(center[2])) + half
+                xs.extend([float(center[1]) - rad, float(center[1]) + rad])
+                ys.extend([float(center[2]) - rad, float(center[2]) + rad])
+    if not xs:
+        return 0.0, 0.0, max(sx, 0.01), max(sy, 0.01)
+    # Anchor copper is the stored size, centred on the pad origin.
+    xs.extend([-0.5 * sx, 0.5 * sx])
+    ys.extend([-0.5 * sy, 0.5 * sy])
+    xmin, xmax = min(xs), max(xs)
+    ymin, ymax = min(ys), max(ys)
+    return 0.5 * (xmin + xmax), 0.5 * (ymin + ymax), max(xmax - xmin, 0.01), max(ymax - ymin, 0.01)
+
+
 def _locked_of(node: list[Any]) -> bool:
     for ch in node[1:]:
         if ch == "locked":
@@ -958,6 +1009,12 @@ def load_place_board(path: Path) -> dict[str, Any]:
                     elif len(pch) == 2 and not str(pch[1]).isdigit():
                         net_name = str(pch[1])
             sx, sy = _size_xy(pad)
+            copper_dx, copper_dy, copper_sx, copper_sy = _custom_copper_box(pad, sx, sy)
+            pad_layers = []
+            for layer_node in pad[1:]:
+                if isinstance(layer_node, list) and layer_node and layer_node[0] == "layers":
+                    pad_layers.extend(str(x) for x in layer_node[1:])
+            copper = any(ly == "*.Cu" or ly.endswith(".Cu") for ly in pad_layers)
             pads.append(
                 {
                     "number": str(pad[1]),
@@ -972,6 +1029,12 @@ def load_place_board(path: Path) -> dict[str, Any]:
                     "net_name": net_name,
                     "sx_mm": sx,
                     "sy_mm": sy,
+                    "copper_dx_mm": copper_dx,
+                    "copper_dy_mm": copper_dy,
+                    "copper_sx_mm": copper_sx,
+                    "copper_sy_mm": copper_sy,
+                    "copper": copper,
+                    "layers": pad_layers,
                 }
             )
         courtyard = courtyard_from_footprint(ch, fx, fy, frot, side)

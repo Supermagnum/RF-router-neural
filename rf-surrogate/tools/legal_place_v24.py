@@ -12,6 +12,7 @@ from shapely.geometry import Point, Polygon, box
 from shapely.ops import unary_union
 from shapely.strtree import STRtree
 
+from board_graph_v24 import clearance_for_net
 from kicad_pcb_parse import rotate_local, unrotate_local
 
 
@@ -145,12 +146,285 @@ def world_pads(part: dict, x: float, y: float, rot: float) -> list[tuple[float, 
     return out
 
 
+def pad_half_extents(sx: float, sy: float, rot_deg: float) -> tuple[float, float]:
+    th = math.radians(float(rot_deg))
+    c = abs(math.cos(th))
+    s = abs(math.sin(th))
+    return 0.5 * (sx * c + sy * s), 0.5 * (sx * s + sy * c)
+
+
+def _pad_is_copper(pad: dict) -> bool:
+    if "copper" in pad:
+        return bool(pad.get("copper"))
+    return True
+
+
+def world_pad_oriented(part: dict, x: float, y: float, rot: float) -> list[tuple[float, float, float, float, float, str]]:
+    """Copper pads as (cx, cy, half_sx, half_sy, angle_deg, net)."""
+    orig_rot = float(part.get("rotation_deg") or 0.0)
+    out = []
+    for pad in part.get("pads") or []:
+        if not _pad_is_copper(pad):
+            continue
+        dx = float(pad.get("copper_dx_mm") or 0.0)
+        dy = float(pad.get("copper_dy_mm") or 0.0)
+        rx, ry = rotate_local(float(pad["lx_mm"]) + dx, float(pad["ly_mm"]) + dy, rot)
+        abs_now = float(pad.get("rot_deg") or 0.0) - orig_rot
+        pad_rot = abs_now + (float(rot) - orig_rot)
+        sx = float(pad.get("copper_sx_mm") or pad.get("sx_mm") or 0.4)
+        sy = float(pad.get("copper_sy_mm") or pad.get("sy_mm") or 0.4)
+        out.append(
+            (
+                x + rx,
+                y + ry,
+                0.5 * sx,
+                0.5 * sy,
+                pad_rot,
+                pad.get("net_name") or "",
+            )
+        )
+    return out
+
+
+def oriented_pad_gap_point(pad, vx: float, vy: float) -> float:
+    """Distance from a point to an oriented pad rectangle. Zero if inside."""
+    cx, cy, hx, hy, ang = pad[0], pad[1], pad[2], pad[3], pad[4]
+    lx, ly = unrotate_local(vx - cx, vy - cy, ang)
+    qx = abs(lx) - hx
+    qy = abs(ly) - hy
+    if qx <= 0.0 and qy <= 0.0:
+        return 0.0
+    if qx < 0.0:
+        return qy
+    if qy < 0.0:
+        return qx
+    return math.hypot(qx, qy)
+
+
+def pad_copper_layers(pad: dict, side: str | None = None) -> set[str]:
+    layers = [str(x) for x in (pad.get("layers") or [])]
+    out = set()
+    for ly in layers:
+        if ly == "*.Cu":
+            out.update(("F.Cu", "B.Cu"))
+        elif ly.endswith(".Cu"):
+            out.add(ly)
+    if not out:
+        out.add("B.Cu" if side == "bottom" else "F.Cu")
+    return out
+
+
+def _point_seg_dist(px: float, py: float, x1: float, y1: float, x2: float, y2: float) -> float:
+    dx = x2 - x1
+    dy = y2 - y1
+    l2 = dx * dx + dy * dy
+    if l2 < 1e-18:
+        return math.hypot(px - x1, py - y1)
+    t = ((px - x1) * dx + (py - y1) * dy) / l2
+    if t < 0.0:
+        t = 0.0
+    elif t > 1.0:
+        t = 1.0
+    return math.hypot(px - (x1 + t * dx), py - (y1 + t * dy))
+
+
+def _orient_xy(ax, ay, bx, by, cx, cy) -> float:
+    return (bx - ax) * (cy - ay) - (by - ay) * (cx - ax)
+
+
+def _segments_intersect(a1, a2, b1, b2) -> bool:
+    o1 = _orient_xy(a1[0], a1[1], a2[0], a2[1], b1[0], b1[1])
+    o2 = _orient_xy(a1[0], a1[1], a2[0], a2[1], b2[0], b2[1])
+    o3 = _orient_xy(b1[0], b1[1], b2[0], b2[1], a1[0], a1[1])
+    o4 = _orient_xy(b1[0], b1[1], b2[0], b2[1], a2[0], a2[1])
+    return (o1 * o2 < 0.0) and (o3 * o4 < 0.0)
+
+
+def oriented_rect_segment_gap(pad, x1: float, y1: float, x2: float, y2: float) -> float:
+    """Distance from an oriented pad rectangle to a track centre-line. Zero if they touch."""
+    cx, cy, hx, hy, ang = pad[0], pad[1], pad[2], pad[3], pad[4]
+    if oriented_pad_gap_point(pad, x1, y1) <= 0.0 or oriented_pad_gap_point(pad, x2, y2) <= 0.0:
+        return 0.0
+    corners = []
+    for lx, ly in ((-hx, -hy), (hx, -hy), (hx, hy), (-hx, hy)):
+        rx, ry = rotate_local(lx, ly, ang)
+        corners.append((cx + rx, cy + ry))
+    seg_a = (x1, y1)
+    seg_b = (x2, y2)
+    for i in range(4):
+        if _segments_intersect(corners[i], corners[(i + 1) % 4], seg_a, seg_b):
+            return 0.0
+    best = min(oriented_pad_gap_point(pad, x1, y1), oriented_pad_gap_point(pad, x2, y2))
+    for px, py in corners:
+        d = _point_seg_dist(px, py, x1, y1, x2, y2)
+        if d < best:
+            best = d
+    return best
+
+
+def pads_hit_tracks(pads, pad_layers, tracks, clearance_of) -> bool:
+    """True if a foreign-net track overlaps a pad or violates clearance."""
+    if not pads or not tracks:
+        return False
+    for pad, layers in zip(pads, pad_layers):
+        net = pad[5]
+        hx = pad[2]
+        hy = pad[3]
+        reach_pad = math.hypot(hx, hy)
+        for tr in tracks:
+            if tr["net"] == net:
+                continue
+            layer = tr.get("layer") or "F.Cu"
+            if layer not in layers and "*.Cu" not in layers:
+                continue
+            half = 0.5 * float(tr.get("width") or 0.2)
+            need = max(float(clearance_of(net)), float(clearance_of(tr.get("net") or "")))
+            # AABB reject before the oriented test.
+            minx = min(tr["x1"], tr["x2"]) - half - need
+            maxx = max(tr["x1"], tr["x2"]) + half + need
+            miny = min(tr["y1"], tr["y2"]) - half - need
+            maxy = max(tr["y1"], tr["y2"]) + half + need
+            if pad[0] + reach_pad < minx or pad[0] - reach_pad > maxx or pad[1] + reach_pad < miny or pad[1] - reach_pad > maxy:
+                continue
+            gap = oriented_rect_segment_gap(pad, tr["x1"], tr["y1"], tr["x2"], tr["y2"])
+            if gap < half + need - 1e-6:
+                return True
+    return False
+
+
+def oriented_pads_overlap(a, b) -> bool:
+    """Separating-axis overlap of two oriented rectangles. Touching is not overlap."""
+    def corners(pad):
+        cx, cy, hx, hy, ang = pad[0], pad[1], pad[2], pad[3], pad[4]
+        pts = []
+        for lx, ly in ((-hx, -hy), (hx, -hy), (hx, hy), (-hx, hy)):
+            rx, ry = rotate_local(lx, ly, ang)
+            pts.append((cx + rx, cy + ry))
+        return pts
+
+    ca = corners(a)
+    cb = corners(b)
+    for poly in (ca, cb):
+        for i in range(4):
+            x1, y1 = poly[i]
+            x2, y2 = poly[(i + 1) % 4]
+            ax = -(y2 - y1)
+            ay = x2 - x1
+            amin = min(ax * px + ay * py for px, py in ca)
+            amax = max(ax * px + ay * py for px, py in ca)
+            bmin = min(ax * px + ay * py for px, py in cb)
+            bmax = max(ax * px + ay * py for px, py in cb)
+            if amax <= bmin or bmax <= amin:
+                return False
+    return True
+
+
+def world_pad_boxes(part: dict, x: float, y: float, rot: float) -> list[tuple[float, float, float, float, str]]:
+    """Axis-aligned copper pad boxes as (left, top, right, bottom, net)."""
+    boxes = []
+    for pad in world_pad_oriented(part, x, y, rot):
+        hx, hy = pad_half_extents(2.0 * pad[2], 2.0 * pad[3], pad[4])
+        boxes.append((pad[0] - hx, pad[1] - hy, pad[0] + hx, pad[1] + hy, pad[5]))
+    return boxes
+
+
+def pad_box_via_gap(box, vx: float, vy: float) -> float:
+    """Distance from a via centre to an axis-aligned pad box. Zero if inside."""
+    left, top, right, bottom = box[0], box[1], box[2], box[3]
+    dx = 0.0 if left <= vx <= right else (left - vx if vx < left else vx - right)
+    dy = 0.0 if top <= vy <= bottom else (top - vy if vy < top else vy - bottom)
+    if dx == 0.0:
+        return dy
+    if dy == 0.0:
+        return dx
+    return math.hypot(dx, dy)
+
+
+def pad_boxes_hit_vias(boxes, vias, clearance_of, hole_clearance: float, courtyard=None, courtyard_bounds=None) -> bool:
+    """True if a foreign-net via copper or hole is closer than the board clearance."""
+    if not boxes or not vias:
+        return False
+    for via in vias:
+        vx = via["x"]
+        vy = via["y"]
+        vnet = via["net"]
+        radius = 0.5 * float(via["size"])
+        drill_r = 0.5 * float(via["drill"])
+        inside = False
+        checked = False
+        for box in boxes:
+            net = box[5] if len(box) >= 6 else box[4]
+            if net == vnet:
+                continue
+            gap = oriented_pad_gap_point(box, vx, vy) if len(box) >= 6 else pad_box_via_gap(box, vx, vy)
+            need = float(clearance_of(net))
+            if need > 0.20 and courtyard is not None:
+                if not checked:
+                    checked = True
+                    if courtyard_bounds is None or (
+                        courtyard_bounds[0] <= vx <= courtyard_bounds[2]
+                        and courtyard_bounds[1] <= vy <= courtyard_bounds[3]
+                    ):
+                        inside = bool(courtyard.contains(Point(vx, vy)))
+                if inside:
+                    need = 0.20
+            if gap < radius + need - 1e-6 or gap < drill_r + hole_clearance - 1e-6:
+                return True
+    return False
+
+
+def pad_boxes_short(a_boxes, b_boxes) -> bool:
+    for a in a_boxes:
+        for b in b_boxes:
+            if a[4] == b[4]:
+                continue
+            if a[2] <= b[0] or a[0] >= b[2] or a[3] <= b[1] or a[1] >= b[3]:
+                continue
+            return True
+    return False
+
+
+def oriented_pads_short(a_pads, b_pads) -> bool:
+    for a in a_pads:
+        for b in b_pads:
+            if a[5] == b[5]:
+                continue
+            ahx, ahy = pad_half_extents(2.0 * a[2], 2.0 * a[3], a[4])
+            bhx, bhy = pad_half_extents(2.0 * b[2], 2.0 * b[3], b[4])
+            if a[0] + ahx <= b[0] - bhx or a[0] - ahx >= b[0] + bhx or a[1] + ahy <= b[1] - bhy or a[1] - ahy >= b[1] + bhy:
+                continue
+            if oriented_pads_overlap(a, b):
+                return True
+    return False
+
+
 class PlaceState:
     def __init__(self, graph: dict, movable: list[str], locked: list[str]):
         self.graph = graph
         self.parts = {p["reference"]: p for p in graph["parts"]}
         self.movable = list(movable)
         self.locked = set(locked)
+        self.vias = list(graph.get("vias") or [])
+        self.tracks = list(graph.get("tracks") or [])
+        self.net_clearance = dict(graph.get("net_clearance_mm") or {"*": 0.1})
+        self.hole_clearance = float(graph.get("hole_clearance_mm") or 0.2)
+        self._via_cell = 2.0
+        self._via_grid: dict[tuple[int, int], list[int]] = {}
+        for i, via in enumerate(self.vias):
+            ix = int(via["x"] // self._via_cell)
+            iy = int(via["y"] // self._via_cell)
+            self._via_grid.setdefault((ix, iy), []).append(i)
+        self._track_cell = 4.0
+        self._track_grid: dict[tuple[int, int], list[int]] = {}
+        for i, tr in enumerate(self.tracks):
+            half = 0.5 * float(tr.get("width") or 0.2) + 1.2
+            x0 = int(math.floor((min(tr["x1"], tr["x2"]) - half) / self._track_cell))
+            x1 = int(math.floor((max(tr["x1"], tr["x2"]) + half) / self._track_cell))
+            y0 = int(math.floor((min(tr["y1"], tr["y2"]) - half) / self._track_cell))
+            y1 = int(math.floor((max(tr["y1"], tr["y2"]) + half) / self._track_cell))
+            for ix in range(x0, x1 + 1):
+                for iy in range(y0, y1 + 1):
+                    self._track_grid.setdefault((ix, iy), []).append(i)
         self.outline = outline_shape(graph)
         self.local = {ref: local_courtyard(self.parts[ref]) for ref in self.parts}
         self.pose = {
@@ -171,6 +445,13 @@ class PlaceState:
             poly = _poly_from_pts(pts)
             if poly is not None:
                 self.keepouts.append(poly)
+        # Outline buffer used below grows into cutout holes, so cutouts are
+        # tested as their own polygons. The pass checker uses the same rule.
+        self.cutouts = []
+        for hole in (graph.get("outline") or {}).get("cutouts") or []:
+            poly = _poly_from_pts(hole)
+            if poly is not None:
+                self.cutouts.append(poly)
         self.has_fp_courtyard = {
             ref: bool((p.get("courtyard") or {}).get("from_fp"))
             or bool((p.get("courtyard") or {}).get("pts"))
@@ -180,6 +461,8 @@ class PlaceState:
         # Movable parts start inactive so their original poses are unused.
         self.active = set(self.parts) - set(self.movable)
         self._cy_cache: dict[str, tuple[tuple[float, float, float], object]] = {}
+        self._pad_box_cache: dict[str, tuple[tuple[float, float, float], list]] = {}
+        self._pad_oriented_cache: dict[str, tuple[tuple[float, float, float], list]] = {}
         self._outline_pad = self.outline.buffer(0.05)
 
     def copy_pose(self) -> dict:
@@ -188,6 +471,8 @@ class PlaceState:
     def set_pose(self, ref: str, x: float, y: float, rot: float) -> None:
         self.pose[ref] = (x, y, rot)
         self._cy_cache.pop(ref, None)
+        self._pad_box_cache.pop(ref, None)
+        self._pad_oriented_cache.pop(ref, None)
 
     def courtyard_of(self, ref: str):
         pose = self.pose[ref]
@@ -197,6 +482,44 @@ class PlaceState:
         cy = world_courtyard(self.local[ref], pose[0], pose[1], pose[2])
         self._cy_cache[ref] = (pose, cy)
         return cy
+
+    def pad_boxes_of(self, ref: str):
+        pose = self.pose[ref]
+        cached = self._pad_box_cache.get(ref)
+        if cached is not None and cached[0] == pose:
+            return cached[1]
+        boxes = world_pad_boxes(self.parts[ref], pose[0], pose[1], pose[2])
+        self._pad_box_cache[ref] = (pose, boxes)
+        return boxes
+
+    def pad_oriented_of(self, ref: str):
+        pose = self.pose[ref]
+        cached = self._pad_oriented_cache.get(ref)
+        if cached is not None and cached[0] == pose:
+            return cached[1]
+        pads = world_pad_oriented(self.parts[ref], pose[0], pose[1], pose[2])
+        self._pad_oriented_cache[ref] = (pose, pads)
+        return pads
+
+    def pads_short_other(self, ref: str, ignore: set[str] | None = None) -> bool:
+        ignore = ignore or set()
+        pads = self.pad_oriented_of(ref)
+        if not pads:
+            return False
+        boxes = self.pad_boxes_of(ref)
+        side = self.parts[ref].get("side")
+        for other, op in self.parts.items():
+            if other == ref or other in ignore:
+                continue
+            if other not in self.active and other in self.movable:
+                continue
+            if op.get("side") != side:
+                continue
+            if not pad_boxes_short(boxes, self.pad_boxes_of(other)):
+                continue
+            if oriented_pads_short(pads, self.pad_oriented_of(other)):
+                return True
+        return False
 
     def legal_ref(self, ref: str, ignore: set[str] | None = None) -> bool:
         ignore = ignore or set()
@@ -218,6 +541,11 @@ class PlaceState:
         for hole in self.keepouts:
             if cy.intersects(hole):
                 return False
+        for hole in self.cutouts:
+            if cy.intersects(hole):
+                inter = cy.intersection(hole)
+                if (not inter.is_empty) and inter.area > 1e-8:
+                    return False
         side = part.get("side")
         cb = cy.bounds
         for other, op in self.parts.items():
@@ -229,16 +557,81 @@ class PlaceState:
                 continue
             oc = self.courtyard_of(other)
             ob = oc.bounds
-            if cb[2] < ob[0] or cb[0] > ob[2] or cb[3] < ob[1] or cb[1] > ob[3]:
+            if cb[2] + 1e-6 < ob[0] or cb[0] - 1e-6 > ob[2] or cb[3] + 1e-6 < ob[1] or cb[1] - 1e-6 > ob[3]:
                 continue
             if not self.has_fp_courtyard.get(ref) or not self.has_fp_courtyard.get(other):
                 continue
-            # KiCad courtyard DRC flags any positive-area intersection.
-            if cy.intersects(oc):
-                inter = cy.intersection(oc)
-                if (not inter.is_empty) and inter.area > 1e-8:
-                    return False
+            # KiCad courtyard DRC flags overlaps and courtyards that only touch.
+            if cy.distance(oc) <= 1e-6:
+                return False
+        if self.pads_short_other(ref, ignore):
+            return False
+        if self.pads_hit_vias(ref):
+            return False
+        if self.pads_hit_tracks(ref):
+            return False
         return True
+
+    def pads_hit_tracks(self, ref: str) -> bool:
+        if not self.tracks:
+            return False
+        part = self.parts[ref]
+        x, y, rot = self.pose[ref]
+        pads = world_pad_oriented(part, x, y, rot)
+        if not pads:
+            return False
+        copper_pads = [p for p in (part.get("pads") or []) if _pad_is_copper(p)]
+        layers = [pad_copper_layers(p, part.get("side")) for p in copper_pads]
+        boxes = self.pad_boxes_of(ref)
+        if not boxes:
+            return False
+        minx = min(b[0] for b in boxes) - 1.5
+        miny = min(b[1] for b in boxes) - 1.5
+        maxx = max(b[2] for b in boxes) + 1.5
+        maxy = max(b[3] for b in boxes) + 1.5
+        near_ids = set()
+        x0 = int(math.floor(minx / self._track_cell))
+        x1 = int(math.floor(maxx / self._track_cell))
+        y0 = int(math.floor(miny / self._track_cell))
+        y1 = int(math.floor(maxy / self._track_cell))
+        for ix in range(x0, x1 + 1):
+            for iy in range(y0, y1 + 1):
+                near_ids.update(self._track_grid.get((ix, iy)) or [])
+        if not near_ids:
+            return False
+        near = [self.tracks[i] for i in near_ids]
+        return pads_hit_tracks(pads, layers, near, lambda net: clearance_for_net(self.net_clearance, net))
+
+    def pads_hit_vias(self, ref: str) -> bool:
+        pads = self.pad_oriented_of(ref)
+        boxes = self.pad_boxes_of(ref)
+        if not pads or not self.vias:
+            return False
+        minx = min(b[0] for b in boxes) - 1.5
+        miny = min(b[1] for b in boxes) - 1.5
+        maxx = max(b[2] for b in boxes) + 1.5
+        maxy = max(b[3] for b in boxes) + 1.5
+        near = []
+        x0 = int(minx // self._via_cell)
+        x1 = int(maxx // self._via_cell)
+        y0 = int(miny // self._via_cell)
+        y1 = int(maxy // self._via_cell)
+        for ix in range(x0, x1 + 1):
+            for iy in range(y0, y1 + 1):
+                for vi in self._via_grid.get((ix, iy)) or []:
+                    near.append(self.vias[vi])
+        if not near:
+            return False
+        cy = self.courtyard_of(ref)
+        cb = cy.bounds if cy is not None else None
+        return pad_boxes_hit_vias(
+            pads,
+            near,
+            lambda net: clearance_for_net(self.net_clearance, net),
+            self.hole_clearance,
+            cy,
+            cb,
+        )
 
     def all_movable_legal(self) -> bool:
         return all(self.legal_ref(ref) for ref in self.movable)
@@ -281,10 +674,10 @@ class PlaceState:
                 if self.parts[a].get("side") != self.parts[b].get("side"):
                     continue
                 cb = self.courtyard_of(b)
-                if ca.intersects(cb):
+                if ca.distance(cb) <= 1e-6:
                     inter = ca.intersection(cb)
-                    if (not inter.is_empty) and inter.area > 1e-8:
-                        out.append((a, b, float(inter.area)))
+                    area = 0.0 if inter.is_empty else float(inter.area)
+                    out.append((a, b, area))
         return out
 
 
@@ -406,29 +799,61 @@ def _cross(a, b, c, d) -> bool:
     return (o1 * o2 < 0) and (o3 * o4 < 0)
 
 
-def random_legal_start(state: PlaceState, rng: random.Random, tries: int = 400) -> bool:
+def _legal_grid_poses(state, ref: str, rng: random.Random, step: float) -> list[tuple[float, float, float]]:
     bbox = state.outline.bounds
-    rots = [0.0, 90.0, 180.0, 270.0]
-    # Place larger parts first.
+    cells = []
+    x = bbox[0] + 1.0
+    while x <= bbox[2] - 1.0:
+        y = bbox[1] + 1.0
+        while y <= bbox[3] - 1.0:
+            for rot in (0.0, 90.0, 180.0, 270.0):
+                state.set_pose(ref, x, y, rot)
+                if state.legal_ref(ref):
+                    cells.append((x, y, rot))
+            y += step
+        x += step
+    rng.shuffle(cells)
+    return cells
+
+
+def random_legal_start(state: PlaceState, rng: random.Random, tries: int = 4000) -> bool:
+    """Place every movable part on a legal pose that is not the chain-built layout.
+
+    Large parts on a routed board have few legal pockets, so placement backtracks
+    when a later part has no remaining legal pose.
+    """
+    del tries
     order = sorted(
         state.movable,
-        key=lambda r: -(state.local[r].area if state.local[r] is not None else 0),
+        key=lambda r: -(state.local[r].area if state.local[r] is not None else 0.0),
     )
-    for ref in order:
-        placed = False
-        for _ in range(tries):
-            x = rng.uniform(bbox[0] + 1.0, bbox[2] - 1.0)
-            y = rng.uniform(bbox[1] + 1.0, bbox[3] - 1.0)
-            rot = rng.choice(rots)
+    state.active = set(state.parts) - set(state.movable)
+    chosen: dict[str, tuple[float, float, float]] = {}
+
+    def place(index: int) -> bool:
+        if index >= len(order):
+            return True
+        ref = order[index]
+        state.active.discard(ref)
+        step = 1.0 if (state.local[ref] is not None and state.local[ref].area >= 8.0) else 2.0
+        poses = _legal_grid_poses(state, ref, rng, step)
+        if not poses and step > 0.5:
+            poses = _legal_grid_poses(state, ref, rng, 0.5)
+        for x, y, rot in poses:
             state.set_pose(ref, x, y, rot)
-            if state.legal_ref(ref):
-                state.active.add(ref)
-                placed = True
-                break
-        if not placed:
-            return False
+            if not state.legal_ref(ref):
+                continue
+            state.active.add(ref)
+            chosen[ref] = (x, y, rot)
+            if place(index + 1):
+                return True
+            state.active.discard(ref)
+        chosen.pop(ref, None)
+        return False
+
+    ok = place(0)
     state.active.update(state.movable)
-    return True
+    return bool(ok and all(state.legal_ref(ref) for ref in state.movable))
 
 
 def anneal(

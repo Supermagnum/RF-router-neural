@@ -361,6 +361,8 @@ def chain_built_start(
             nearest_legal_pose(state, ref, None, (cx, cy), rng, allow_overlap=True)
             state.active.add(ref)
             failed.append(ref)
+    if hasattr(state, "refresh_illegal"):
+        state.refresh_illegal()
     return {"placed": placed, "failed": failed, "legal": state.all_movable_legal()}
 
 

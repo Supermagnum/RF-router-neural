@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from board_components import kind_of
-from kicad_pcb_parse import load_place_board
+from kicad_pcb_parse import _find_all, _net_id, _prop, load_place_board, parse_pcb_text
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -97,6 +97,192 @@ def is_rf_connector(part: dict) -> bool:
 
 def _pad_key(ref: str, pad: dict) -> str:
     return f"{ref}.{pad.get('number')}"
+
+
+def load_board_vias(pcb: Path) -> list[dict[str, Any]]:
+    """Copper vias used only for placement collision, not as a routing input."""
+    text = Path(pcb).read_text(encoding="utf-8", errors="replace")
+    if "(footprint " not in text and "(module " in text:
+        text = text.replace("(module ", "(footprint ")
+    tree = parse_pcb_text(text)
+    nets: dict[int, str] = {}
+    name_to_id: dict[str, int] = {}
+    for n in _find_all(tree, "net"):
+        if len(n) >= 3:
+            try:
+                nid = int(n[1])
+                name = str(n[2])
+                nets[nid] = name
+                name_to_id[name] = nid
+            except (TypeError, ValueError):
+                pass
+    vias = []
+    for v in _find_all(tree, "via"):
+        at = next((c for c in v[1:] if isinstance(c, list) and c and c[0] == "at"), None)
+        if not at:
+            continue
+        nid = _net_id(v, name_to_id=name_to_id, nets=nets)
+        size_raw = _prop(v, "size", 0)
+        drill_raw = _prop(v, "drill", 0)
+        vias.append(
+            {
+                "x": float(at[1]),
+                "y": float(at[2]),
+                "size": float(size_raw if size_raw is not None else 0.6),
+                "drill": float(drill_raw if drill_raw is not None else 0.3),
+                "net": nets.get(nid, ""),
+            }
+        )
+    return vias
+
+
+def _arc_points(x1: float, y1: float, xm: float, ym: float, x2: float, y2: float, n: int = 6) -> list[tuple[float, float]]:
+    """Sample a circular arc given start, mid and end. Falls back to the chord."""
+    d = 2.0 * (x1 * (ym - y2) + xm * (y2 - y1) + x2 * (y1 - ym))
+    if abs(d) < 1e-12:
+        return [(x1, y1), (x2, y2)]
+    ux = ((x1 * x1 + y1 * y1) * (ym - y2) + (xm * xm + ym * ym) * (y2 - y1) + (x2 * x2 + y2 * y2) * (y1 - ym)) / d
+    uy = ((x1 * x1 + y1 * y1) * (x2 - xm) + (xm * xm + ym * ym) * (x1 - x2) + (x2 * x2 + y2 * y2) * (xm - x1)) / d
+    a0 = math.atan2(y1 - uy, x1 - ux)
+    am = math.atan2(ym - uy, xm - ux)
+    a1 = math.atan2(y2 - uy, x2 - ux)
+    # Walk from start to end through the mid angle.
+    def _norm(a: float) -> float:
+        while a <= -math.pi:
+            a += 2.0 * math.pi
+        while a > math.pi:
+            a -= 2.0 * math.pi
+        return a
+
+    sweep_mid = _norm(am - a0)
+    sweep_end = _norm(a1 - a0)
+    if sweep_mid * sweep_end < 0.0 or abs(sweep_mid) > abs(sweep_end):
+        if sweep_end > 0.0:
+            sweep_end -= 2.0 * math.pi
+        else:
+            sweep_end += 2.0 * math.pi
+    pts = []
+    for i in range(n + 1):
+        a = a0 + sweep_end * (i / n)
+        r = math.hypot(x1 - ux, y1 - uy)
+        pts.append((ux + r * math.cos(a), uy + r * math.sin(a)))
+    return pts
+
+
+def load_board_tracks(pcb: Path) -> list[dict[str, Any]]:
+    """Existing copper segments and arcs, used only for placement collision."""
+    text = Path(pcb).read_text(encoding="utf-8", errors="replace")
+    if "(footprint " not in text and "(module " in text:
+        text = text.replace("(module ", "(footprint ")
+    tree = parse_pcb_text(text)
+    nets: dict[int, str] = {}
+    name_to_id: dict[str, int] = {}
+    for n in _find_all(tree, "net"):
+        if len(n) >= 3:
+            try:
+                nid = int(n[1])
+                name = str(n[2])
+                nets[nid] = name
+                name_to_id[name] = nid
+            except (TypeError, ValueError):
+                pass
+    tracks = []
+
+    def _add(x1, y1, x2, y2, width, layer, net):
+        tracks.append(
+            {
+                "x1": float(x1),
+                "y1": float(y1),
+                "x2": float(x2),
+                "y2": float(y2),
+                "width": float(width or 0.2),
+                "layer": str(layer or "F.Cu"),
+                "net": net,
+            }
+        )
+
+    for s in _find_all(tree, "segment"):
+        st = next((c for c in s[1:] if isinstance(c, list) and c and c[0] == "start"), None)
+        en = next((c for c in s[1:] if isinstance(c, list) and c and c[0] == "end"), None)
+        if not st or not en:
+            continue
+        nid = _net_id(s, name_to_id=name_to_id, nets=nets)
+        layer = str(_prop(s, "layer", "") or "F.Cu")
+        width = float(_prop(s, "width", 0) or 0.2)
+        _add(st[1], st[2], en[1], en[2], width, layer, nets.get(nid, ""))
+    for a in _find_all(tree, "arc"):
+        st = next((c for c in a[1:] if isinstance(c, list) and c and c[0] == "start"), None)
+        md = next((c for c in a[1:] if isinstance(c, list) and c and c[0] == "mid"), None)
+        en = next((c for c in a[1:] if isinstance(c, list) and c and c[0] == "end"), None)
+        if not st or not md or not en:
+            continue
+        nid = _net_id(a, name_to_id=name_to_id, nets=nets)
+        layer = str(_prop(a, "layer", "") or "F.Cu")
+        width = float(_prop(a, "width", 0) or 0.2)
+        pts = _arc_points(float(st[1]), float(st[2]), float(md[1]), float(md[2]), float(en[1]), float(en[2]))
+        for i in range(len(pts) - 1):
+            _add(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1], width, layer, nets.get(nid, ""))
+    return tracks
+
+
+def load_net_clearances(pcb: Path) -> dict[str, float]:
+    """Net name to class clearance from the sibling project file."""
+    pro = Path(pcb).with_suffix(".kicad_pro")
+    out: dict[str, float] = {"*": 0.1}
+    if not pro.exists():
+        return out
+    try:
+        data = json.loads(pro.read_text(encoding="utf-8"))
+    except Exception:
+        return out
+    classes = ((data.get("net_settings") or {}).get("classes") or [])
+    by_class = {"Default": 0.1}
+    for rec in classes:
+        by_class[str(rec.get("name") or "Default")] = float(rec.get("clearance") or 0.1)
+    out["*"] = float(by_class.get("Default", 0.1))
+    assigned = (data.get("net_settings") or {}).get("netclass_assignments") or {}
+    for net, names in assigned.items():
+        if isinstance(names, list) and names:
+            out[str(net)] = float(by_class.get(str(names[0]), out["*"]))
+        elif isinstance(names, str):
+            out[str(net)] = float(by_class.get(names, out["*"]))
+    patterns = (data.get("net_settings") or {}).get("netclass_patterns") or []
+    out["_patterns"] = patterns  # type: ignore[assignment]
+    out["_classes"] = by_class  # type: ignore[assignment]
+    return out
+
+
+def clearance_for_net(table: dict, net: str) -> float:
+    if net in table and not str(net).startswith("_"):
+        return float(table[net])
+    patterns = table.get("_patterns") or []
+    classes = table.get("_classes") or {}
+    matched = None
+    for rec in patterns:
+        pat = str(rec.get("pattern") or "")
+        cls = str(rec.get("netclass") or "")
+        if not pat:
+            continue
+        try:
+            if re.search(pat, net or ""):
+                matched = float(classes.get(cls, table.get("*", 0.1)))
+        except re.error:
+            continue
+    if matched is not None:
+        return matched
+    return float(table.get("*", 0.1))
+
+
+def load_hole_clearance(pcb: Path) -> float:
+    pro = Path(pcb).with_suffix(".kicad_pro")
+    if not pro.exists():
+        return 0.2
+    try:
+        data = json.loads(pro.read_text(encoding="utf-8"))
+    except Exception:
+        return 0.2
+    rules = ((data.get("board") or {}).get("design_settings") or {}).get("rules") or {}
+    return float(rules.get("min_hole_clearance") or 0.2)
 
 
 def build_graph(pcb: Path, lock_refs: list[str] | None = None) -> dict[str, Any]:
@@ -187,6 +373,10 @@ def build_graph(pcb: Path, lock_refs: list[str] | None = None) -> dict[str, Any]
         "n_rf": len(rf_info["rf_refs"]),
         "lock_refs_config": list(lock_refs or []),
         "n_locked_flags": sum(1 for p in raw["parts"] if p.get("locked")),
+        "vias": load_board_vias(pcb),
+        "tracks": load_board_tracks(pcb),
+        "net_clearance_mm": load_net_clearances(pcb),
+        "hole_clearance_mm": load_hole_clearance(pcb),
     }
 
 
