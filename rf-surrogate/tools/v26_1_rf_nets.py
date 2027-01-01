@@ -51,6 +51,16 @@ SUPPLY_EXTRA_RE = re.compile(
     r"batt|battery|vbat|vbatt|vsys|vdd|vcc|vbus|vin|vout|vtt|vttref"
     r")(?:[^A-Za-z0-9]|$)"
 )
+# Catch ground, supply, enable and power names that are joined by '_' or '-'
+# or that use a suffix such as GNDA, VCC1, TXENABLE or TX_AMP_PWR.
+GND_ANY_RE = re.compile(
+    r"(?i)(?:^|[^A-Za-z])(?:a|d|p)?(?:gnd|ground)(?:[a-z])?(?:[^A-Za-z]|$)"
+)
+SUPPLY_ANY2_RE = re.compile(
+    r"(?i)(?:^|[^A-Za-z])(?:vcc|vdd|vee|vss|vlogic|vhot|vcom|vbatt?|vbus|vreg)"
+)
+ENABLE_ANY_RE = re.compile(r"(?i)enable|(?:^|[^A-Za-z0-9])(?:txen|rxen)(?:[^A-Za-z0-9]|$)")
+POWER_ANY_RE = re.compile(r"(?i)(?:^|[^A-Za-z0-9])(?:pwr|power)(?:[^A-Za-z]|$)")
 RF_DEVICE_RE = re.compile(
     r"(?i)(?:^|[^A-Za-z0-9])("
     r"lna|pa|mixer|saw|bpf|lpf|hpf|atten|attenuator|switch|balun|transceiver"
@@ -75,7 +85,11 @@ def excluded_net(name: str) -> bool:
         return True
     if CONTROL_WORD_RE.search(n) or ENABLE_RE.search(n) or DIGITAL_RE.search(n):
         return True
-    if SUPPLY_EXTRA_RE.search(n) or SUPPLY_ANY_RE.search(n):
+    if SUPPLY_EXTRA_RE.search(n) or SUPPLY_ANY_RE.search(n) or SUPPLY_ANY2_RE.search(n):
+        return True
+    if GND_ANY_RE.search(n):
+        return True
+    if ENABLE_ANY_RE.search(n) or POWER_ANY_RE.search(n):
         return True
     if DIGITAL_DATA_RE.search(n):
         return True

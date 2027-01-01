@@ -44,11 +44,11 @@
     "counts": {
       "boards": 360,
       "general_placement": 192,
-      "rf_routed": 2737,
-      "rf_partly_routed": 20,
+      "rf_routed": 2293,
+      "rf_partly_routed": 19,
       "rf_open": 27,
-      "possible_rf": 915,
-      "rf": 2784,
+      "possible_rf": 911,
+      "rf": 2339,
       "general_placement_train_boards": 180,
       "general_placement_validation_boards": 11,
       "rf_placement": 168,
@@ -157,5 +157,6 @@
     "rf_nets_routed": 8805,
     "rf_nets_open": 881
   },
-  "relabel_elapsed_s": 505.5885102748871
+  "relabel_elapsed_s": 412.765412569046,
+  "rf_sample_seed": 20270101
 }

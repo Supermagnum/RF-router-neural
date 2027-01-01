@@ -2492,7 +2492,7 @@
       "n_arcs": 0,
       "n_vias": 107,
       "n_zones": 5,
-      "n_rf_nets_routed": 13,
+      "n_rf_nets_routed": 12,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -2502,7 +2502,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 3,
-      "n_rf_nets": 13
+      "n_rf_nets": 12
     },
     {
       "id": "out__v24_netplace__boards__jpmlima__scalingRF__hardware__poe_module__poe_module.kicad_pcb",
@@ -3179,7 +3179,7 @@
       "n_arcs": 0,
       "n_vias": 72,
       "n_zones": 24,
-      "n_rf_nets_routed": 72,
+      "n_rf_nets_routed": 48,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -3189,7 +3189,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 72
+      "n_rf_nets": 48
     },
     {
       "id": "refs__new_sources__hackrf__hardware__operacake__operacake.kicad_pcb",
@@ -3276,7 +3276,7 @@
       "n_arcs": 324,
       "n_vias": 394,
       "n_zones": 3,
-      "n_rf_nets_routed": 9,
+      "n_rf_nets_routed": 2,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -3286,7 +3286,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 9
+      "n_rf_nets": 2
     },
     {
       "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-uhf__hardware__kicad__zd-uhf.kicad_pcb",
@@ -3307,7 +3307,7 @@
       "n_arcs": 0,
       "n_vias": 683,
       "n_zones": 5,
-      "n_rf_nets_routed": 13,
+      "n_rf_nets_routed": 11,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -3317,7 +3317,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 5,
-      "n_rf_nets": 13
+      "n_rf_nets": 11
     },
     {
       "id": "out__v24_netplace__boards__ur8us__astra918sdr-felix__KiCAD__astra918sdr-felix.kicad_pcb",
@@ -3454,7 +3454,7 @@
       "group_scale": 1.0,
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
-      "n_possible_rf_nets": 2,
+      "n_possible_rf_nets": 0,
       "n_rf_nets": 56
     },
     {
@@ -3476,7 +3476,7 @@
       "n_arcs": 0,
       "n_vias": 272,
       "n_zones": 10,
-      "n_rf_nets_routed": 79,
+      "n_rf_nets_routed": 73,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -3486,7 +3486,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 79
+      "n_rf_nets": 73
     },
     {
       "id": "refs__mangobanaani__cirradio__hardware__cirradio-devboard__cirradio-devboard.kicad_pcb",
@@ -4044,7 +4044,7 @@
       "n_arcs": 0,
       "n_vias": 0,
       "n_zones": 2,
-      "n_rf_nets_routed": 4,
+      "n_rf_nets_routed": 2,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -4054,7 +4054,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 4
+      "n_rf_nets": 2
     },
     {
       "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__metal-case-back-panel__metal-case-back-panel.kicad_pcb",
@@ -5521,7 +5521,7 @@
       "n_arcs": 0,
       "n_vias": 96,
       "n_zones": 12,
-      "n_rf_nets_routed": 36,
+      "n_rf_nets_routed": 24,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -5531,7 +5531,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 36
+      "n_rf_nets": 24
     },
     {
       "id": "out__v24_netplace__boards__srjofficial__satellite-model__hardware__kicad__satellite.kicad_pcb",
@@ -5852,7 +5852,7 @@
       "group_scale": 1.0,
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
-      "n_possible_rf_nets": 3,
+      "n_possible_rf_nets": 1,
       "n_rf_nets": 1
     },
     {
@@ -6374,7 +6374,7 @@
       "n_arcs": 0,
       "n_vias": 121,
       "n_zones": 1,
-      "n_rf_nets_routed": 30,
+      "n_rf_nets_routed": 27,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -6384,7 +6384,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 30
+      "n_rf_nets": 27
     },
     {
       "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__pic_programmer__pic_programmer.kicad_pcb",
@@ -6436,7 +6436,7 @@
       "n_arcs": 0,
       "n_vias": 121,
       "n_zones": 1,
-      "n_rf_nets_routed": 30,
+      "n_rf_nets_routed": 27,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -6446,7 +6446,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 30
+      "n_rf_nets": 27
     },
     {
       "id": "out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq__rig-iq.kicad_pcb",
@@ -6700,7 +6700,7 @@
       "n_arcs": 0,
       "n_vias": 434,
       "n_zones": 2,
-      "n_rf_nets_routed": 15,
+      "n_rf_nets_routed": 14,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -6710,7 +6710,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 15
+      "n_rf_nets": 14
     },
     {
       "id": "out__v24_netplace__boards__sergimarsol__CAN-Bus-Car-Lights-PCB__Car_lights.kicad_pcb",
@@ -7214,7 +7214,7 @@
       "n_arcs": 0,
       "n_vias": 447,
       "n_zones": 2,
-      "n_rf_nets_routed": 15,
+      "n_rf_nets_routed": 14,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7224,7 +7224,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 15
+      "n_rf_nets": 14
     },
     {
       "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D5__pcb-d-aprs.kicad_pcb",
@@ -7346,7 +7346,7 @@
       "n_arcs": 0,
       "n_vias": 514,
       "n_zones": 3,
-      "n_rf_nets_routed": 15,
+      "n_rf_nets_routed": 14,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7356,7 +7356,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 15
+      "n_rf_nets": 14
     },
     {
       "id": "out__v24_netplace__boards__bobberdolle1__SkySweep32__hardware__rev_c__skysweep32_rev_c.kicad_pcb",
@@ -7536,7 +7536,7 @@
       "n_arcs": 0,
       "n_vias": 258,
       "n_zones": 14,
-      "n_rf_nets_routed": 31,
+      "n_rf_nets_routed": 27,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7546,7 +7546,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 31
+      "n_rf_nets": 27
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c2__hardware__PA300.kicad_pcb",
@@ -7567,7 +7567,7 @@
       "n_arcs": 0,
       "n_vias": 259,
       "n_zones": 14,
-      "n_rf_nets_routed": 31,
+      "n_rf_nets_routed": 27,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7577,7 +7577,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 31
+      "n_rf_nets": 27
     },
     {
       "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zl-node__hardware__kicad__zl-node.kicad_pcb",
@@ -7784,7 +7784,7 @@
       "n_arcs": 0,
       "n_vias": 259,
       "n_zones": 14,
-      "n_rf_nets_routed": 35,
+      "n_rf_nets_routed": 31,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7794,7 +7794,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 35
+      "n_rf_nets": 31
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c3-dfm3__hardware__PA300.kicad_pcb",
@@ -7815,7 +7815,7 @@
       "n_arcs": 0,
       "n_vias": 259,
       "n_zones": 14,
-      "n_rf_nets_routed": 35,
+      "n_rf_nets_routed": 31,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7825,7 +7825,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 35
+      "n_rf_nets": 31
     },
     {
       "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-a-revA-A18__pcb-a-power.kicad_pcb",
@@ -7908,7 +7908,7 @@
       "n_arcs": 0,
       "n_vias": 269,
       "n_zones": 14,
-      "n_rf_nets_routed": 35,
+      "n_rf_nets_routed": 31,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7918,7 +7918,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 35
+      "n_rf_nets": 31
     },
     {
       "id": "out__v24_netplace__boards__wayri__SPIKE__app__public__demo__ebrake1.kicad_pcb",
@@ -7974,7 +7974,7 @@
       "n_arcs": 0,
       "n_vias": 273,
       "n_zones": 14,
-      "n_rf_nets_routed": 35,
+      "n_rf_nets_routed": 31,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -7984,7 +7984,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 35
+      "n_rf_nets": 31
     },
     {
       "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_joint_ring_6l.kicad_pcb",
@@ -8323,7 +8323,7 @@
       "n_arcs": 0,
       "n_vias": 868,
       "n_zones": 6,
-      "n_rf_nets_routed": 36,
+      "n_rf_nets_routed": 28,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -8333,7 +8333,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 36
+      "n_rf_nets": 28
     },
     {
       "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__heavy-48v-gait-assist__pcb_eda__titanstride_h48_bms_4l.kicad_pcb",
@@ -10253,7 +10253,7 @@
       "n_arcs": 0,
       "n_vias": 490,
       "n_zones": 22,
-      "n_rf_nets_routed": 50,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10263,7 +10263,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 50
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__grigoredy-gif__qfh-weather-satellite-station-__pcb_v2__rx2_receiver.kicad_pcb",
@@ -10505,7 +10505,7 @@
       "n_arcs": 0,
       "n_vias": 634,
       "n_zones": 25,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10515,7 +10515,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S2__PA300ONE_S2.kicad_pcb",
@@ -10536,7 +10536,7 @@
       "n_arcs": 0,
       "n_vias": 639,
       "n_zones": 27,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10546,7 +10546,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq-lite__rig-iq-lite.kicad_pcb",
@@ -10567,7 +10567,7 @@
       "n_arcs": 0,
       "n_vias": 677,
       "n_zones": 4,
-      "n_rf_nets_routed": 91,
+      "n_rf_nets_routed": 90,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10577,7 +10577,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 2,
-      "n_rf_nets": 91
+      "n_rf_nets": 90
     },
     {
       "id": "refs__new_sources__adsbee__kicad__prototyping__panel_proto_tracking_comparator_board__panel_proto_tracking_comparator_board.kicad_pcb",
@@ -10629,7 +10629,7 @@
       "n_arcs": 0,
       "n_vias": 677,
       "n_zones": 4,
-      "n_rf_nets_routed": 91,
+      "n_rf_nets_routed": 90,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10639,7 +10639,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 2,
-      "n_rf_nets": 91
+      "n_rf_nets": 90
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R5__PlasmaBridge_R5.kicad_pcb",
@@ -10691,7 +10691,7 @@
       "n_arcs": 0,
       "n_vias": 657,
       "n_zones": 39,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10701,7 +10701,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S4__PA300ONE_S4.kicad_pcb",
@@ -10722,7 +10722,7 @@
       "n_arcs": 0,
       "n_vias": 662,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10732,7 +10732,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__charlieh0tel__ddf_array__ddf_big_array_panel__ddf_big_array_panel.kicad_pcb",
@@ -10753,7 +10753,7 @@
       "n_arcs": 54,
       "n_vias": 1048,
       "n_zones": 47,
-      "n_rf_nets_routed": 29,
+      "n_rf_nets_routed": 13,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10761,9 +10761,9 @@
       "train_weight": 1.0,
       "group_scale": 1.0,
       "placement_kind": "rf_placement",
-      "n_rf_nets_partly_routed": 1,
+      "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 30
+      "n_rf_nets": 13
     },
     {
       "id": "out__v24_netplace__boards__MR-DOS__MWGEN-G1__MWGEN-G1.kicad_pcb",
@@ -10790,7 +10790,7 @@
       "n_arcs": 32,
       "n_vias": 260,
       "n_zones": 8,
-      "n_rf_nets_routed": 19,
+      "n_rf_nets_routed": 14,
       "n_rf_nets_open": 1,
       "loader_ok": true,
       "publish_board": true,
@@ -10800,7 +10800,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 2,
       "n_possible_rf_nets": 2,
-      "n_rf_nets": 22
+      "n_rf_nets": 17
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S5__PA300ONE_S5.kicad_pcb",
@@ -10821,7 +10821,7 @@
       "n_arcs": 0,
       "n_vias": 668,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10831,7 +10831,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S6__PA300ONE_S6.kicad_pcb",
@@ -10852,7 +10852,7 @@
       "n_arcs": 0,
       "n_vias": 698,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10862,7 +10862,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S7J__PA300ONE_S7J.kicad_pcb",
@@ -10883,7 +10883,7 @@
       "n_arcs": 0,
       "n_vias": 705,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10893,7 +10893,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R1__PlasmaBridge_R1.kicad_pcb",
@@ -10914,7 +10914,7 @@
       "n_arcs": 0,
       "n_vias": 690,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10924,7 +10924,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R2__PlasmaBridge_R2.kicad_pcb",
@@ -10945,7 +10945,7 @@
       "n_arcs": 0,
       "n_vias": 690,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10955,7 +10955,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R3__PlasmaBridge_R3.kicad_pcb",
@@ -10976,7 +10976,7 @@
       "n_arcs": 0,
       "n_vias": 690,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -10986,7 +10986,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__PlasmaBridge_R4.kicad_pcb",
@@ -11007,7 +11007,7 @@
       "n_arcs": 0,
       "n_vias": 690,
       "n_zones": 63,
-      "n_rf_nets_routed": 60,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -11017,7 +11017,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 60
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4G__PlasmaBridge_R4G.kicad_pcb",
@@ -11038,7 +11038,7 @@
       "n_arcs": 0,
       "n_vias": 722,
       "n_zones": 63,
-      "n_rf_nets_routed": 62,
+      "n_rf_nets_routed": 38,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -11048,7 +11048,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 62
+      "n_rf_nets": 38
     },
     {
       "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4S__PlasmaBridge_R4S.kicad_pcb",
@@ -11069,7 +11069,7 @@
       "n_arcs": 0,
       "n_vias": 724,
       "n_zones": 63,
-      "n_rf_nets_routed": 64,
+      "n_rf_nets_routed": 40,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -11079,7 +11079,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 64
+      "n_rf_nets": 40
     },
     {
       "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power__pcb-a-power.kicad_pcb",
@@ -11224,7 +11224,7 @@
       "n_arcs": 0,
       "n_vias": 724,
       "n_zones": 63,
-      "n_rf_nets_routed": 65,
+      "n_rf_nets_routed": 41,
       "n_rf_nets_open": 0,
       "loader_ok": true,
       "publish_board": true,
@@ -11234,7 +11234,7 @@
       "placement_kind": "rf_placement",
       "n_rf_nets_partly_routed": 0,
       "n_possible_rf_nets": 0,
-      "n_rf_nets": 65
+      "n_rf_nets": 41
     },
     {
       "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power-a23__pcb-a-power.kicad_pcb",

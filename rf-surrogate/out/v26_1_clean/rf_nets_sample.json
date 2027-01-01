@@ -3,308 +3,8 @@
   "n": 15,
   "boards": [
     {
-      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_crutch_ui_2l.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_crutch_ui_2l.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": [
-        "RX_485",
-        "TX_485"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/panel/4ch Mixer Faceplate.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__Schenktronics__ST04-quad-mixer__hardware__panel__4ch Mixer Faceplate.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_bms_6s_4l.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__gaitlite-w1-daily-wearable__pcb_driver__gaitlite_bms_6s_4l.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E6/pcb-e1-dock.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E6__pcb-e1-dock.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/03-Head/PA300FULL_Head.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300FULL__03-Head__PA300FULL_Head.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-a-power/pcb-a-power.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power__pcb-a-power.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "/RF_IRIDIUM": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_P2PB": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_LORA": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_GNSS": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_5G2": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_SDR": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_HF": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_5G1": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_WIFI24": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_VHF": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_P2PA": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
-      "possible_rf_nets": [
-        "/PA_BOOT1",
-        "/PA_BOOT2",
-        "/PA_COMP",
-        "/PA_COMPC",
-        "/PA_FB",
-        "/PA_HDRV1",
-        "/PA_HDRV2",
-        "/PA_LDRV1",
-        "/PA_LDRV2",
-        "/PA_MODE",
-        "/PA_OUT",
-        "/PA_PGOOD",
-        "/PA_RT",
-        "/PA_SLOPE",
-        "/PA_SW1",
-        "/PA_SW2",
-        "/TX_INHIBIT_n"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-lora/hardware/kicad/zd-lora.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__marchello859__DevDeck__modules__zd-lora__hardware__kicad__zd-lora.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "RF_SMA": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
-      "possible_rf_nets": [
-        "ESP_U1_RX",
-        "ESP_U1_TX",
-        "RF_ANT"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/handover/H1/v2/ecad/pcb-e5-block/pcb-e5-block.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__handover__H1__v2__ecad__pcb-e5-block__pcb-e5-block.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D9/pcb-d-aprs.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D9__pcb-d-aprs.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "/RF_PAD_M": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_DRV": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_PAOUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_LPF_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_LPF_M": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_ANT": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
-      "possible_rf_nets": [
-        "/PA_KEY",
-        "/RF_PAD_IN",
-        "/RF_RX",
-        "/RF_SA",
-        "/RX_MIX",
-        "/TX_INHIBIT_n",
-        "/X_PA_KEY"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/plansf__915-MHz-RF-Bandpass-Filter/hardware/rf915.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__plansf__915-MHz-RF-Bandpass-Filter__hardware__rf915.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "/RF_OUT": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/MID": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/RF_IN": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/N2": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/N1": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
-      "possible_rf_nets": []
-    },
-    {
-      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B12/pcb-b-compute.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B12__pcb-b-compute.kicad_pcb.json",
-      "placement_kind": "general_placement",
-      "rf_nets": {},
-      "possible_rf_nets": [
-        "/TX_INHIBIT_n"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-revA-C4/pcb-c-display.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-revA-C4__pcb-c-display.kicad_pcb.json",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display/pcb-c-display.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display__pcb-c-display.kicad_pcb.json",
       "placement_kind": "general_placement",
       "rf_nets": {},
       "possible_rf_nets": [
@@ -315,809 +15,37 @@
       ]
     },
     {
-      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq-lite__rig-iq-lite.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "LPF2_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(U4B--)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LEG_P1": {
-          "status": "routed",
-          "n_pads": 6,
-          "n_connected_pads": 6,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LEG_P2": {
-          "status": "routed",
-          "n_pads": 6,
-          "n_connected_pads": 6,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(U4A--)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "VCOM": {
-          "status": "routed",
-          "n_pads": 11,
-          "n_connected_pads": 11,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C305-Pad2)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C306-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C611-Pad2)": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C612-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LEG_P0": {
-          "status": "routed",
-          "n_pads": 6,
-          "n_connected_pads": 6,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(U3A--)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(U3B--)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LEG_P3": {
-          "status": "routed",
-          "n_pads": 6,
-          "n_connected_pads": 6,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_S1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF3_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C433-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF4_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C432-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF4_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C632-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_DIRECT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Q1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_I1": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_Y1": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Q2": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_I2": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_Y2": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "P1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "VREF_Q": {
-          "status": "routed",
-          "n_pads": 11,
-          "n_connected_pads": 11,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "P0": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C413-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF1_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C601-Pad2)": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF6_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C452-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF2_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C442-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C443-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C622-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C453-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LO_S0": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(D301-K1{slash}A2)": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "QSD_IN": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "AIN2N": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_OEB_N": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_S1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF0_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_IN": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF0_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_S0": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C412-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LITE_RF": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF6_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C403-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C602-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF_OEA_N": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "P2": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF3_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "P3": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C621-Pad2)": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C402-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C631-Pad2)": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C423-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C422-Pad1)": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LPF1_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "AIN2P": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "AIN1P": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "AIN1N": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LITE_ID": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C824-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W3_P2": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W3_P0": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W3_P3": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C804-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C834-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W3_P1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W2_P0": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W2_P3": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C801-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C814-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W2_P2": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W2_P1": {
-          "status": "routed",
-          "n_pads": 4,
-          "n_connected_pads": 4,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C811-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W_AN": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W_BN": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W_AP": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "W_BP": {
-          "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C821-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "Net-(C831-Pad1)": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
-      "possible_rf_nets": [
-        "LO4F",
-        "LO4F_TP"
-      ]
-    },
-    {
-      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf15.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__lpf15.kicad_pcb.json",
-      "placement_kind": "rf_placement",
-      "rf_nets": {
-        "LP2": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "RF_OUT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "LP1": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "FILTER_ID": {
-          "status": "routed",
-          "n_pads": 2,
-          "n_connected_pads": 2,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "RF_IN": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        }
-      },
+      "pcb": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/refs__M17-Project__LinHT-hw__side-pcb__side-pcb.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
       "possible_rf_nets": []
     },
     {
-      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-plasma-300w/design/PA300/PA300.kicad_pcb",
-      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__jonahsaunders__planar-studio__examples__planar-plasma-300w__design__PA300__PA300.kicad_pcb.json",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S4/PA300ONE_S4.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S4__PA300ONE_S4.kicad_pcb.json",
       "placement_kind": "rf_placement",
       "rf_nets": {
+        "/OUT_P": {
+          "status": "routed",
+          "n_pads": 11,
+          "n_connected_pads": 11,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_B1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
         "/LI_A": {
           "status": "routed",
           "n_pads": 3,
           "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/PRI_GND": {
-          "status": "routed",
-          "n_pads": 24,
-          "n_connected_pads": 24,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
@@ -1132,8 +60,8 @@
         },
         "/IN_BL": {
           "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
+          "n_pads": 4,
+          "n_connected_pads": 4,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
@@ -1154,38 +82,6 @@
           "reason": null,
           "good_connection_example": true
         },
-        "/VLOGIC": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/IN_AH": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/IN_AL": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
-        "/IN_BH": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
         "/GH_B": {
           "status": "routed",
           "n_pads": 3,
@@ -1202,18 +98,42 @@
           "reason": null,
           "good_connection_example": true
         },
-        "/OUT_P": {
+        "/IN_BH": {
           "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
+          "n_pads": 4,
+          "n_connected_pads": 4,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
         },
-        "/RECT_N": {
+        "/A2": {
           "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A3": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B2": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
@@ -1235,6 +155,14 @@
           "good_connection_example": true
         },
         "/SEC_B": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AL": {
           "status": "routed",
           "n_pads": 4,
           "n_connected_pads": 4,
@@ -1290,18 +218,10 @@
           "reason": null,
           "good_connection_example": true
         },
-        "/VHOT": {
-          "status": "routed",
-          "n_pads": 3,
-          "n_connected_pads": 3,
-          "n_components": 1,
-          "reason": null,
-          "good_connection_example": true
-        },
         "/PERMIT": {
           "status": "routed",
-          "n_pads": 5,
-          "n_connected_pads": 5,
+          "n_pads": 7,
+          "n_connected_pads": 7,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
@@ -1314,10 +234,74 @@
           "reason": null,
           "good_connection_example": true
         },
+        "/B3": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B4": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
         "/HI_A": {
           "status": "routed",
           "n_pads": 3,
           "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_A1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AH": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A4": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B5": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A5": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
           "n_components": 1,
           "reason": null,
           "good_connection_example": true
@@ -1348,6 +332,706 @@
         }
       },
       "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_joint_ring_6l.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_joint_ring_6l.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": [
+        "CAN_RX",
+        "CAN_TX"
+      ]
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R3/PlasmaBridge_R3.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R3__PlasmaBridge_R3.kicad_pcb.json",
+      "placement_kind": "rf_placement",
+      "rf_nets": {
+        "/LI_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LINK_P": {
+          "status": "routed",
+          "n_pads": 5,
+          "n_connected_pads": 5,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_BL": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GH_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SW_A": {
+          "status": "routed",
+          "n_pads": 6,
+          "n_connected_pads": 6,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GH_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SW_B": {
+          "status": "routed",
+          "n_pads": 6,
+          "n_connected_pads": 6,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_BH": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A2": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A3": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/OUT_P": {
+          "status": "routed",
+          "n_pads": 11,
+          "n_connected_pads": 11,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B2": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/RECT_P": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SEC_A": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SEC_B": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AL": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_A1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HB_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HO_B": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LO_A": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GL_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GL_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HO_A": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/PERMIT": {
+          "status": "routed",
+          "n_pads": 7,
+          "n_connected_pads": 7,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HB_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B3": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B4": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HI_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_B1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AH": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A4": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/B5": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/A5": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LI_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HI_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LO_B": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        }
+      },
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad-xiao/rf_cc1101_v2.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__josevas72__rf-cc1101-esp32__hardware__pcb-v2__kicad-xiao__rf_cc1101_v2.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/rak11300/RAK11300_BREAKOUT.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__galopago__dil-breakout-pcb__rak11300__RAK11300_BREAKOUT.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/officialayush5839-arch__Wilo-Receiver-PCB/wilo_receiver.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__officialayush5839-arch__Wilo-Receiver-PCB__wilo_receiver.kicad_pcb.json",
+      "placement_kind": "rf_placement",
+      "rf_nets": {
+        "RF_ANT": {
+          "status": "open",
+          "n_pads": 2,
+          "n_connected_pads": 1,
+          "n_components": 2,
+          "reason": "rf_net_pads_are_not_joined_by_copper",
+          "good_connection_example": false
+        }
+      },
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B14/pcb-b-compute.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B14__pcb-b-compute.kicad_pcb.json",
+      "placement_kind": "rf_placement",
+      "rf_nets": {
+        "/GNSS_ANT": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GNSS_RF_IN": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        }
+      },
+      "possible_rf_nets": [
+        "/PCIe_RX_N",
+        "/PCIe_RX_P",
+        "/PCIe_TX_N",
+        "/PCIe_TX_P",
+        "/TX_INHIBIT_n"
+      ]
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Kubranur-code__nrf54-ble-sensor/nrf54-ble-sensor.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__Kubranur-code__nrf54-ble-sensor__nrf54-ble-sensor.kicad_pcb.json",
+      "placement_kind": "rf_placement",
+      "rf_nets": {
+        "/ANT_FEED": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        }
+      },
+      "possible_rf_nets": [
+        "/ANT",
+        "/RF",
+        "/RF_M1",
+        "/RF_M2"
+      ]
+    },
+    {
+      "pcb": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/dial/pcb/etere-dial.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__etere-ai__etere-diy__hardware__dial__pcb__etere-dial.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-bus/hardware/kicad/zd-bus.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__marchello859__DevDeck__modules__zd-bus__hardware__kicad__zd-bus.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": [
+        "HOST_RX_MCU_TX",
+        "HOST_TX_MCU_RX",
+        "KL_RX",
+        "KL_TX",
+        "KL_TX_G",
+        "LL_TX",
+        "LL_TX_G"
+      ]
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-dfm4/hardware/PA300.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-dfm4__hardware__PA300.kicad_pcb.json",
+      "placement_kind": "rf_placement",
+      "rf_nets": {
+        "/OUT_P": {
+          "status": "routed",
+          "n_pads": 7,
+          "n_connected_pads": 7,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_B1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LI_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LINK_P": {
+          "status": "routed",
+          "n_pads": 5,
+          "n_connected_pads": 5,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_BL": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GH_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SW_A": {
+          "status": "routed",
+          "n_pads": 6,
+          "n_connected_pads": 6,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GH_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SW_B": {
+          "status": "routed",
+          "n_pads": 6,
+          "n_connected_pads": 6,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_BH": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/RECT_N": {
+          "status": "routed",
+          "n_pads": 9,
+          "n_connected_pads": 9,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/RECT_P": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SEC_A": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/SEC_B": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AL": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HB_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HO_B": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LO_A": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GL_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/GL_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HO_A": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/PERMIT": {
+          "status": "routed",
+          "n_pads": 7,
+          "n_connected_pads": 7,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HB_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_A2": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HI_A": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_A1": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/BL_B2": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/IN_AH": {
+          "status": "routed",
+          "n_pads": 4,
+          "n_connected_pads": 4,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LI_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/HI_B": {
+          "status": "routed",
+          "n_pads": 3,
+          "n_connected_pads": 3,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        },
+        "/LO_B": {
+          "status": "routed",
+          "n_pads": 2,
+          "n_connected_pads": 2,
+          "n_components": 1,
+          "reason": null,
+          "good_connection_example": true
+        }
+      },
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/rak3172/RAK3172_BREAKOUT.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__galopago__dil-breakout-pcb__rak3172__RAK3172_BREAKOUT.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C6/pcb-c-display.kicad_pcb",
+      "graph": "data/v26_1_clean/graphs/out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C6__pcb-c-display.kicad_pcb.json",
+      "placement_kind": "general_placement",
+      "rf_nets": {},
+      "possible_rf_nets": [
+        "/TX_A",
+        "/TX_INHIBIT_n",
+        "/TX_K",
+        "/TX_LAMPTEST"
+      ]
     }
   ]
 }

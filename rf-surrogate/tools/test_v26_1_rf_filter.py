@@ -30,6 +30,17 @@ def test_rf_filter_words() -> None:
     assert excluded_net("+3V3")
     assert excluded_net("+BATT")
     assert excluded_net("/Debugger/nRF52_VDD")
+    assert excluded_net("Board_0-GND")
+    assert excluded_net("/PRI_GND")
+    assert excluded_net("GNDA")
+    assert excluded_net("PA_VCC1")
+    assert excluded_net("/VLOGIC")
+    assert excluded_net("TXENABLE")
+    assert excluded_net("!TX_AMP_PWR")
+    assert excluded_net("/Radio ~{Power Down}")
+    assert not excluded_net("RF_IN")
+    assert not excluded_net("ANT")
+    assert not excluded_net("PA_VHF_OUT")
 
 
 def test_rf_connector_rejects_diode_sma() -> None:

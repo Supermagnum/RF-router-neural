@@ -520,7 +520,58 @@ def retry_loader_fails(before_fail: list[dict], manifest: dict) -> dict:
     return {"restored": restored, "kept_out": kept, "n_restored": len(restored), "n_kept_out": len(kept)}
 
 
+def refresh_rf_sample(seed: int = 20270101, n: int = 15) -> dict:
+    import random
+
+    manifest = json.loads((DATA / "manifest_boards.json").read_text())
+    boards = list(manifest.get("boards") or [])
+    rng = random.Random(seed)
+    chosen = rng.sample(boards, min(n, len(boards)))
+    rows = []
+    for rec in chosen:
+        gid = rec["id"][:180]
+        graph = json.loads((DATA / "graphs" / f"{gid}.json").read_text())
+        rows.append(
+            {
+                "pcb": rec.get("pcb"),
+                "graph": f"data/v26_1_clean/graphs/{gid}.json",
+                "placement_kind": graph.get("placement_kind"),
+                "rf_nets": graph.get("rf_nets") or {},
+                "possible_rf_nets": sorted((graph.get("possible_rf_nets") or {}).keys()),
+            }
+        )
+    payload = {"seed": seed, "n": len(rows), "boards": rows}
+    write_json(OUT / "rf_nets_sample.json", payload)
+    return payload
+
+
+def relabel_only() -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    t0 = time.time()
+    manifest = json.loads((DATA / "manifest_boards.json").read_text())
+    log("relabel RF nets on existing v26_1 graphs")
+    rf = relabel_graphs(manifest)
+    sample = refresh_rf_sample()
+    cir_path = DATA / "graphs" / "refs__mangobanaani__cirradio__hardware__cirradio-devboard__cirradio-devboard.kicad_pcb.json"
+    if cir_path.exists():
+        graph = json.loads(cir_path.read_text())
+        rebuild = json.loads((OUT / "cirradio_rebuild.json").read_text()) if (OUT / "cirradio_rebuild.json").exists() else {}
+        rebuild["rf_counts"] = graph.get("rf_net_counts")
+        rebuild["placement_kind"] = graph.get("placement_kind")
+        write_json(OUT / "cirradio_rebuild.json", rebuild)
+    summary_path = OUT / "build_summary.json"
+    summary = json.loads(summary_path.read_text()) if summary_path.exists() else {}
+    summary["rf"] = rf
+    summary["relabel_elapsed_s"] = time.time() - t0
+    summary["rf_sample_seed"] = sample["seed"]
+    write_json(summary_path, summary)
+    log(json.dumps({"elapsed_s": summary["relabel_elapsed_s"], "rf": rf.get("counts"), "loader_fail": rf.get("n_loader_fail")}))
+
+
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "--relabel-only":
+        relabel_only()
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     log("copy v26_clean into v26_1_clean")
