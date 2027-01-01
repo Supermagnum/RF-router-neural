@@ -252,6 +252,8 @@ Hugging Face, public, new folder only:
 - models upload commit: https://huggingface.co/datasets/Supermag/rf-surrogate-openems/commit/013457082de8e5bb2a0c648ec95bf88f4e0f6488
 - dataset card with PASS/FAIL: https://huggingface.co/datasets/Supermag/rf-surrogate-openems/commit/b9699159f2994a15b915c8a4084e873e4c7f2ffb
 
+GitHub code and report commit: https://github.com/Supermagnum/RF-router-neural/commit/a979463ebc8c09bc1f17d9cb0563872f4b39017f
+
 All four models are marked FAIL and labelled "experimental, did not beat the baseline". The card states that the training data includes CC BY-NC-SA 4.0 boards. Existing Hub files other than the dataset card were left unchanged.
 
 Downloaded `models/v26_2` again: 88 files, checksum mismatches 0. Loaded the downloaded models and compared them with the local models on 20 validation samples for A, 20 validation boards for B, and 20 validation nets for C. Predictions matched.
