@@ -1,0 +1,34 @@
+{
+  "data": "v26_2_clean",
+  "seeds": [
+    26,
+    27,
+    28
+  ],
+  "common_width": 0.25,
+  "common_layer": "F.Cu",
+  "layer_names": [
+    "B.Cu",
+    "C1F",
+    "C3",
+    "C4B",
+    "Dessous",
+    "F.Cu",
+    "Front",
+    "GND",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "In5.Cu",
+    "In6.Cu",
+    "PWR",
+    "Top_layer",
+    "bottom_copper",
+    "bottom_cu",
+    "bottom_layer",
+    "top_copper",
+    "top_layer"
+  ],
+  "fully_routed_only": true
+}

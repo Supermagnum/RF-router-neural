@@ -1,0 +1,531 @@
+{
+  "A": {
+    "trained": true,
+    "elapsed_s": 423.65928411483765,
+    "estimate_s": 397.0416069030762,
+    "n_train": 4422,
+    "n_validation": 775,
+    "n_linht": 166,
+    "n_train_designs": 27,
+    "n_validation_designs": 7,
+    "seeds": [
+      26,
+      27,
+      28
+    ],
+    "lgbm_tune": {
+      "grid": [
+        {
+          "n_estimators": 80,
+          "max_depth": 4,
+          "cv_mae": 0.5980238097590319
+        },
+        {
+          "n_estimators": 120,
+          "max_depth": 5,
+          "cv_mae": 0.6262597829413127
+        },
+        {
+          "n_estimators": 160,
+          "max_depth": 6,
+          "cv_mae": 0.6454736551773125
+        }
+      ],
+      "best": {
+        "n_estimators": 80,
+        "max_depth": 4,
+        "cv_mae": 0.5980238097590319
+      }
+    },
+    "mlp_tune": {
+      "grid": [
+        {
+          "hidden": [
+            64,
+            32
+          ],
+          "cv_mae": 1.040815062002839
+        },
+        {
+          "hidden": [
+            96,
+            48
+          ],
+          "cv_mae": 1.1129542898133804
+        }
+      ],
+      "best": {
+        "hidden": [
+          64,
+          32
+        ],
+        "cv_mae": 1.040815062002839
+      }
+    },
+    "median_validation": {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.0031824600673744465
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.11240579520428351
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 6.182580904998152
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.17896258930046263
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.11281940576971433
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.19600861625914795
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.10817370939335429
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.5815237583384443
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 3.7201804349810925
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.06408961583873246
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.4121287362925917
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 3.531092051978771
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.07060535092042308
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.43456111495769817
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 3.5215142304039055
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.08913295827863564
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.5069803148073266
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 4.096275922579825
+          }
+        }
+      },
+      "mean_mae": 0.22157211117610962,
+      "swr_mae": 3.54214732181856,
+      "n": 8448
+    },
+    "lgbm_mean_mae": 0.24858323481655142,
+    "mlp_mean_mae": 0.3253558124191847,
+    "baseline_mae": 0.22157211117610962,
+    "lgbm_pass": false,
+    "mlp_pass": false,
+    "v23_measured": {
+      "ok": true,
+      "n_validation": 775,
+      "n_scored": 417,
+      "n_missing_measured": 358,
+      "n_in_v23_training": 354,
+      "any_in_v23_training": true,
+      "holdout_repos": [
+        "alicjamusial/LNA",
+        "cfbird/ULNA-Lband-2S"
+      ],
+      "note": "v23_measured predicts family-anchor deltas. Absolute S is reconstructed as anchor plus predicted delta.",
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 417,
+            "mae": 0.0020022721897987026
+          },
+          "S21_dB": {
+            "n": 417,
+            "mae": 0.01899540780649054
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 417,
+            "mae": 0.03187401711158571
+          },
+          "S21_dB": {
+            "n": 417,
+            "mae": 0.02504902251644821
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 417,
+            "mae": 0.013797549429282439
+          },
+          "S21_dB": {
+            "n": 417,
+            "mae": 0.0871833333891307
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 301,
+            "mae": 0.017708562477833825
+          },
+          "S21_dB": {
+            "n": 301,
+            "mae": 0.09495420213872438
+          }
+        }
+      },
+      "mean_mae": 0.03495923336604544
+    },
+    "linht_lgbm": {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.6554211937212582
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 2.7285084051881827
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 156.9626191797326
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.09372507604549722
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.7383717182516631
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 0.10937518030799531
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.017135191847078898
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.11531419623809026
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 0.8408006412797482
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 62,
+            "mae": 0.022219412323869554
+          },
+          "S21_dB": {
+            "n": 62,
+            "mae": 0.12071470443829786
+          },
+          "SWR": {
+            "n": 62,
+            "mae": 1.072706656296703
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 62,
+            "mae": 0.026865725183707608
+          },
+          "S21_dB": {
+            "n": 62,
+            "mae": 0.2134153383073228
+          },
+          "SWR": {
+            "n": 62,
+            "mae": 1.1572879048108082
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.04418831664601212
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.6351835512313343
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 1.5966848692124713
+          }
+        }
+      },
+      "mean_mae": 0.5424757895129728,
+      "swr_mae": 33.618861877531835,
+      "n": 1536
+    },
+    "linht_mlp": {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.6720598018943672
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 2.7012613955247833
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 156.52116757818894
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.07484222848049234
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.8176081264793167
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 0.08559539990573757
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.021711619370824727
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.12087277555542138
+          },
+          "SWR": {
+            "n": 161,
+            "mae": 1.0043055404936214
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 62,
+            "mae": 0.03298781553140418
+          },
+          "S21_dB": {
+            "n": 62,
+            "mae": 0.21830409547432075
+          },
+          "SWR": {
+            "n": 62,
+            "mae": 1.7053628115630626
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 62,
+            "mae": 0.03721685371408934
+          },
+          "S21_dB": {
+            "n": 62,
+            "mae": 0.2581569513356479
+          },
+          "SWR": {
+            "n": 62,
+            "mae": 1.7712553091434138
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 161,
+            "mae": 0.052629976768069076
+          },
+          "S21_dB": {
+            "n": 161,
+            "mae": 0.6551186866527966
+          },
+          "SWR": {
+            "n": 160,
+            "mae": 1.7175830819936013
+          }
+        }
+      },
+      "mean_mae": 0.5583242947411042,
+      "swr_mae": 33.72326681629139,
+      "n": 1536
+    },
+    "curve_png": "out/v26_2/curves/A_mlp_loss.png"
+  },
+  "B": {
+    "trained": true,
+    "elapsed_s": 753.999279499054,
+    "estimate_s": 145.8288917541504,
+    "pre_epochs": 12,
+    "ft_epochs": 8,
+    "n_train_boards": 298,
+    "n_train_rf_boards": 108,
+    "n_validation_boards": 25,
+    "n_train_designs": 196,
+    "n_validation_designs": 20,
+    "seeds": [
+      26,
+      27,
+      28
+    ],
+    "neighbor_validation": {
+      "n_boards": 25,
+      "pos_mae_mm": 20.081798001472905,
+      "rot_acc": 0.4985507246376812,
+      "rf_pos_mae_mm": 17.67184871732329,
+      "general_pos_mae_mm": 22.692576392634987,
+      "pos_mae_with_recovered_mm": 20.081798001472905,
+      "pos_mae_without_recovered_mm": 20.503281897259715,
+      "n_with_recovered": 25,
+      "n_without_recovered": 24
+    },
+    "v24_validation": {
+      "n_boards": 25,
+      "pos_mae_mm": 39.060413023517725,
+      "rot_acc": 0.17391304347826086,
+      "rf_pos_mae_mm": 35.93483015223592,
+      "general_pos_mae_mm": 42.446461134073004,
+      "pos_mae_with_recovered_mm": 39.060413023517725,
+      "pos_mae_without_recovered_mm": 40.12059100667894,
+      "n_with_recovered": 25,
+      "n_without_recovered": 24
+    },
+    "mean_pos_mae_mm": 29.207059824252468,
+    "pass": false,
+    "linht": {
+      "n_boards": 1,
+      "pos_mae_mm": 34.36562561952427,
+      "rot_acc": 0.2248062015503876,
+      "rf_pos_mae_mm": 34.36562561952427,
+      "general_pos_mae_mm": null,
+      "pos_mae_with_recovered_mm": 34.36562561952427,
+      "pos_mae_without_recovered_mm": 34.36562561952427,
+      "n_with_recovered": 1,
+      "n_without_recovered": 1
+    },
+    "curve_png": "out/v26_2/curves/B_place_mae.png",
+    "relative_position": true,
+    "keep_0_and_180_distinct": true
+  },
+  "C": {
+    "trained": true,
+    "elapsed_s": 230.37342619895935,
+    "estimate_s": 74.32288026809692,
+    "n_train_nets": 21669,
+    "n_validation_nets": 765,
+    "n_train_designs": 172,
+    "n_validation_designs": 19,
+    "common_width": 0.25,
+    "common_layer": "F.Cu",
+    "layer_names": [
+      "B.Cu",
+      "C1F",
+      "C3",
+      "C4B",
+      "Dessous",
+      "F.Cu",
+      "Front",
+      "GND",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "In5.Cu",
+      "In6.Cu",
+      "PWR",
+      "Top_layer",
+      "bottom_copper",
+      "bottom_cu",
+      "bottom_layer",
+      "top_copper",
+      "top_layer"
+    ],
+    "tune": {
+      "grid": [
+        {
+          "n_estimators": 60,
+          "cv_f1": 0.880611496967097
+        },
+        {
+          "n_estimators": 100,
+          "cv_f1": 0.8710946324884653
+        }
+      ],
+      "best": {
+        "n_estimators": 60,
+        "cv_f1": 0.880611496967097
+      }
+    },
+    "baseline_validation": {
+      "n_nets": 765,
+      "join_f1": 0.9424711942762692,
+      "width_mae": 0.12243390501319262,
+      "layer_acc": 0.7361477572559367,
+      "rf_join_f1": 0.9224458120377992,
+      "general_join_f1": 0.9694378899900373
+    },
+    "mean_join_f1": 0.8595999272204579,
+    "pass": false,
+    "linht": {
+      "n_nets": 187,
+      "join_f1": 0.9065401918343096,
+      "width_mae": 0.1033980682745378,
+      "layer_acc": 0.5085714285714286,
+      "rf_join_f1": 0.9050163906142167,
+      "general_join_f1": 1.0
+    },
+    "seeds": [
+      26,
+      27,
+      28
+    ],
+    "max_pads": 16,
+    "note": "Fully routed nets with 2 to 16 pads. The netlist fixes membership. The model predicts direct pad joins, width and layer."
+  }
+}

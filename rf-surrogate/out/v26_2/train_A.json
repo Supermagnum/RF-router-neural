@@ -1,0 +1,1199 @@
+{
+  "trained": true,
+  "elapsed_s": 423.65928411483765,
+  "estimate_s": 397.0416069030762,
+  "feature_names": [
+    "rf_path_length_mm",
+    "rf_path_length_mm_missing",
+    "bend_count",
+    "bend_count_missing",
+    "shuntC_via_min_mm",
+    "shuntC_via_min_mm_missing",
+    "shuntC_via_mean_mm",
+    "shuntC_via_mean_mm_missing",
+    "return_via_count_along_path",
+    "return_via_count_along_path_missing",
+    "return_via_min_mm",
+    "return_via_min_mm_missing",
+    "return_via_mean_mm",
+    "return_via_mean_mm_missing",
+    "ground_pour_gap_under_rf",
+    "ground_pour_gap_under_rf_missing",
+    "closest_LL_spacing_mm",
+    "closest_LL_spacing_mm_missing",
+    "stub_length_total_mm",
+    "stub_length_total_mm_missing",
+    "stub_count",
+    "stub_count_missing",
+    "Z_proxy_mean",
+    "Z_proxy_mean_missing",
+    "Z_proxy_std",
+    "Z_proxy_std_missing",
+    "inout_separation_mm",
+    "inout_separation_mm_missing",
+    "inductor_pair_min_mm",
+    "inductor_pair_min_mm_missing",
+    "inductor_pair_min_angle_deg",
+    "inductor_pair_min_angle_deg_missing",
+    "pa_to_match_mm",
+    "pa_to_match_mm_missing",
+    "pour_gap_proxy",
+    "pour_gap_proxy_missing",
+    "z50_width_rel_error",
+    "z50_width_rel_error_missing",
+    "n_segments",
+    "n_segments_missing",
+    "n_vias",
+    "n_vias_missing",
+    "n_footprints",
+    "n_footprints_missing",
+    "Z_step_count",
+    "Z_step_count_missing",
+    "Z_step_largest_ohm",
+    "Z_step_largest_ohm_missing",
+    "Z_step_sum_abs_ohm",
+    "Z_step_sum_abs_ohm_missing",
+    "Gamma_step_sum_abs",
+    "Gamma_step_sum_abs_missing",
+    "Gamma_step_max_abs",
+    "Gamma_step_max_abs_missing",
+    "beta_l_145MHz",
+    "beta_l_145MHz_missing",
+    "beta_l_435MHz",
+    "beta_l_435MHz_missing",
+    "Z_step_pos_beta_l_145_mean",
+    "Z_step_pos_beta_l_145_mean_missing",
+    "Z_step_pos_beta_l_435_mean",
+    "Z_step_pos_beta_l_435_mean_missing",
+    "stub_beta_l_145MHz",
+    "stub_beta_l_145MHz_missing",
+    "stub_beta_l_435MHz",
+    "stub_beta_l_435MHz_missing",
+    "pad_Z_step_count",
+    "pad_Z_step_count_missing",
+    "via_Z_step_count",
+    "via_Z_step_count_missing",
+    "width_Z_step_count",
+    "width_Z_step_count_missing",
+    "band_covers_145",
+    "band_covers_145_missing",
+    "band_covers_870",
+    "band_covers_870_missing",
+    "abs_S11_ideal_145",
+    "abs_S11_ideal_145_missing",
+    "abs_S11_ideal_870",
+    "abs_S11_ideal_870_missing",
+    "width_mm",
+    "width_mm_missing",
+    "Z_proxy_min",
+    "Z_proxy_min_missing",
+    "Z_proxy_max",
+    "Z_proxy_max_missing"
+  ],
+  "n_train": 4422,
+  "n_validation": 775,
+  "n_linht": 166,
+  "n_train_designs": 27,
+  "n_validation_designs": 7,
+  "seeds": [
+    26,
+    27,
+    28
+  ],
+  "lgbm_tune": {
+    "grid": [
+      {
+        "n_estimators": 80,
+        "max_depth": 4,
+        "cv_mae": 0.5980238097590319
+      },
+      {
+        "n_estimators": 120,
+        "max_depth": 5,
+        "cv_mae": 0.6262597829413127
+      },
+      {
+        "n_estimators": 160,
+        "max_depth": 6,
+        "cv_mae": 0.6454736551773125
+      }
+    ],
+    "best": {
+      "n_estimators": 80,
+      "max_depth": 4,
+      "cv_mae": 0.5980238097590319
+    }
+  },
+  "mlp_tune": {
+    "grid": [
+      {
+        "hidden": [
+          64,
+          32
+        ],
+        "cv_mae": 1.040815062002839
+      },
+      {
+        "hidden": [
+          96,
+          48
+        ],
+        "cv_mae": 1.1129542898133804
+      }
+    ],
+    "best": {
+      "hidden": [
+        64,
+        32
+      ],
+      "cv_mae": 1.040815062002839
+    }
+  },
+  "median_validation": {
+    "per_band": {
+      "145": {
+        "S11_dB": {
+          "n": 745,
+          "mae": 0.0031824600673744465
+        },
+        "S21_dB": {
+          "n": 745,
+          "mae": 0.11240579520428351
+        },
+        "SWR": {
+          "n": 745,
+          "mae": 6.182580904998152
+        }
+      },
+      "435": {
+        "S11_dB": {
+          "n": 745,
+          "mae": 0.17896258930046263
+        },
+        "S21_dB": {
+          "n": 745,
+          "mae": 0.11281940576971433
+        },
+        "SWR": {
+          "n": 745,
+          "mae": 0.19600861625914795
+        }
+      },
+      "870": {
+        "S11_dB": {
+          "n": 745,
+          "mae": 0.10817370939335429
+        },
+        "S21_dB": {
+          "n": 745,
+          "mae": 0.5815237583384443
+        },
+        "SWR": {
+          "n": 745,
+          "mae": 3.7201804349810925
+        }
+      },
+      "1270": {
+        "S11_dB": {
+          "n": 622,
+          "mae": 0.06408961583873246
+        },
+        "S21_dB": {
+          "n": 622,
+          "mae": 0.4121287362925917
+        },
+        "SWR": {
+          "n": 622,
+          "mae": 3.531092051978771
+        }
+      },
+      "1296": {
+        "S11_dB": {
+          "n": 622,
+          "mae": 0.07060535092042308
+        },
+        "S21_dB": {
+          "n": 622,
+          "mae": 0.43456111495769817
+        },
+        "SWR": {
+          "n": 622,
+          "mae": 3.5215142304039055
+        }
+      },
+      "1305": {
+        "S11_dB": {
+          "n": 745,
+          "mae": 0.08913295827863564
+        },
+        "S21_dB": {
+          "n": 745,
+          "mae": 0.5069803148073266
+        },
+        "SWR": {
+          "n": 745,
+          "mae": 4.096275922579825
+        }
+      }
+    },
+    "mean_mae": 0.22157211117610962,
+    "swr_mae": 3.54214732181856,
+    "n": 8448
+  },
+  "lgbm_validation_seeds": [
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.2470601780697271
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.0383910332915904
+          },
+          "SWR": {
+            "n": 744,
+            "mae": 98.60901731798262
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.054398808528657215
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.3344261724838798
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.060500031713058844
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.019756062759079814
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.11301819001983943
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.7763968057666101
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.023032546480875004
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3494751252393599
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.3764687101317872
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.025129747791686287
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3464151176078138
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.3231298559875413
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.028205424641807024
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.36236894851649687
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 1.3054794542530335
+          }
+        }
+      },
+      "mean_mae": 0.2485832348165516,
+      "swr_mae": 18.148313883506077,
+      "n": 8448
+    },
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.2470601780697271
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.0383910332915889
+          },
+          "SWR": {
+            "n": 744,
+            "mae": 98.60901731798258
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.054398808528657215
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.33442617248387924
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.060500031713058844
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.019756062759079814
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.11301819001983943
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.7763968057666101
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.023032546480875028
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3494751252393621
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.3764687101317856
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.02512974779168632
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3464151176078138
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.323129855987543
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.028205424641807062
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.3623689485164947
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 1.3054794542530361
+          }
+        }
+      },
+      "mean_mae": 0.2485832348165514,
+      "swr_mae": 18.14831388350607,
+      "n": 8448
+    },
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.2470601780697271
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.0383910332915889
+          },
+          "SWR": {
+            "n": 744,
+            "mae": 98.60901731798258
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.054398808528657215
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.33442617248387924
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.060500031713058844
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.019756062759079814
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.11301819001983689
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.7763968057666101
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.023032546480875004
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3494751252393621
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.3764687101317872
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.02512974779168632
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3464151176078138
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.323129855987543
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.028205424641807062
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.36236894851649687
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 1.3054794542530361
+          }
+        }
+      },
+      "mean_mae": 0.24858323481655134,
+      "swr_mae": 18.14831388350607,
+      "n": 8448
+    }
+  ],
+  "mlp_validation_seeds": [
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.32487946944312457
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.0328830659099881
+          },
+          "SWR": {
+            "n": 708,
+            "mae": 125.09772030548379
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.07432472720934621
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.6927908360383378
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.07756715484045952
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.04108368302301193
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.19451167056745233
+          },
+          "SWR": {
+            "n": 742,
+            "mae": 5.51096619932168
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.03257266967633984
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.4035946810506989
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 2.1407813369167523
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.03401906187086831
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3712370984540409
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 2.0792348022356446
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.0474503276685551
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.43375370523253526
+          },
+          "SWR": {
+            "n": 744,
+            "mae": 3.614178337052786
+          }
+        }
+      },
+      "mean_mae": 0.312549141840449,
+      "swr_mae": 23.435311773333833,
+      "n": 8448
+    },
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.30029802993999427
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.2926198296684612
+          },
+          "SWR": {
+            "n": 715,
+            "mae": 159.33691303846092
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.06566516012902229
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.5279238779152964
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.0687530704063143
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.043623746145821485
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.22675943854530356
+          },
+          "SWR": {
+            "n": 744,
+            "mae": 2.333197532565745
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.03128159639498651
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.36034539541528593
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.9623871668765978
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.030520129448532246
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3995208105624468
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 1.6958418544555571
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.0517383520568962
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.6047739303312704
+          },
+          "SWR": {
+            "n": 741,
+            "mae": 8.342311675900106
+          }
+        }
+      },
+      "mean_mae": 0.33505708041171967,
+      "swr_mae": 29.641939419262773,
+      "n": 8448
+    },
+    {
+      "per_band": {
+        "145": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.2995281621716319
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 1.088985077872743
+          },
+          "SWR": {
+            "n": 728,
+            "mae": 123.56337822047254
+          }
+        },
+        "435": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.0783155514696253
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.6809396644901823
+          },
+          "SWR": {
+            "n": 745,
+            "mae": 0.08003600517121134
+          }
+        },
+        "870": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.06321707993151852
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.20828901228450103
+          },
+          "SWR": {
+            "n": 741,
+            "mae": 1.4304077943430167
+          }
+        },
+        "1270": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.03382052307506954
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.3928418843409688
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 2.209327104303619
+          }
+        },
+        "1296": {
+          "S11_dB": {
+            "n": 622,
+            "mae": 0.0347424695021347
+          },
+          "S21_dB": {
+            "n": 622,
+            "mae": 0.46949889819859475
+          },
+          "SWR": {
+            "n": 622,
+            "mae": 2.006357450628811
+          }
+        },
+        "1305": {
+          "S11_dB": {
+            "n": 745,
+            "mae": 0.044389755301387765
+          },
+          "S21_dB": {
+            "n": 745,
+            "mae": 0.48374267130105103
+          },
+          "SWR": {
+            "n": 743,
+            "mae": 1.8767767477194748
+          }
+        }
+      },
+      "mean_mae": 0.32846121500538555,
+      "swr_mae": 22.635158119659202,
+      "n": 8448
+    }
+  ],
+  "lgbm_mean_mae": 0.24858323481655142,
+  "mlp_mean_mae": 0.3253558124191847,
+  "baseline_mae": 0.22157211117610962,
+  "lgbm_pass": false,
+  "mlp_pass": false,
+  "v23_measured": {
+    "ok": true,
+    "n_validation": 775,
+    "n_scored": 417,
+    "n_missing_measured": 358,
+    "n_in_v23_training": 354,
+    "any_in_v23_training": true,
+    "holdout_repos": [
+      "alicjamusial/LNA",
+      "cfbird/ULNA-Lband-2S"
+    ],
+    "note": "v23_measured predicts family-anchor deltas. Absolute S is reconstructed as anchor plus predicted delta.",
+    "per_band": {
+      "145": {
+        "S11_dB": {
+          "n": 417,
+          "mae": 0.0020022721897987026
+        },
+        "S21_dB": {
+          "n": 417,
+          "mae": 0.01899540780649054
+        }
+      },
+      "435": {
+        "S11_dB": {
+          "n": 417,
+          "mae": 0.03187401711158571
+        },
+        "S21_dB": {
+          "n": 417,
+          "mae": 0.02504902251644821
+        }
+      },
+      "870": {
+        "S11_dB": {
+          "n": 417,
+          "mae": 0.013797549429282439
+        },
+        "S21_dB": {
+          "n": 417,
+          "mae": 0.0871833333891307
+        }
+      },
+      "1296": {
+        "S11_dB": {
+          "n": 301,
+          "mae": 0.017708562477833825
+        },
+        "S21_dB": {
+          "n": 301,
+          "mae": 0.09495420213872438
+        }
+      }
+    },
+    "mean_mae": 0.03495923336604544
+  },
+  "linht_lgbm": {
+    "per_band": {
+      "145": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.6554211937212582
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 2.7285084051881827
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 156.9626191797326
+        }
+      },
+      "435": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.09372507604549722
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.7383717182516631
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 0.10937518030799531
+        }
+      },
+      "870": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.017135191847078898
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.11531419623809026
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 0.8408006412797482
+        }
+      },
+      "1270": {
+        "S11_dB": {
+          "n": 62,
+          "mae": 0.022219412323869554
+        },
+        "S21_dB": {
+          "n": 62,
+          "mae": 0.12071470443829786
+        },
+        "SWR": {
+          "n": 62,
+          "mae": 1.072706656296703
+        }
+      },
+      "1296": {
+        "S11_dB": {
+          "n": 62,
+          "mae": 0.026865725183707608
+        },
+        "S21_dB": {
+          "n": 62,
+          "mae": 0.2134153383073228
+        },
+        "SWR": {
+          "n": 62,
+          "mae": 1.1572879048108082
+        }
+      },
+      "1305": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.04418831664601212
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.6351835512313343
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 1.5966848692124713
+        }
+      }
+    },
+    "mean_mae": 0.5424757895129728,
+    "swr_mae": 33.618861877531835,
+    "n": 1536
+  },
+  "linht_mlp": {
+    "per_band": {
+      "145": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.6720598018943672
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 2.7012613955247833
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 156.52116757818894
+        }
+      },
+      "435": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.07484222848049234
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.8176081264793167
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 0.08559539990573757
+        }
+      },
+      "870": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.021711619370824727
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.12087277555542138
+        },
+        "SWR": {
+          "n": 161,
+          "mae": 1.0043055404936214
+        }
+      },
+      "1270": {
+        "S11_dB": {
+          "n": 62,
+          "mae": 0.03298781553140418
+        },
+        "S21_dB": {
+          "n": 62,
+          "mae": 0.21830409547432075
+        },
+        "SWR": {
+          "n": 62,
+          "mae": 1.7053628115630626
+        }
+      },
+      "1296": {
+        "S11_dB": {
+          "n": 62,
+          "mae": 0.03721685371408934
+        },
+        "S21_dB": {
+          "n": 62,
+          "mae": 0.2581569513356479
+        },
+        "SWR": {
+          "n": 62,
+          "mae": 1.7712553091434138
+        }
+      },
+      "1305": {
+        "S11_dB": {
+          "n": 161,
+          "mae": 0.052629976768069076
+        },
+        "S21_dB": {
+          "n": 161,
+          "mae": 0.6551186866527966
+        },
+        "SWR": {
+          "n": 160,
+          "mae": 1.7175830819936013
+        }
+      }
+    },
+    "mean_mae": 0.5583242947411042,
+    "swr_mae": 33.72326681629139,
+    "n": 1536
+  },
+  "models": {
+    "lgbm": {
+      "26": {
+        "145": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_145_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_145_seed26.txt"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_435_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_435_seed26.txt"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_870_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_870_seed26.txt"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1270_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1270_seed26.txt"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1296_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1296_seed26.txt"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1305_seed26.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1305_seed26.txt"
+        }
+      },
+      "27": {
+        "145": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_145_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_145_seed27.txt"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_435_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_435_seed27.txt"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_870_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_870_seed27.txt"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1270_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1270_seed27.txt"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1296_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1296_seed27.txt"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1305_seed27.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1305_seed27.txt"
+        }
+      },
+      "28": {
+        "145": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_145_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_145_seed28.txt"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_435_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_435_seed28.txt"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_870_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_870_seed28.txt"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1270_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1270_seed28.txt"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1296_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1296_seed28.txt"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/lgbm_S11_dB_1305_seed28.txt",
+          "S21_dB": "models/v26_2/A/lgbm_S21_dB_1305_seed28.txt"
+        }
+      }
+    },
+    "mlp": {
+      "26": {
+        "145": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_145_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_145_seed26.npz"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_435_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_435_seed26.npz"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_870_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_870_seed26.npz"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1270_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1270_seed26.npz"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1296_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1296_seed26.npz"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1305_seed26.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1305_seed26.npz"
+        }
+      },
+      "27": {
+        "145": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_145_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_145_seed27.npz"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_435_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_435_seed27.npz"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_870_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_870_seed27.npz"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1270_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1270_seed27.npz"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1296_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1296_seed27.npz"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1305_seed27.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1305_seed27.npz"
+        }
+      },
+      "28": {
+        "145": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_145_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_145_seed28.npz"
+        },
+        "435": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_435_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_435_seed28.npz"
+        },
+        "870": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_870_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_870_seed28.npz"
+        },
+        "1270": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1270_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1270_seed28.npz"
+        },
+        "1296": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1296_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1296_seed28.npz"
+        },
+        "1305": {
+          "S11_dB": "models/v26_2/A/mlp_S11_dB_1305_seed28.npz",
+          "S21_dB": "models/v26_2/A/mlp_S21_dB_1305_seed28.npz"
+        }
+      }
+    }
+  },
+  "curve_png": "out/v26_2/curves/A_mlp_loss.png"
+}

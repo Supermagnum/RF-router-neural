@@ -1,0 +1,34 @@
+{
+  "data": "v26_2_clean",
+  "split_checksum": "fd63927a7d3178fd180048caf0e7eb94e0cbc0a115d6a67a37dbf9b5ddb5ae44",
+  "seeds": [
+    26,
+    27,
+    28
+  ],
+  "A_lgbm": {
+    "pass": false,
+    "label": "experimental, did not beat the baseline",
+    "mean_mae": 0.24858323481655142,
+    "baseline_mae": 0.22157211117610962
+  },
+  "A_mlp": {
+    "pass": false,
+    "label": "experimental, did not beat the baseline",
+    "mean_mae": 0.3253558124191847,
+    "baseline_mae": 0.22157211117610962
+  },
+  "B": {
+    "pass": false,
+    "label": "experimental, did not beat the baseline",
+    "mean_pos_mae_mm": 29.207059824252468,
+    "neighbor_mae_mm": 20.081798001472905,
+    "v24_mae_mm": 39.060413023517725
+  },
+  "C": {
+    "pass": false,
+    "label": "experimental, did not beat the baseline",
+    "mean_join_f1": 0.8595999272204579,
+    "baseline_join_f1": 0.9424711942762692
+  }
+}

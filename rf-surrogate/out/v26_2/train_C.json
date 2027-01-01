@@ -1,0 +1,118 @@
+{
+  "trained": true,
+  "elapsed_s": 230.37342619895935,
+  "estimate_s": 74.32288026809692,
+  "n_train_nets": 21669,
+  "n_validation_nets": 765,
+  "n_train_designs": 172,
+  "n_validation_designs": 19,
+  "common_width": 0.25,
+  "common_layer": "F.Cu",
+  "layer_names": [
+    "B.Cu",
+    "C1F",
+    "C3",
+    "C4B",
+    "Dessous",
+    "F.Cu",
+    "Front",
+    "GND",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "In5.Cu",
+    "In6.Cu",
+    "PWR",
+    "Top_layer",
+    "bottom_copper",
+    "bottom_cu",
+    "bottom_layer",
+    "top_copper",
+    "top_layer"
+  ],
+  "tune": {
+    "grid": [
+      {
+        "n_estimators": 60,
+        "cv_f1": 0.880611496967097
+      },
+      {
+        "n_estimators": 100,
+        "cv_f1": 0.8710946324884653
+      }
+    ],
+    "best": {
+      "n_estimators": 60,
+      "cv_f1": 0.880611496967097
+    }
+  },
+  "baseline_validation": {
+    "n_nets": 765,
+    "join_f1": 0.9424711942762692,
+    "width_mae": 0.12243390501319262,
+    "layer_acc": 0.7361477572559367,
+    "rf_join_f1": 0.9224458120377992,
+    "general_join_f1": 0.9694378899900373
+  },
+  "validation_seeds": [
+    {
+      "n_nets": 765,
+      "join_f1": 0.8595999272204579,
+      "width_mae": 0.13967054559428077,
+      "layer_acc": 0.5646437994722955,
+      "rf_join_f1": 0.8434650528949068,
+      "general_join_f1": 0.8813275647324728
+    },
+    {
+      "n_nets": 765,
+      "join_f1": 0.8595999272204579,
+      "width_mae": 0.13967054559428077,
+      "layer_acc": 0.5646437994722955,
+      "rf_join_f1": 0.8434650528949068,
+      "general_join_f1": 0.8813275647324728
+    },
+    {
+      "n_nets": 765,
+      "join_f1": 0.8595999272204579,
+      "width_mae": 0.13967054559428077,
+      "layer_acc": 0.4841688654353562,
+      "rf_join_f1": 0.8434650528949068,
+      "general_join_f1": 0.8813275647324728
+    }
+  ],
+  "mean_join_f1": 0.8595999272204579,
+  "pass": false,
+  "linht": {
+    "n_nets": 187,
+    "join_f1": 0.9065401918343096,
+    "width_mae": 0.1033980682745378,
+    "layer_acc": 0.5085714285714286,
+    "rf_join_f1": 0.9050163906142167,
+    "general_join_f1": 1.0
+  },
+  "models": [
+    {
+      "join": "models/v26_2/C/lgbm_join_seed26.txt",
+      "width": "models/v26_2/C/lgbm_width_seed26.txt",
+      "layer": "models/v26_2/C/lgbm_layer_seed26.txt"
+    },
+    {
+      "join": "models/v26_2/C/lgbm_join_seed27.txt",
+      "width": "models/v26_2/C/lgbm_width_seed27.txt",
+      "layer": "models/v26_2/C/lgbm_layer_seed27.txt"
+    },
+    {
+      "join": "models/v26_2/C/lgbm_join_seed28.txt",
+      "width": "models/v26_2/C/lgbm_width_seed28.txt",
+      "layer": "models/v26_2/C/lgbm_layer_seed28.txt"
+    }
+  ],
+  "seeds": [
+    26,
+    27,
+    28
+  ],
+  "max_pads": 16,
+  "note": "Fully routed nets with 2 to 16 pads. The netlist fixes membership. The model predicts direct pad joins, width and layer."
+}
