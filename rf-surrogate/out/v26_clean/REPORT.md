@@ -101,9 +101,9 @@ Source links and credits are in `data/v26_clean/licences.json`. There are 101 cr
 
 GitHub branch `netlist-placement` received the rebuild scripts, split, manifests and reports. Large graphs, RF records and sample placements went to Hugging Face only.
 
-GitHub data commit: https://github.com/Supermagnum/RF-router-neural/commit/e06719040296dae6892a8515ddff29548b2448d9
+GitHub branch: https://github.com/Supermagnum/RF-router-neural/tree/netlist-placement
 
-GitHub report commit: https://github.com/Supermagnum/RF-router-neural/commit/fc55c2eff553b978662b4490be7f341571b80828
+GitHub data commit: https://github.com/Supermagnum/RF-router-neural/commit/e06719040296dae6892a8515ddff29548b2448d9
 
 Hugging Face dataset commit: https://huggingface.co/datasets/Supermag/rf-surrogate-openems/commit/5d086690a80c586749d84e67e72ce360933e12fe
 
@@ -113,7 +113,7 @@ Published files were scanned for tokens, passwords, private absolute paths and p
 
 ## Download confirmation
 
-GitHub `netlist-placement` was cloned into a temporary folder. The committed code, split, manifest and report files matched the local checksums. The first clone was commit `e06719040296dae6892a8515ddff29548b2448d9`. After this report was committed, a second clone of `fc55c2eff553b978662b4490be7f341571b80828` matched the report checksum. Large graph files are not on GitHub.
+GitHub `netlist-placement` was cloned into a temporary folder. The committed code, split, manifest and report files matched the local checksums. The first clone was commit `e06719040296dae6892a8515ddff29548b2448d9`. A later clone of the report commits matched the report checksum. Large graph files are not on GitHub.
 
 Hugging Face `v26_clean/` was downloaded into a temporary folder. Local files: 11091. Downloaded files: 11091. Missing: 0. Extra: 0. Checksum mismatches: 0. The downloaded split, manifests, 360 graphs, 5363 RF records and 5363 sample placements loaded.
 
