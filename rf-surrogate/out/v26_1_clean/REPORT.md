@@ -583,13 +583,15 @@ GitHub net restore commit: https://github.com/Supermagnum/RF-router-neural/commi
 
 GitHub RF exclusion commit: https://github.com/Supermagnum/RF-router-neural/commit/c0702df5e162b1a8ea612edf1bca22537733a606
 
+GitHub report commit: https://github.com/Supermagnum/RF-router-neural/commit/d4a5253287fc6f7a2fa926bec6d0307d132e69ea
+
 Hugging Face dataset commit: https://huggingface.co/datasets/Supermag/rf-surrogate-openems/commit/29e5964c13d68c3c2898286f3399d04134999ce1
 
 The dataset remains public. Existing Hub files were left in place, including `v26_clean/`. `data/v26_1_clean/` was uploaded as the new folder `v26_1_clean/`. Graph files and `manifest_boards.json` that had been uploaded before the RF exclusion fix were replaced inside that new folder only. The dataset card says that `v26_1_clean` replaces `v26_clean` and why. It also says that LinHT-hw and ST04-quad-mixer are CC BY-NC-SA 4.0 (non-commercial).
 
 ## Download confirmation
 
-GitHub `netlist-placement` was cloned into a temporary folder. The committed code, split and manifest files matched the local checksums. The clone was commit `c0702df5e162b1a8ea612edf1bca22537733a606`. Large graph files are not on GitHub.
+GitHub `netlist-placement` was cloned into a temporary folder. The committed code, split and manifest files matched the local checksums. The first clone was commit `c0702df5e162b1a8ea612edf1bca22537733a606`. A later clone of the report commit `d4a5253287fc6f7a2fa926bec6d0307d132e69ea` matched the report checksum `36d744d061c2d78a9b8bad2285080ae49c1eb6e57f92befab038dda723e56dd4`. Large graph files are not on GitHub.
 
 Hugging Face `v26_1_clean/` was downloaded into a temporary folder. Local files: 11091. Downloaded files: 11091. Missing: 0. Extra: 0. Checksum mismatches: 0. The downloaded split, 360 graphs, 5363 RF records and 5363 sample placements loaded. The existing RF loader loaded 5269 rows. The existing placement loader loaded 341 graphs. The v26_1 loader loaded 342 graphs and listed the 18 remaining loader failures.
 
