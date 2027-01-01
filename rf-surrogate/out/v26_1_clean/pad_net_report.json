@@ -1,0 +1,293 @@
+{
+  "n_written": 5363,
+  "totals": {
+    "kept_net": 2036692,
+    "null_before": 376802,
+    "unconnected": 300076,
+    "mechanical": 4598,
+    "restored": 72128
+  },
+  "examples": {
+    "restored": [
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "C300",
+        "pad": "2",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "C301",
+        "pad": "2",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "L302",
+        "pad": "2",
+        "net": "/RF Front-End/TR_V2"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "2",
+        "net": "+1V0_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "3",
+        "net": "+1V0_PG"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "4",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "8",
+        "net": "+1V5"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "6",
+        "net": "+1V5_PG"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U4",
+        "pad": "9",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "2",
+        "net": "+1V0_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "3",
+        "net": "+1V5_PG"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "4",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "8",
+        "net": "+1V8"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "6",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U5",
+        "pad": "9",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "C302",
+        "pad": "2",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "C303",
+        "pad": "2",
+        "net": "+1V35_EN"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "L303",
+        "pad": "1",
+        "net": "+3V3A"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U2",
+        "pad": "2",
+        "net": "Net-(U2-VIN)"
+      },
+      {
+        "sample_id": "mangobanaani_cirradio__uhf_fe__v21_anchor_0__06f1ae56",
+        "ref": "U2",
+        "pad": "3",
+        "net": "+1V35_EN"
+      }
+    ],
+    "no_connect": [
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U4",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U4",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U4",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U4",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U4",
+        "pad": "13"
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U3",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U3",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U3",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U3",
+        "pad": ""
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "J7",
+        "pad": "MP"
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "J7",
+        "pad": "MP"
+      },
+      {
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac",
+        "ref": "U7",
+        "pad": ""
+      }
+    ],
+    "mechanical": [
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J12",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J12",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J14",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J14",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J14",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J14",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J14",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J2",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b",
+        "ref": "J2",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1",
+        "ref": "J12",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1",
+        "ref": "J12",
+        "pad": ""
+      },
+      {
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1",
+        "ref": "J14",
+        "pad": ""
+      }
+    ],
+    "unmatched": []
+  },
+  "source_load": {
+    "refs/new_sources/anyleaf_elrs/kicad files/dual radio pcb.kicad_pcb": "pcbnew",
+    "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb": "pcbnew",
+    "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb": "pcbnew",
+    "out/campaign_v22/alias_pcbs/openlst_hw.kicad_pcb": "pcbnew",
+    "refs/new_sources/adsbee/kicad/prototyping/proto_ads_bee_rf_board/proto_ads_bee_rf_board.kicad_pcb": "pcbnew",
+    "refs/new_sources/adsbee/kicad/prototyping/proto_lna_board/proto_lna_board.kicad_pcb": "pcbnew",
+    "refs/new_sources/adsbee/kicad/prototyping/saw_eval_board/saw_eval_board.kicad_pcb": "pcbnew",
+    "refs/new_sources/sts1_rf_module/rf_module/rf_module.kicad_pcb": "pcbnew",
+    "refs/new_sources/kv4p_ht/pcb/filter-test-boards/MiniCircuits-LTCC/MiniCircuits-LTCC.kicad_pcb": "pcbnew",
+    "refs/new_sources/kv4p_ht/pcb/v2.0e/kv4p-ht/kv4p-ht.kicad_pcb": "pcbnew",
+    "refs/WA1CYB__SDR_Gen2/AMSAT_SDR.kicad_pcb": "pcbnew",
+    "refs/Zachnad0__KICAD_VHF-FM-2m-TxRx-STM32/VHF-FM-2m-TxRx-STM32.kicad_pcb": "pcbnew",
+    "refs/new_sources/alicjamusial_lna/lna/lna.kicad_pcb": "pcbnew",
+    "refs/new_sources/ulna_lband/hardware/ULNA_Lband_2S/ULNA_Lband_2S.kicad_pcb": "pcbnew",
+    "refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb": "pcbnew",
+    "refs/new_sources/hackrf/hardware/hackrf-one/hackrf-one.kicad_pcb": "pcbnew",
+    "refs/new_sources/satnogs_comms/satnogs-comms.kicad_pcb": "pcbnew",
+    "refs/maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb": "pcbnew",
+    "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb": "parser",
+    "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb": "pcbnew",
+    "refs/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb": "pcbnew",
+    "out/campaign_v22/alias_pcbs/limerfe_1v31.kicad_pcb": "pcbnew",
+    "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb": "pcbnew",
+    "refs/new_sources/pocketsdr/FE_8CH/HW/div_4px2/div_4px2.kicad_pcb": "pcbnew",
+    "refs/new_sources/pocketsdr/FE_2CH/HW/v2.3/pocket_sdr_v2.3.kicad_pcb": "pcbnew",
+    "refs/new_sources/pocketsdr/FE_8CH/HW/v4.1/v4.1.kicad_pcb": "pcbnew",
+    "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb": "pcbnew",
+    "refs/simonyiszk__70cm_preamp/70cm_preamp.kicad_pcb": "pcbnew",
+    "refs/tejeez__rf-frontends/70cm_2W_PA/70cm_pa.kicad_pcb": "pcbnew",
+    "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb": "pcbnew",
+    "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb": "pcbnew",
+    "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb": "pcbnew"
+  }
+}

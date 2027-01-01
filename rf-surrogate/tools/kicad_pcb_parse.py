@@ -73,6 +73,53 @@ def _prop(node: list[Any], key: str, default: Any = None) -> Any:
     return default
 
 
+def collect_nets(tree: list[Any]) -> tuple[dict[int, str], dict[str, int]]:
+    """Build a net table from numbered and name-only KiCad net forms.
+
+    KiCad 10 boards (version 20260206) store nets by name only: (net "GND"),
+    with no numbered net list. Older boards use (net <id> "name").
+    """
+    nets: dict[int, str] = {}
+    name_to_id: dict[str, int] = {}
+    name_only: list[str] = []
+    for n in _find_all(tree, "net"):
+        if not isinstance(n, list) or len(n) < 2:
+            continue
+        if len(n) >= 3:
+            try:
+                nid = int(n[1])
+            except (TypeError, ValueError):
+                name = str(n[1])
+                if name and name not in name_only:
+                    name_only.append(name)
+                continue
+            name = str(n[2])
+            nets[nid] = name
+            if name:
+                name_to_id[name] = nid
+        else:
+            token = str(n[1])
+            try:
+                nid = int(token)
+            except (TypeError, ValueError):
+                if token and token not in name_only:
+                    name_only.append(token)
+                continue
+            nets.setdefault(nid, nets.get(nid, ""))
+    next_id = (max(nets) + 1) if nets else 1
+    if 0 not in nets:
+        nets[0] = ""
+    for name in name_only:
+        if name in name_to_id:
+            continue
+        while next_id in nets:
+            next_id += 1
+        name_to_id[name] = next_id
+        nets[next_id] = name
+        next_id += 1
+    return nets, name_to_id
+
+
 def _net_id(
     node: list[Any],
     default: int = -1,
@@ -84,7 +131,8 @@ def _net_id(
 
     Newer KiCad boards (e.g. version 20260206) often use name-only (net \"RF_OUT\")
     on pads/segments/vias with no numeric net table. When name_to_id is provided,
-    string nets are assigned stable integer ids.
+    string nets are assigned stable integer ids. A two-token (net ...) is always
+    treated as a name, even when the name is numeric.
     """
     for ch in node[1:]:
         if isinstance(ch, list) and ch and ch[0] == "net":
@@ -95,10 +143,15 @@ def _net_id(
                 return int(token)
             except (TypeError, ValueError):
                 name = str(token)
+                if not name:
+                    return default
                 if name_to_id is None:
                     return default
                 if name not in name_to_id:
-                    nid = (max(name_to_id.values()) + 1) if name_to_id else 0
+                    used = list(name_to_id.values())
+                    if nets:
+                        used.extend(nets.keys())
+                    nid = (max(used) + 1) if used else 1
                     name_to_id[name] = nid
                     if nets is not None:
                         nets[nid] = name
@@ -159,18 +212,7 @@ def _board_from_tree(tree: list[Any], path: str) -> Board:
         if t is not None:
             thickness = float(t)
 
-    nets: dict[int, str] = {}
-    name_to_id: dict[str, int] = {}
-    # Top-level numeric net table when present: (net <id> "name")
-    for n in _find_all(tree, "net"):
-        if len(n) >= 3:
-            try:
-                nid = int(n[1])
-                name = str(n[2])
-                nets[nid] = name
-                name_to_id[name] = nid
-            except (TypeError, ValueError):
-                pass
+    nets, name_to_id = collect_nets(tree)
 
     fps: list[Footprint] = []
     for ch in tree[1:]:
@@ -931,9 +973,14 @@ def attach_pcbnew_geometry(board_rec: dict[str, Any], path: Path) -> dict[str, A
             pad["lx_mm"] = lx
             pad["ly_mm"] = ly
             try:
-                pad["net_name"] = kp.GetNetname() or ""
+                kname = kp.GetNetname() or ""
             except Exception:
-                pass
+                kname = ""
+            # Keep a parser net name when pcbnew returns an empty name.
+            if kname:
+                pad["net_name"] = kname
+            elif not pad.get("net_name"):
+                pad["net_name"] = ""
         layer = pcbnew.B_CrtYd if fp.IsFlipped() else pcbnew.F_CrtYd
         rings = _polyset_rings(fp.GetCourtyard(layer))
         if not rings:
@@ -976,17 +1023,7 @@ def load_place_board(path: Path) -> dict[str, Any]:
     if "(footprint " not in text and "(module " in text:
         text = text.replace("(module ", "(footprint ")
     tree = parse_pcb_text(text)
-    nets: dict[int, str] = {}
-    name_to_id: dict[str, int] = {}
-    for n in _find_all(tree, "net"):
-        if len(n) >= 3:
-            try:
-                nid = int(n[1])
-                name = str(n[2])
-                nets[nid] = name
-                name_to_id[name] = nid
-            except (TypeError, ValueError):
-                pass
+    nets, name_to_id = collect_nets(tree)
 
     parts: list[dict[str, Any]] = []
     for ch in tree[1:]:
@@ -1019,7 +1056,7 @@ def load_place_board(path: Path) -> dict[str, Any]:
                 if isinstance(pch, list) and pch and pch[0] == "net":
                     if len(pch) >= 3:
                         net_name = str(pch[2])
-                    elif len(pch) == 2 and not str(pch[1]).isdigit():
+                    elif len(pch) == 2 and not str(pch[1]).lstrip("-").isdigit():
                         net_name = str(pch[1])
             sx, sy = _size_xy(pad)
             copper_dx, copper_dy, copper_sx, copper_sy = _custom_copper_box(pad, sx, sy)

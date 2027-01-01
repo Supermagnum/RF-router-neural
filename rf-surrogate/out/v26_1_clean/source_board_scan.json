@@ -1,0 +1,725 @@
+{
+  "n_manifest": 360,
+  "n_manifest_mismatch": 0,
+  "manifest_mismatches": [],
+  "n_refs": 139,
+  "n_ref_mismatch": 1,
+  "ref_mismatches": [
+    {
+      "kind": "source",
+      "pcb": "refs/new_sources/ulna_lband/hardware/ULNA_Lband_2S/ULNA_Lband_2S.kicad_pcb",
+      "raw": {
+        "version": "20240108",
+        "pads": 173,
+        "pads_with_net": 169,
+        "name_only_pad_nets": 0,
+        "numbered_pad_nets": 169
+      },
+      "source_how": "pcbnew",
+      "source_pads": 173,
+      "source_pads_with_net": 106,
+      "graph_pads": 173,
+      "graph_pads_with_net": 106,
+      "in_manifest": true,
+      "error": null,
+      "reason": "raw_vs_loaded_pad_net_count"
+    }
+  ],
+  "name_only_boards": [
+    {
+      "pcb": "out/v24_netplace/boards/boddeke__loox-rf/pcb/loox_tx.kicad_pcb",
+      "file": "out/v24_netplace/boards/boddeke__loox-rf/pcb/loox_tx.kicad_pcb",
+      "name_only_pad_nets": 21,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad-xiao/rf_cc1101_v2.kicad_pcb",
+      "file": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad-xiao/rf_cc1101_v2.kicad_pcb",
+      "name_only_pad_nets": 16,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad/rf_cc1101_v2.kicad_pcb",
+      "file": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad/rf_cc1101_v2.kicad_pcb",
+      "name_only_pad_nets": 16,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb/kicad/rf_cc1101.kicad_pcb",
+      "file": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb/kicad/rf_cc1101.kicad_pcb",
+      "name_only_pad_nets": 36,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/DJ2RF__DoppelLoraModul-RaspberryPi-HAT/DoppelLoraModulauf Raspi.kicad_pcb",
+      "file": "out/v24_netplace/boards/DJ2RF__DoppelLoraModul-RaspberryPi-HAT/DoppelLoraModulauf Raspi.kicad_pcb",
+      "name_only_pad_nets": 84,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+      "file": "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+      "name_only_pad_nets": 45,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/tp4_buffer/tp4_buffer.kicad_pcb",
+      "file": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/tp4_buffer/tp4_buffer.kicad_pcb",
+      "name_only_pad_nets": 54,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v1/pen-mixer.kicad_pcb",
+      "file": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v1/pen-mixer.kicad_pcb",
+      "name_only_pad_nets": 103,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/pen-mixer.kicad_pcb",
+      "file": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/pen-mixer.kicad_pcb",
+      "name_only_pad_nets": 107,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v2/pen-mixer.kicad_pcb",
+      "file": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v2/pen-mixer.kicad_pcb",
+      "name_only_pad_nets": 107,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Vickyvikranth0712__nRF52-Water-Quality-Monitoring-Platform/hardware/KiCad_Project/AquaSense/AquaSense.kicad_pcb",
+      "file": "out/v24_netplace/boards/Vickyvikranth0712__nRF52-Water-Quality-Monitoring-Platform/hardware/KiCad_Project/AquaSense/AquaSense.kicad_pcb",
+      "name_only_pad_nets": 142,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/RayanA04__433MHz-BLE-Radio/hardware/433MHz-BLE-Radio.kicad_pcb",
+      "file": "out/v24_netplace/boards/RayanA04__433MHz-BLE-Radio/hardware/433MHz-BLE-Radio.kicad_pcb",
+      "name_only_pad_nets": 185,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300R/01-Interface/PA300R.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300R/01-Interface/PA300R.kicad_pcb",
+      "name_only_pad_nets": 92,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/TxCircuitTransPCB/PCBTransceiverTxCirc.kicad_pcb",
+      "file": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/TxCircuitTransPCB/PCBTransceiverTxCirc.kicad_pcb",
+      "name_only_pad_nets": 156,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "file": "out/v24_netplace/boards/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "name_only_pad_nets": 150,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "file": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "name_only_pad_nets": 137,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "file": "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "name_only_pad_nets": 150,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/mixer/4ch Mixer.kicad_pcb",
+      "file": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/mixer/4ch Mixer.kicad_pcb",
+      "name_only_pad_nets": 156,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jpmlima__scalingRF/hardware/poe_module/poe_module.kicad_pcb",
+      "file": "out/v24_netplace/boards/jpmlima__scalingRF/hardware/poe_module/poe_module.kicad_pcb",
+      "name_only_pad_nets": 191,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/zeroerrata__mast-lna-868/kicad/lna868_mast.kicad_pcb",
+      "file": "out/v24_netplace/boards/zeroerrata__mast-lna-868/kicad/lna868_mast.kicad_pcb",
+      "name_only_pad_nets": 196,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/RxCircuitTransPCB/PCBTransceiverRxCirc.kicad_pcb",
+      "file": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/RxCircuitTransPCB/PCBTransceiverRxCirc.kicad_pcb",
+      "name_only_pad_nets": 212,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "file": "out/v24_netplace/boards/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "name_only_pad_nets": 282,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "file": "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "name_only_pad_nets": 282,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+      "file": "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+      "name_only_pad_nets": 315,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_foot_grf_4l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_foot_grf_4l.kicad_pcb",
+      "name_only_pad_nets": 328,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/IPrometheusI__Mixer/v2/PCB/mixer_audio.kicad_pcb",
+      "file": "out/v24_netplace/boards/IPrometheusI__Mixer/v2/PCB/mixer_audio.kicad_pcb",
+      "name_only_pad_nets": 353,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/ts850_shield.kicad_pcb",
+      "file": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/ts850_shield.kicad_pcb",
+      "name_only_pad_nets": 521,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/ur8us__astra918sdr-felix/KiCAD/astra918sdr-felix.kicad_pcb",
+      "file": "out/v24_netplace/boards/ur8us__astra918sdr-felix/KiCAD/astra918sdr-felix.kicad_pcb",
+      "name_only_pad_nets": 507,
+      "version": "20261031"
+    },
+    {
+      "pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+      "file": "out/v26_1_clean/upstream/cirradio-devboard.kicad_pcb",
+      "name_only_pad_nets": 1882,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/manufacturing/C01/C01-DFM-ONLY.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/manufacturing/C01/C01-DFM-ONLY.kicad_pcb",
+      "name_only_pad_nets": 18,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "file": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "name_only_pad_nets": 9,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/knob/pcb/etere-knob.kicad_pcb",
+      "file": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/knob/pcb/etere-knob.kicad_pcb",
+      "name_only_pad_nets": 17,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Evans-Kwashie__UART-2-RS-485-PCB/RS 485.kicad_pcb",
+      "file": "out/v24_netplace/boards/Evans-Kwashie__UART-2-RS-485-PCB/RS 485.kicad_pcb",
+      "name_only_pad_nets": 31,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/dial/pcb/etere-dial.kicad_pcb",
+      "file": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/dial/pcb/etere-dial.kicad_pcb",
+      "name_only_pad_nets": 36,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/encoder/Encoder.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/encoder/Encoder.kicad_pcb",
+      "name_only_pad_nets": 21,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/witness/R4-Witness-HOLD.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/witness/R4-Witness-HOLD.kicad_pcb",
+      "name_only_pad_nets": 18,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/borisnimcevic__embroidery-nfc/hardware/embroidery-nfc.kicad_pcb",
+      "file": "out/v24_netplace/boards/borisnimcevic__embroidery-nfc/hardware/embroidery-nfc.kicad_pcb",
+      "name_only_pad_nets": 33,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/03-Head/PA300FULL_Head.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/03-Head/PA300FULL_Head.kicad_pcb",
+      "name_only_pad_nets": 34,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-rp2350/hardware/PA300-Logic.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-rp2350/hardware/PA300-Logic.kicad_pcb",
+      "name_only_pad_nets": 90,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/hole-through/MultiBand6_Beacon_THT.kicad_pcb",
+      "file": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/hole-through/MultiBand6_Beacon_THT.kicad_pcb",
+      "name_only_pad_nets": 57,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/smd/MultiBand6_Beacon.kicad_pcb",
+      "file": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/smd/MultiBand6_Beacon.kicad_pcb",
+      "name_only_pad_nets": 57,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4R/PlasmaBridge_R4R.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4R/PlasmaBridge_R4R.kicad_pcb",
+      "name_only_pad_nets": 40,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4M/fit/R4M-Fit-Only-HOLD.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4M/fit/R4M-Fit-Only-HOLD.kicad_pcb",
+      "name_only_pad_nets": 18,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4Q/fit/R4Q-Fit-Only-HOLD.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4Q/fit/R4Q-Fit-Only-HOLD.kicad_pcb",
+      "name_only_pad_nets": 18,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-flyback-5w/kicad/PS-FLYBACK-5W.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-flyback-5w/kicad/PS-FLYBACK-5W.kicad_pcb",
+      "name_only_pad_nets": 69,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/stator/Stator.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/stator/Stator.kicad_pcb",
+      "name_only_pad_nets": 182,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_bms_6s_4l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_bms_6s_4l.kicad_pcb",
+      "name_only_pad_nets": 181,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Vira5413__Kinetic_Switch_Pcb/Power_Switch.kicad_pcb",
+      "file": "out/v24_netplace/boards/Vira5413__Kinetic_Switch_Pcb/Power_Switch.kicad_pcb",
+      "name_only_pad_nets": 190,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_crutch_ui_2l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_crutch_ui_2l.kicad_pcb",
+      "name_only_pad_nets": 154,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck-crossover/kicad/Crossover.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck-crossover/kicad/Crossover.kicad_pcb",
+      "name_only_pad_nets": 96,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial-planar/stator/Stator.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial-planar/stator/Stator.kicad_pcb",
+      "name_only_pad_nets": 220,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-plasma-300w/design/PA300/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-plasma-300w/design/PA300/PA300.kicad_pcb",
+      "name_only_pad_nets": 156,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/pic_programmer/pic_programmer.kicad_pcb",
+      "file": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/pic_programmer/pic_programmer.kicad_pcb",
+      "name_only_pad_nets": 236,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-b3/design/PA300/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-b3/design/PA300/PA300.kicad_pcb",
+      "name_only_pad_nets": 160,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "file": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "name_only_pad_nets": 255,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "name_only_pad_nets": 255,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_kelvin.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_kelvin.kicad_pcb",
+      "name_only_pad_nets": 349,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck/kicad/FieldBuck.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck/kicad/FieldBuck.kicad_pcb",
+      "name_only_pad_nets": 149,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-guard/hardware/PA300_Guard.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-guard/hardware/PA300_Guard.kicad_pcb",
+      "name_only_pad_nets": 211,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-gan-60w/kicad/PS-GAN-60W.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-gan-60w/kicad/PS-GAN-60W.kicad_pcb",
+      "name_only_pad_nets": 220,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-Guard/PA300FULL_Guard.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-Guard/PA300FULL_Guard.kicad_pcb",
+      "name_only_pad_nets": 235,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/bobberdolle1__SkySweep32/hardware/rev_c/skysweep32_rev_c.kicad_pcb",
+      "file": "out/v24_netplace/boards/bobberdolle1__SkySweep32/hardware/rev_c/skysweep32_rev_c.kicad_pcb",
+      "name_only_pad_nets": 415,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-GuardMonitor/PA300FULL_GuardMonitor.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-GuardMonitor/PA300FULL_GuardMonitor.kicad_pcb",
+      "name_only_pad_nets": 261,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c1/hardware/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c1/hardware/PA300.kicad_pcb",
+      "name_only_pad_nets": 374,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c2/hardware/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c2/hardware/PA300.kicad_pcb",
+      "name_only_pad_nets": 378,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3/hardware/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3/hardware/PA300.kicad_pcb",
+      "name_only_pad_nets": 394,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3-dfm3/hardware/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3-dfm3/hardware/PA300.kicad_pcb",
+      "name_only_pad_nets": 398,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-dfm4/hardware/PA300.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-dfm4/hardware/PA300.kicad_pcb",
+      "name_only_pad_nets": 422,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/01-Main/PA300FULL.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/01-Main/PA300FULL.kicad_pcb",
+      "name_only_pad_nets": 437,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_joint_ring_6l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_joint_ring_6l.kicad_pcb",
+      "name_only_pad_nets": 479,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_bms_charger_4l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_bms_charger_4l.kicad_pcb",
+      "name_only_pad_nets": 489,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-AC120/PlasmaBridge_AC120.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-AC120/PlasmaBridge_AC120.kicad_pcb",
+      "name_only_pad_nets": 415,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_bms_4l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_bms_4l.kicad_pcb",
+      "name_only_pad_nets": 541,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_joint_6l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_joint_6l.kicad_pcb",
+      "name_only_pad_nets": 552,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb/qfh_receiver.kicad_pcb",
+      "file": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb/qfh_receiver.kicad_pcb",
+      "name_only_pad_nets": 475,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_pelvic_hub_8l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_pelvic_hub_8l.kicad_pcb",
+      "name_only_pad_nets": 796,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_hub_8l.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_hub_8l.kicad_pcb",
+      "name_only_pad_nets": 825,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+      "file": "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+      "name_only_pad_nets": 945,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE/PA300ONE.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE/PA300ONE.kicad_pcb",
+      "name_only_pad_nets": 762,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb_v2/rx2_receiver.kicad_pcb",
+      "file": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb_v2/rx2_receiver.kicad_pcb",
+      "name_only_pad_nets": 613,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "file": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "name_only_pad_nets": 785,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "name_only_pad_nets": 785,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_mainboard.kicad_pcb",
+      "file": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_mainboard.kicad_pcb",
+      "name_only_pad_nets": 939,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S1/PA300ONE_S1.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S1/PA300ONE_S1.kicad_pcb",
+      "name_only_pad_nets": 865,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S2/PA300ONE_S2.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S2/PA300ONE_S2.kicad_pcb",
+      "name_only_pad_nets": 865,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "file": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "name_only_pad_nets": 887,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "name_only_pad_nets": 887,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R5/PlasmaBridge_R5.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R5/PlasmaBridge_R5.kicad_pcb",
+      "name_only_pad_nets": 907,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S3/PA300ONE_S3.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S3/PA300ONE_S3.kicad_pcb",
+      "name_only_pad_nets": 988,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S4/PA300ONE_S4.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S4/PA300ONE_S4.kicad_pcb",
+      "name_only_pad_nets": 996,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S5/PA300ONE_S5.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S5/PA300ONE_S5.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S6/PA300ONE_S6.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S6/PA300ONE_S6.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S7J/PA300ONE_S7J.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S7J/PA300ONE_S7J.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R1/PlasmaBridge_R1.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R1/PlasmaBridge_R1.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R2/PlasmaBridge_R2.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R2/PlasmaBridge_R2.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R3/PlasmaBridge_R3.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R3/PlasmaBridge_R3.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/PlasmaBridge_R4.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/PlasmaBridge_R4.kicad_pcb",
+      "name_only_pad_nets": 1022,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4G/PlasmaBridge_R4G.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4G/PlasmaBridge_R4G.kicad_pcb",
+      "name_only_pad_nets": 1062,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4S/PlasmaBridge_R4S.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4S/PlasmaBridge_R4S.kicad_pcb",
+      "name_only_pad_nets": 1070,
+      "version": "20260206"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4D/PlasmaBridge_R4D.kicad_pcb",
+      "file": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4D/PlasmaBridge_R4D.kicad_pcb",
+      "name_only_pad_nets": 1078,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/Isno-Open__OpenSuperRF/hardware/accessories/mikrobus-riser/mikrobus-riser.kicad_pcb",
+      "file": "refs/Isno-Open__OpenSuperRF/hardware/accessories/mikrobus-riser/mikrobus-riser.kicad_pcb",
+      "name_only_pad_nets": 32,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+      "file": "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+      "name_only_pad_nets": 315,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+      "file": "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+      "name_only_pad_nets": 945,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "file": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "name_only_pad_nets": 9,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb",
+      "file": "refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.before-routing.kicad_pcb",
+      "name_only_pad_nets": 20,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb",
+      "file": "refs/do1xx__sawfilter-mini-open/hardware/3030/sawfilter-mini-3030-open.kicad_pcb",
+      "name_only_pad_nets": 20,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/new_sources/satnogs_comms/satnogs-comms.kicad_pcb",
+      "file": "refs/new_sources/satnogs_comms/satnogs-comms.kicad_pcb",
+      "name_only_pad_nets": 2565,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/oresat__oresat-c3-rf/KiCad/_restore_backup_2026-05-20T06-30-41-497/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "file": "refs/oresat__oresat-c3-rf/KiCad/_restore_backup_2026-05-20T06-30-41-497/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "name_only_pad_nets": 145,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "file": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "name_only_pad_nets": 137,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "name_only_pad_nets": 255,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "name_only_pad_nets": 887,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "file": "refs/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "name_only_pad_nets": 785,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+      "file": "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+      "name_only_pad_nets": 45,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "file": "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "name_only_pad_nets": 282,
+      "version": "20260206"
+    },
+    {
+      "pcb": "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "file": "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "name_only_pad_nets": 150,
+      "version": "20260206"
+    }
+  ],
+  "n_name_only": 115,
+  "load_failed_refs": [
+    "refs/Isno-Open__OpenSuperRF/hardware/accessories/mikrobus-adapter/mikrobus-adapter.kicad_pcb"
+  ],
+  "elapsed_s": 316.6855003833771
+}

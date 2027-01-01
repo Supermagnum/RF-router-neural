@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from board_components import kind_of
-from kicad_pcb_parse import _find_all, _net_id, _prop, load_place_board, parse_pcb_text
+from kicad_pcb_parse import _find_all, _net_id, _prop, collect_nets, load_place_board, parse_pcb_text
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -40,7 +40,9 @@ SUPPLY_NET_RE = re.compile(r"(?i)((^|/)VR_|VBAT|VREG|AVDD|DVDD|VANA|VDIG)")
 SKIP_CONN_RE = re.compile(r"(?i)(logo|silk|fiducial|mounting|testpoint|oshw)")
 SERIES_KINDS = {"resistor", "inductor", "capacitor", "ferrite", "filter"}
 RF_KINDS = {"filter", "connector", "ic", "transistor", "switch"}
-RF_NET_RE = re.compile(r"(?i)(rf|ant|lna|\bpa\b|att|rfi|rfo| if |lo_)")
+RF_NET_RE = re.compile(
+    r"(?i)(?:^|[^A-Za-z0-9])(rf|ant|antenna|lna|pa|att|atten|rfi|rfo|if|lo)(?:\d+)?(?:[^A-Za-z0-9]|$)"
+)
 RF_VALUE_RE = re.compile(
     r"(?i)(lna|pa\b|atten|pe4312|sky13|grf|spf|saw|filter|sx12|adf|adl|bga|pga|lg77|gnss|rf)"
 )
@@ -75,16 +77,32 @@ def is_blocked_net(name: str, extra: set[str] | None = None) -> bool:
     return False
 
 
+DIODE_SMA_RE = re.compile(r"(?i)(?:^|[:\\/_-])D_SM[A-C](?:$|[^A-Za-z0-9])")
+
+
 def is_rf_connector(part: dict) -> bool:
     blob = f"{part.get('reference','')} {part.get('value','')} {part.get('footprint','')}"
     if SKIP_CONN_RE.search(blob):
         return False
     kind = part.get("kind") or kind_of(part.get("reference") or "", part.get("footprint") or "", part.get("value") or "")
     n_pads = int(part.get("n_pads") or len(part.get("pads") or []))
+    footprint = str(part.get("footprint") or "")
+    ref = str(part.get("reference") or "")
+    # D_SMA is a diode package, not an SMA coax connector. Artwork with no pads
+    # cannot start an RF chain.
+    if kind == "diode" or ref.upper().startswith("D") or DIODE_SMA_RE.search(footprint) or DIODE_SMA_RE.search(blob):
+        return False
+    if n_pads <= 0:
+        return False
     nets = [pad.get("net_name") or "" for pad in (part.get("pads") or [])]
     named_ant = any(RF_ANT_NET_RE.search(n) for n in nets)
-    coax = bool(RF_CONN_RE.search(blob))
-    is_conn = kind == "connector" or str(part.get("reference") or "").upper().startswith("J")
+    # Match coax on the footprint or reference. A long module description can
+    # mention antenna leads without making a 70-pad socket an RF connector.
+    coax_blob = f"{part.get('reference','')} {part.get('footprint','')}"
+    if n_pads < 20:
+        coax_blob = blob
+    coax = bool(RF_CONN_RE.search(coax_blob))
+    is_conn = kind == "connector" or ref.upper().startswith("J")
     # Large digital module headers are not RF starts, even if a pin is named ANT_SW.
     if is_conn and n_pads >= 20 and not coax and not named_ant:
         return False
@@ -105,17 +123,7 @@ def load_board_vias(pcb: Path) -> list[dict[str, Any]]:
     if "(footprint " not in text and "(module " in text:
         text = text.replace("(module ", "(footprint ")
     tree = parse_pcb_text(text)
-    nets: dict[int, str] = {}
-    name_to_id: dict[str, int] = {}
-    for n in _find_all(tree, "net"):
-        if len(n) >= 3:
-            try:
-                nid = int(n[1])
-                name = str(n[2])
-                nets[nid] = name
-                name_to_id[name] = nid
-            except (TypeError, ValueError):
-                pass
+    nets, name_to_id = collect_nets(tree)
     vias = []
     for v in _find_all(tree, "via"):
         at = next((c for c in v[1:] if isinstance(c, list) and c and c[0] == "at"), None)
@@ -175,17 +183,7 @@ def load_board_tracks(pcb: Path) -> list[dict[str, Any]]:
     if "(footprint " not in text and "(module " in text:
         text = text.replace("(module ", "(footprint ")
     tree = parse_pcb_text(text)
-    nets: dict[int, str] = {}
-    name_to_id: dict[str, int] = {}
-    for n in _find_all(tree, "net"):
-        if len(n) >= 3:
-            try:
-                nid = int(n[1])
-                name = str(n[2])
-                nets[nid] = name
-                name_to_id[name] = nid
-            except (TypeError, ValueError):
-                pass
+    nets, name_to_id = collect_nets(tree)
     tracks = []
 
     def _add(x1, y1, x2, y2, width, layer, net):

@@ -1,0 +1,302 @@
+{
+  "verify_1_pad_counts": {
+    "pass": true,
+    "n_pcbnew": 359,
+    "n_raw": 1,
+    "n_fails": 0,
+    "fails": []
+  },
+  "verify_2_sample_nets": {
+    "pass": true,
+    "seed": 20270101,
+    "sample_paths": [
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_6__57250a62/placement.json",
+      "data/v26_1_clean/samples/greatscottgadgets_hackrf__wideband_sdr__v21_anchor_0__87938dd6/placement.json",
+      "data/v26_1_clean/samples/WA1CYB_SDR_Gen2__vhf_sdr__v21_anchor_0__39e86c83/placement.json",
+      "data/v26_1_clean/samples/Zachnad0_KICAD_VHF-FM-2m-TxRx-STM32__vhf_rx__v21_wide_0__01e171b1/placement.json",
+      "data/v26_1_clean/samples/maelh_radio-frequency-prototype-boards__rf_proto__v21_anchor_0__c245713e/placement.json",
+      "data/v26_1_clean/samples/Zachnad0_KICAD_VHF-FM-2m-TxRx-STM32__vhf_rx__v21_wide_0__f576e657/placement.json",
+      "data/v26_1_clean/samples/Zachnad0_KICAD_VHF-FM-2m-TxRx-STM32__vhf_rx__v21_wide_0__f52a5edf/placement.json",
+      "data/v26_1_clean/samples/mlab-modules_RFSWITCH01__rf_switch__v21_anchor_0__4cc6bbc7/placement.json",
+      "data/v26_1_clean/samples/tejeez_rf-frontends__uhf_pa__v21_anchor_0__c82a7c48/placement.json",
+      "data/v26_1_clean/samples/mlab-modules_RFSWITCH01__rf_switch__v21_wide_0__928b8ee6/placement.json",
+      "data/v26_1_clean/samples/osqzss_PocketSDR__div_4way__v21_wide_0__cec0bf72/placement.json",
+      "data/v26_1_clean/samples/PantsForBirds_adsbee__adsb_lna__v21_anchor_0__a33c9cd5/placement.json",
+      "data/v26_1_clean/samples/tejeez_rf-frontends__uhf_pa__v21_anchor_0__f6849786/placement.json",
+      "data/v26_1_clean/samples/M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__91a657db/placement.json",
+      "data/v26_1_clean/samples/PantsForBirds_adsbee__adsb_lna__v21_anchor_0__793b2802/placement.json",
+      "data/v26_1_clean/samples/mlab-modules_RFSWITCH01__rf_switch__v21_wide_0__c6398d98/placement.json",
+      "data/v26_1_clean/samples/do1xx_sawfilter-mini-open__saw__v21_wide_0__dbda0b7c/placement.json",
+      "data/v26_1_clean/samples/librespacefoundation_satnogs-comms-hardware__uhf_s_comms__v21_wide_0__ae1ebf3b/placement.json",
+      "data/v26_1_clean/samples/wa1hco_Synthesizer-VHF__vhf_synth__v21_anchor_0__865bf537/placement.json",
+      "data/v26_1_clean/samples/osqzss_PocketSDR__div_4way__v21_wide_0__a77f9e9e/placement.json",
+      "data/v26_1_clean/samples/oresat_oresat-c3-rf__uhf_pa__v21_wide_0__487e0576/placement.json",
+      "data/v26_1_clean/samples/mlab-modules_RFSWITCH01__rf_switch__v21_anchor_0__c67e7c94/placement.json",
+      "data/v26_1_clean/samples/wa1hco_Synthesizer-VHF__vhf_synth__v21_wide_6__90dcd48d/placement.json",
+      "data/v26_1_clean/samples/PantsForBirds_adsbee__saw_eval__v21_anchor_0__1b97f145/placement.json",
+      "data/v26_1_clean/samples/Zachnad0_KICAD_VHF-FM-2m-TxRx-STM32__vhf_rx__v21_anchor_0__fbdd5043/placement.json",
+      "data/v26_1_clean/samples/cfbird_ULNA-Lband-2S__lna_23cm__v21_wide_0__4f20ec7e/placement.json",
+      "data/v26_1_clean/samples/wa1hco_Synthesizer-VHF__vhf_synth__v21_wide_0__7d975bca/placement.json",
+      "data/v26_1_clean/samples/myriadrf_LimeRFE__rfe_multiband__v21_wide_0__ba647812/placement.json",
+      "data/v26_1_clean/samples/Zachnad0_KICAD_VHF-FM-2m-TxRx-STM32__vhf_rx__v21_anchor_0__2b6dfb7c/placement.json",
+      "data/v26_1_clean/samples/alicjamusial_LNA__lna_400_440__v21_wide_0__4e1e1ffd/placement.json"
+    ],
+    "cirradio_paths": [
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_0__0617ca9d/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_0__35b15dfd/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_bad_1__35ec399a/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_anchor_0__1718aba8/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_anchor_0__c76d4666/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_0__1083506c/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_0__73c350cb/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_wide_0__41ba2494/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_anchor_0__1def199d/placement.json",
+      "data/v26_1_clean/samples/mangobanaani_cirradio__uhf_fe__v21_anchor_0__43ea584e/placement.json"
+    ],
+    "n_compared_pads": 25030,
+    "n_fails": 0,
+    "fails": []
+  },
+  "verify_3_rf_filter": {
+    "pass": true,
+    "cases": {
+      "RF_IN": {
+        "expected": "possible_rf",
+        "got": "possible_rf",
+        "is_rf": false,
+        "possible_rf": true
+      },
+      "ANT": {
+        "expected": "possible_rf",
+        "got": "possible_rf",
+        "is_rf": false,
+        "possible_rf": true
+      },
+      "PA_VHF_OUT": {
+        "expected": "possible_rf",
+        "got": "possible_rf",
+        "is_rf": false,
+        "possible_rf": true
+      },
+      "INTERFACE": {
+        "expected": "not_rf",
+        "got": "not_rf",
+        "is_rf": false,
+        "possible_rf": false
+      },
+      "BATTERY": {
+        "expected": "not_rf",
+        "got": "not_rf",
+        "is_rf": false,
+        "possible_rf": false
+      },
+      "QUANTITY": {
+        "expected": "not_rf",
+        "got": "not_rf",
+        "is_rf": false,
+        "possible_rf": false
+      }
+    }
+  },
+  "verify_4_checksums": {
+    "pass": true,
+    "mismatches": [],
+    "split_identical": true,
+    "split_sha256": "fd63927a7d3178fd180048caf0e7eb94e0cbc0a115d6a67a37dbf9b5ddb5ae44",
+    "rf_records_checked": 5363,
+    "rf_s_mismatch": [],
+    "before": {
+      "note": "checksums before v26_1_clean work",
+      "data/v26_clean": {
+        "n_files": 11091,
+        "bytes": 817538300,
+        "sha256": "ee521a47c8c434f74ed1088d88c2dbb510492d6009af243f22599c109f02e17b"
+      },
+      "data/v26_clean/split.json": {
+        "n_files": 1,
+        "bytes": 9341,
+        "sha256": "ac82fd3e3bccc555ea7024d5f96fe0484024d8dfdda2fea193f2095a1b4f524f"
+      },
+      "samples": {
+        "n_files": 74975,
+        "bytes": 37692235102,
+        "sha256": "777fc8ed5ceac7df7f5f1f9a08964aff1f792affd5e8934a88c7cbe6189b62fd"
+      },
+      "out/v24_netplace/graphs": {
+        "n_files": 360,
+        "bytes": 91389502,
+        "sha256": "11ee7d87c83522e3c7e6731c8a54a5f9d5681e76973a022cf6a54078061d7407"
+      },
+      "out/v24_netplace/board_manifest.json": {
+        "n_files": 1,
+        "bytes": 238615,
+        "sha256": "4b45b04c03ec2ef09f13f526eeb7fcf9f7a3925f01dc26bac633fc26a23b53aa"
+      },
+      "models": {
+        "n_files": 215,
+        "bytes": 27256013,
+        "sha256": "823f9071be71890914bdd2f187a219e6dad6210b5e9ea57c7072d91c802350f1"
+      },
+      "sparam_labels": {
+        "n_files": 5285,
+        "sha256": "75c5e9f09bb4820e958c652cd5b6bf291d4c778398f6eb32f5af9ff27a77007f"
+      }
+    },
+    "after": {
+      "data/v26_clean": {
+        "n_files": 11091,
+        "bytes": 817538300,
+        "sha256": "ee521a47c8c434f74ed1088d88c2dbb510492d6009af243f22599c109f02e17b"
+      },
+      "data/v26_clean/split.json": {
+        "n_files": 1,
+        "bytes": 9341,
+        "sha256": "ac82fd3e3bccc555ea7024d5f96fe0484024d8dfdda2fea193f2095a1b4f524f"
+      },
+      "samples": {
+        "n_files": 74975,
+        "bytes": 37692235102,
+        "sha256": "777fc8ed5ceac7df7f5f1f9a08964aff1f792affd5e8934a88c7cbe6189b62fd"
+      },
+      "out/v24_netplace/graphs": {
+        "n_files": 360,
+        "bytes": 91389502,
+        "sha256": "11ee7d87c83522e3c7e6731c8a54a5f9d5681e76973a022cf6a54078061d7407"
+      },
+      "out/v24_netplace/board_manifest.json": {
+        "n_files": 1,
+        "bytes": 238615,
+        "sha256": "4b45b04c03ec2ef09f13f526eeb7fcf9f7a3925f01dc26bac633fc26a23b53aa"
+      },
+      "models": {
+        "n_files": 215,
+        "bytes": 27256013,
+        "sha256": "823f9071be71890914bdd2f187a219e6dad6210b5e9ea57c7072d91c802350f1"
+      },
+      "sparam_labels": {
+        "n_files": 5285,
+        "sha256": "75c5e9f09bb4820e958c652cd5b6bf291d4c778398f6eb32f5af9ff27a77007f"
+      }
+    }
+  },
+  "verify_5_loader": {
+    "pass": true,
+    "existing_rf_rows": 5269,
+    "existing_place_graphs": 341,
+    "v26_1_graphs_loaded": 342,
+    "v26_1_graphs_failed": [
+      {
+        "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e2-rfjunction__pcb-e2-rfjunction.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e2-revA-E3__pcb-e2-rfjunction.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__movray__antennas__dipole-868__dipole-868.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/movray__antennas/dipole-868/dipole-868.kicad_pcb",
+        "reason": "nets_2",
+        "repairs": []
+      },
+      {
+        "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e2-rfjunction__pcb-e2-rfjunction.kicad_pcb",
+        "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e2-revA-E3__pcb-e2-rfjunction.kicad_pcb",
+        "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__movray__antennas__moxon-868__moxon-868.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/movray__antennas/moxon-868/moxon-868.kicad_pcb",
+        "reason": "nets_2",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__Schenktronics__ST04-quad-mixer__hardware__panel__4ch Mixer Faceplate.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/panel/4ch Mixer Faceplate.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__microwave__microwave.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/microwave/microwave.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__inductor-coupons__inductor-coupons.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/inductor-coupons/inductor-coupons.kicad_pcb",
+        "reason": "nets_2",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-ring__pcb-c-ring.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-ring-revA-R1__pcb-c-ring.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-ring__pcb-c-ring.kicad_pcb",
+        "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-ring-revA-R1__pcb-c-ring.kicad_pcb",
+        "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__rpi_hat_templates__rpi_hat_template_hat_smt_bot__rpi_hat_template_hat_smt_bot.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_hat_smt_bot/rpi_hat_template_hat_smt_bot.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__rpi_hat_templates__rpi_hat_template_uhat_smt_bot__rpi_hat_template_uhat_smt_bot.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_uhat_smt_bot/rpi_hat_template_uhat_smt_bot.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      },
+      {
+        "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__metal-case-front-panel__metal-case-front-panel.kicad_pcb",
+        "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-front-panel/metal-case-front-panel.kicad_pcb",
+        "reason": "nets_1",
+        "repairs": []
+      },
+      {
+        "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__metal-case-back-panel__metal-case-back-panel.kicad_pcb",
+        "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-back-panel/metal-case-back-panel.kicad_pcb",
+        "reason": "nets_1",
+        "repairs": []
+      },
+      {
+        "id": "out__v24_netplace__boards__admin-2026__kicad_ems_plugin_pub__boards__patch_array_1x4.kicad_pcb",
+        "pcb": "out/v24_netplace/boards/admin-2026__kicad_ems_plugin_pub/boards/patch_array_1x4.kicad_pcb",
+        "reason": "nets_0",
+        "repairs": []
+      }
+    ],
+    "v26_1_rf_records": 5363,
+    "v26_1_sample_placements": 5363,
+    "fails": []
+  },
+  "all_pass": true
+}

@@ -56,3 +56,11 @@ rf-surrogate/data/v26_clean/samples/
 rf-surrogate/out/v26_clean/checksums_before.json
 rf-surrogate/out/v26_clean/checksums_after.json
 rf-surrogate/out/v26_clean/drc/
+
+# v26_1 corrected large data lives on Hugging Face, not GitHub
+rf-surrogate/data/v26_1_clean/graphs/
+rf-surrogate/data/v26_1_clean/rf/
+rf-surrogate/data/v26_1_clean/samples/
+rf-surrogate/out/v26_1_clean/checksums_before.json
+rf-surrogate/out/v26_1_clean/checksums_after.json
+rf-surrogate/out/v26_1_clean/upstream/

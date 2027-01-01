@@ -218,17 +218,9 @@ def copper_from_parser(pcb: Path) -> dict:
     from kicad_pcb_parse import parse_pcb_text
 
     tree = parse_pcb_text(text)
-    nets: dict[int, str] = {}
-    name_to_id: dict[str, int] = {}
-    for n in _find_all(tree, "net"):
-        if len(n) >= 3:
-            try:
-                nid = int(n[1])
-                name = str(n[2])
-                nets[nid] = name
-                name_to_id[name] = nid
-            except (TypeError, ValueError):
-                pass
+    from kicad_pcb_parse import collect_nets
+
+    nets, name_to_id = collect_nets(tree)
     tracks = []
     arcs = []
     vias = []

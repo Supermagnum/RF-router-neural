@@ -1,0 +1,12 @@
+{
+  "local_pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+  "local_sha256": "a5b752b71a7d18be1467af85e61bd8b1d3957a92bafede543eab9735bdaf176e",
+  "local_bytes": 643987,
+  "local_version_line": "(version 20231014)",
+  "github_commit": "284c5dc03a4e6b2ab3f1596ccabdc6d3860af40c",
+  "github_sha256": "324089d306558e5c59a603687c50daf1d49e40f96c0b5653329094b6a16259d5",
+  "github_bytes": 6047754,
+  "github_version_line": "(version 20260206)",
+  "differs": true,
+  "refs_clone_commit": "882a65ad151ae9bcb79fcb4cab4bb1878043884b"
+}
