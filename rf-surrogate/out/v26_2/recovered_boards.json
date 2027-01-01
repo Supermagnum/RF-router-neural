@@ -1,0 +1,346 @@
+{
+  "boards": [
+    {
+      "design_id": "d0050",
+      "split": "train",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/div_4px2/div_4px2.kicad_pcb",
+      "repo": "new_sources/pocketsdr",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__div_4px2__div_4px2.kicad_pcb"
+    },
+    {
+      "design_id": "d0073",
+      "split": "train",
+      "pcb": "refs/new_sources/pocketsdr/FE_2CH/HW/v2.3/pocket_sdr_v2.3.kicad_pcb",
+      "repo": "new_sources/pocketsdr",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [
+        "fewer_than_3_rf_target_parts"
+      ],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__pocketsdr__FE_2CH__HW__v2.3__pocket_sdr_v2.3.kicad_pcb"
+    },
+    {
+      "design_id": "d0079",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/mlab-modules__ISM01/hw/sch_pcb/ISM01.kicad_pcb",
+      "repo": "mlab-modules/ISM01",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "out__v24_netplace__boards__mlab-modules__ISM01__hw__sch_pcb__ISM01.kicad_pcb"
+    },
+    {
+      "design_id": "d0089",
+      "split": "train",
+      "pcb": "refs/new_sources/pocketsdr/FE_4CH/HW/v3.0/v3.0.kicad_pcb",
+      "repo": "new_sources/pocketsdr",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [
+        "fewer_than_3_rf_target_parts"
+      ],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__pocketsdr__FE_4CH__HW__v3.0__v3.0.kicad_pcb"
+    },
+    {
+      "design_id": "d0093",
+      "split": "train",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/v4.1/v4.1.kicad_pcb",
+      "repo": "new_sources/pocketsdr",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__v4.1__v4.1.kicad_pcb"
+    },
+    {
+      "design_id": "d0094",
+      "split": "train",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/v4.0/v4.0.kicad_pcb",
+      "repo": "new_sources/pocketsdr",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__v4.0__v4.0.kicad_pcb"
+    },
+    {
+      "design_id": "d0170",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/ConnorRigby__underglow2/underglow2-remote/hardware/underglow2-remote.kicad_pcb",
+      "repo": "ConnorRigby/underglow2",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "out__v24_netplace__boards__ConnorRigby__underglow2__underglow2-remote__hardware__underglow2-remote.kicad_pcb"
+    },
+    {
+      "design_id": "d0224",
+      "split": "train",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ufl_match_board/proto_ufl_match_board.kicad_pcb",
+      "repo": "new_sources/adsbee",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ufl_match_board__proto_ufl_match_board.kicad_pcb"
+    },
+    {
+      "design_id": "d0097",
+      "split": "train",
+      "pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+      "repo": "https://github.com/mangobanaani/cirradio",
+      "cause": [
+        "overlap_kept_no_drc"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "keep_out_reasons": [
+        "fewer_than_3_rf_target_parts"
+      ],
+      "usable_for_placing": true,
+      "id": "refs__mangobanaani__cirradio__hardware__cirradio-devboard__cirradio-devboard.kicad_pcb"
+    },
+    {
+      "design_id": "d0060",
+      "split": "train",
+      "pcb": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "repo": "oresat__oresat-c3-rf",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 2,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__oresat__oresat-c3-rf__KiCad__amp-PA-GRF5504-with-detect.kicad_pcb"
+    },
+    {
+      "design_id": "d0061",
+      "split": "train",
+      "pcb": "refs/tejeez__rf-frontends/70cm_2W_PA/70cm_pa.kicad_pcb",
+      "repo": "tejeez__rf-frontends",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 2,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__tejeez__rf-frontends__70cm_2W_PA__70cm_pa.kicad_pcb"
+    },
+    {
+      "design_id": "d0072",
+      "split": "train",
+      "pcb": "refs/new_sources/ulna_lband/hardware/ULNA_Lband_2S/ULNA_Lband_2S.kicad_pcb",
+      "repo": "new_sources/ulna_lband",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 11,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__ulna_lband__hardware__ULNA_Lband_2S__ULNA_Lband_2S.kicad_pcb"
+    },
+    {
+      "design_id": "d0083",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-lora/archive/v1_lr1121/kicad/zd-lora.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 10,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-lora__archive__v1_lr1121__kicad__zd-lora.kicad_pcb"
+    },
+    {
+      "design_id": "d0168",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_kelvin.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 2,
+      "keep_out_reasons": [
+        "fewer_than_3_rf_target_parts"
+      ],
+      "usable_for_placing": true,
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__gaitlite-w1-daily-wearable__pcb_driver__gaitlite_4l_kelvin.kicad_pcb"
+    },
+    {
+      "design_id": "d0180",
+      "split": "train",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ads_bee_detector_board/proto_ads_bee_detector_board.kicad_pcb",
+      "repo": "new_sources/adsbee",
+      "cause": [
+        "courtyard_overlap",
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 1,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ads_bee_detector_board__proto_ads_bee_detector_board.kicad_pcb"
+    },
+    {
+      "design_id": "d0067",
+      "split": "validation",
+      "pcb": "refs/new_sources/anyleaf_elrs/kicad files/single radio pcb.kicad_pcb",
+      "repo": "new_sources/anyleaf_elrs",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 12,
+      "keep_out_reasons": [],
+      "usable_for_placing": true,
+      "id": "refs__new_sources__anyleaf_elrs__kicad files__single radio pcb.kicad_pcb"
+    },
+    {
+      "design_id": "d0074",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/erikvanzijst__radioclock/kicad/atomic_clock.kicad_pcb",
+      "repo": "erikvanzijst/radioclock",
+      "cause": [
+        "courtyard_overlap",
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 7,
+      "id": "out__v24_netplace__boards__erikvanzijst__radioclock__kicad__atomic_clock.kicad_pcb"
+    },
+    {
+      "design_id": "d0154",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/zmuhammad07__Walky_Talky/Hardware/WalkieTalkie.kicad_pcb",
+      "repo": "zmuhammad07/Walky_Talky",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 2,
+      "id": "out__v24_netplace__boards__zmuhammad07__Walky_Talky__Hardware__WalkieTalkie.kicad_pcb"
+    },
+    {
+      "design_id": "d0155",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/vendor/aioc/k1-aioc.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 5,
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__vendor__aioc__k1-aioc.kicad_pcb"
+    },
+    {
+      "design_id": "d0155",
+      "split": "train",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/vendor/aioc/k1-aioc.kicad_pcb",
+      "repo": "https://github.com/meshsat/meshsat-fieldkit",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 5,
+      "id": "refs__meshsat__meshsat-fieldkit__v2__vendor__aioc__k1-aioc.kicad_pcb"
+    },
+    {
+      "design_id": "d0191",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/cm5_minima/CM5_MINIMA_3.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 3,
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__cm5_minima__CM5_MINIMA_3.kicad_pcb"
+    },
+    {
+      "design_id": "d0202",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/wayri__SPIKE/app/public/demo/ebrake1.kicad_pcb",
+      "repo": "wayri/SPIKE",
+      "cause": [
+        "parts_outside_outline"
+      ],
+      "decision": "recovered",
+      "n_masked": 0,
+      "id": "out__v24_netplace__boards__wayri__SPIKE__app__public__demo__ebrake1.kicad_pcb"
+    },
+    {
+      "design_id": "d0204",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/wayri__SPIKE/examples/esp32/source/iot-esp-eth-ind.kicad_pcb",
+      "repo": "wayri/SPIKE",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 3,
+      "id": "out__v24_netplace__boards__wayri__SPIKE__examples__esp32__source__iot-esp-eth-ind.kicad_pcb"
+    },
+    {
+      "design_id": "d0226",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/mlab-modules__QFHMIX01/hw/sch_pcb/QFHMIX01E.kicad_pcb",
+      "repo": "mlab-modules/QFHMIX01",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 34,
+      "id": "out__v24_netplace__boards__mlab-modules__QFHMIX01__hw__sch_pcb__QFHMIX01E.kicad_pcb"
+    },
+    {
+      "design_id": "d0235",
+      "split": "train",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/tiny_tapeout/tinytapeout-demo.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "cause": [
+        "courtyard_overlap"
+      ],
+      "decision": "recovered",
+      "n_masked": 10,
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__tiny_tapeout__tinytapeout-demo.kicad_pcb"
+    }
+  ]
+}

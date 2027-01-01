@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "boards": 360,
+    "general_placement": 216,
+    "general_placement_train_boards": 201,
+    "usable_general_placement_train_boards": 180,
+    "uncertain_boards": 36,
+    "general_placement_validation_boards": 14,
+    "usable_general_placement_validation_boards": 14,
+    "rf_placement": 144,
+    "rf_placement_train_boards": 127,
+    "rf_placement_validation_boards": 16,
+    "usable_rf_placement_validation_boards": 13,
+    "usable_rf_place_validation_boards": 11,
+    "usable_rf_placement_train_boards": 118,
+    "usable_rf_place_train_boards": 108,
+    "general_placement_test_linht_boards": 1,
+    "rf_placement_test_linht_boards": 1,
+    "usable_rf_placement_test_linht_boards": 1,
+    "usable_rf_place_test_linht_boards": 1,
+    "rf_nets": 1375
+  },
+  "design_counts": {
+    "general_placement_train_designs": 127,
+    "usable_general_placement_train_designs": 113,
+    "general_placement_validation_designs": 11,
+    "usable_general_placement_validation_designs": 11,
+    "rf_placement_train_designs": 92,
+    "rf_placement_validation_designs": 14,
+    "usable_rf_placement_validation_designs": 11,
+    "usable_rf_place_validation_designs": 9,
+    "usable_rf_placement_train_designs": 83,
+    "usable_rf_place_train_designs": 73,
+    "general_placement_test_linht_designs": 1,
+    "rf_placement_test_linht_designs": 1,
+    "usable_rf_placement_test_linht_designs": 1,
+    "usable_rf_place_test_linht_designs": 1
+  }
+}

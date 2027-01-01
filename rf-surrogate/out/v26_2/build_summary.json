@@ -1,0 +1,87 @@
+{
+  "elapsed_s": 857.4026057720184,
+  "split_sha256_v26_1_clean": "fd63927a7d3178fd180048caf0e7eb94e0cbc0a115d6a67a37dbf9b5ddb5ae44",
+  "split_sha256_v26_2_clean": "fd63927a7d3178fd180048caf0e7eb94e0cbc0a115d6a67a37dbf9b5ddb5ae44",
+  "split_identical": true,
+  "before": {
+    "counts": {
+      "boards": 360,
+      "general_placement": 192,
+      "general_placement_train_boards": 180,
+      "usable_general_placement_train_boards": 149,
+      "general_placement_validation_boards": 11,
+      "usable_general_placement_validation_boards": 11,
+      "rf_placement": 168,
+      "rf_placement_train_boards": 148,
+      "usable_rf_placement_train_boards": 126,
+      "rf_placement_validation_boards": 19,
+      "usable_rf_placement_validation_boards": 15,
+      "general_placement_test_linht_boards": 1,
+      "usable_general_placement_test_linht_boards": 1,
+      "rf_placement_test_linht_boards": 1,
+      "usable_rf_placement_test_linht_boards": 1,
+      "rf_nets": 2339
+    },
+    "design_counts": {
+      "general_placement_train_designs": 120,
+      "usable_general_placement_train_designs": 97,
+      "general_placement_validation_designs": 11,
+      "usable_general_placement_validation_designs": 11,
+      "rf_placement_train_designs": 99,
+      "usable_rf_placement_train_designs": 77,
+      "rf_placement_validation_designs": 14,
+      "usable_rf_placement_validation_designs": 10,
+      "general_placement_test_linht_designs": 1,
+      "usable_general_placement_test_linht_designs": 1,
+      "rf_placement_test_linht_designs": 1,
+      "usable_rf_placement_test_linht_designs": 1
+    }
+  },
+  "after": {
+    "counts": {
+      "boards": 360,
+      "general_placement": 216,
+      "general_placement_train_boards": 201,
+      "usable_general_placement_train_boards": 180,
+      "uncertain_boards": 36,
+      "general_placement_validation_boards": 14,
+      "usable_general_placement_validation_boards": 14,
+      "rf_placement": 144,
+      "rf_placement_train_boards": 127,
+      "rf_placement_validation_boards": 16,
+      "usable_rf_placement_validation_boards": 13,
+      "usable_rf_place_validation_boards": 11,
+      "usable_rf_placement_train_boards": 118,
+      "usable_rf_place_train_boards": 108,
+      "general_placement_test_linht_boards": 1,
+      "rf_placement_test_linht_boards": 1,
+      "usable_rf_placement_test_linht_boards": 1,
+      "usable_rf_place_test_linht_boards": 1,
+      "rf_nets": 1375
+    },
+    "design_counts": {
+      "general_placement_train_designs": 127,
+      "usable_general_placement_train_designs": 113,
+      "general_placement_validation_designs": 11,
+      "usable_general_placement_validation_designs": 11,
+      "rf_placement_train_designs": 92,
+      "rf_placement_validation_designs": 14,
+      "usable_rf_placement_validation_designs": 11,
+      "usable_rf_place_validation_designs": 9,
+      "usable_rf_placement_train_designs": 83,
+      "usable_rf_place_train_designs": 73,
+      "general_placement_test_linht_designs": 1,
+      "rf_placement_test_linht_designs": 1,
+      "usable_rf_placement_test_linht_designs": 1,
+      "usable_rf_place_test_linht_designs": 1
+    }
+  },
+  "build": {
+    "elapsed_s": 856.5775859355927,
+    "phase1_kind_counts": {
+      "general_placement": 216,
+      "rf_nets": 1375,
+      "rf_placement": 144
+    }
+  }
+}

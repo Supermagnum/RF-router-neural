@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "boards": 360,
+    "general_placement": 192,
+    "general_placement_train_boards": 180,
+    "usable_general_placement_train_boards": 149,
+    "general_placement_validation_boards": 11,
+    "usable_general_placement_validation_boards": 11,
+    "rf_placement": 168,
+    "rf_placement_train_boards": 148,
+    "usable_rf_placement_train_boards": 126,
+    "rf_placement_validation_boards": 19,
+    "usable_rf_placement_validation_boards": 15,
+    "general_placement_test_linht_boards": 1,
+    "usable_general_placement_test_linht_boards": 1,
+    "rf_placement_test_linht_boards": 1,
+    "usable_rf_placement_test_linht_boards": 1,
+    "rf_nets": 2339
+  },
+  "design_counts": {
+    "general_placement_train_designs": 120,
+    "usable_general_placement_train_designs": 97,
+    "general_placement_validation_designs": 11,
+    "usable_general_placement_validation_designs": 11,
+    "rf_placement_train_designs": 99,
+    "usable_rf_placement_train_designs": 77,
+    "rf_placement_validation_designs": 14,
+    "usable_rf_placement_validation_designs": 10,
+    "general_placement_test_linht_designs": 1,
+    "usable_general_placement_test_linht_designs": 1,
+    "rf_placement_test_linht_designs": 1,
+    "usable_rf_placement_test_linht_designs": 1
+  }
+}

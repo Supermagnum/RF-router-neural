@@ -1,0 +1,3395 @@
+{
+  "n_boards": 360,
+  "n_left_out": 0,
+  "left_out": [],
+  "credits": [
+    {
+      "repo": "boddeke/loox-rf",
+      "license": "GPL-3.0",
+      "url": "https://github.com/boddeke/loox-rf"
+    },
+    {
+      "repo": "eugeniobaglieri/LoRa1276-breakout-board",
+      "license": "MIT",
+      "url": "https://github.com/eugeniobaglieri/LoRa1276-breakout-board"
+    },
+    {
+      "repo": "frankie-eight-days/mochiRadio",
+      "license": "MIT",
+      "url": "https://github.com/frankie-eight-days/mochiRadio"
+    },
+    {
+      "repo": "josevas72/rf-cc1101-esp32",
+      "license": "MIT",
+      "url": "https://github.com/josevas72/rf-cc1101-esp32"
+    },
+    {
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "repo": "Dominik-Workshop/wifi-ble-antenna",
+      "license": "MIT",
+      "url": "https://github.com/Dominik-Workshop/wifi-ble-antenna"
+    },
+    {
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "repo": "movray/antennas",
+      "license": "CERN-OHL",
+      "url": "https://github.com/movray/antennas"
+    },
+    {
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "repo": "plansf/915-MHz-RF-Bandpass-Filter",
+      "license": "MIT",
+      "url": "https://github.com/plansf/915-MHz-RF-Bandpass-Filter"
+    },
+    {
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "repo": "sposh-science/Color-Mixer-PCB",
+      "license": "GPL-3.0",
+      "url": "https://github.com/sposh-science/Color-Mixer-PCB"
+    },
+    {
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "repo": "DJ2RF/DoppelLoraModul-RaspberryPi-HAT",
+      "license": "MIT",
+      "url": "https://github.com/DJ2RF/DoppelLoraModul-RaspberryPi-HAT"
+    },
+    {
+      "repo": "Schenktronics/ST04-quad-mixer",
+      "license": "CC-BY-NC-SA-4.0",
+      "url": "https://github.com/Schenktronics/ST04-quad-mixer"
+    },
+    {
+      "repo": "robbsabolovic/nRF54L15_Rebble_Shield",
+      "license": "MIT",
+      "url": "https://github.com/robbsabolovic/nRF54L15_Rebble_Shield"
+    },
+    {
+      "repo": "robbsabolovic/nRF54L15_Rebble_Shield_ThroughHole",
+      "license": "MIT",
+      "url": "https://github.com/robbsabolovic/nRF54L15_Rebble_Shield_ThroughHole"
+    },
+    {
+      "repo": "charlieh0tel/rpi_hats",
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/charlieh0tel/rpi_hats"
+    },
+    {
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "license": "MIT License",
+      "url": "https://github.com/uzzambutt/NorthernStudios-Low-Noise-Amplifier"
+    },
+    {
+      "repo": "alicjamusial/LNA",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://github.com/alicjamusial/LNA"
+    },
+    {
+      "repo": "tejeez__rf-frontends",
+      "license": "MIT",
+      "url": ""
+    },
+    {
+      "repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+      "license": "MIT",
+      "url": "https://github.com/Eminkaya0/passive-868mhz-backscatter-tag"
+    },
+    {
+      "repo": "volodymyrburdeinyi/ts850-interface",
+      "license": "GPL-3.0",
+      "url": "https://github.com/volodymyrburdeinyi/ts850-interface"
+    },
+    {
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "repo": "greatscottgadgets/hackrf",
+      "license": "GPL-2.0",
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "repo": "greatscottgadgets/hackrf",
+      "license": "CERN-OHL",
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "repo": "Selim-Jrad/rf-mixer-PCB",
+      "license": "MIT",
+      "url": "https://github.com/Selim-Jrad/rf-mixer-PCB"
+    },
+    {
+      "repo": "Brillar0101/pen-mixer",
+      "license": "MIT",
+      "url": "https://github.com/Brillar0101/pen-mixer"
+    },
+    {
+      "repo": "Vickyvikranth0712/nRF52-Water-Quality-Monitoring-Platform",
+      "license": "MIT",
+      "url": "https://github.com/Vickyvikranth0712/nRF52-Water-Quality-Monitoring-Platform"
+    },
+    {
+      "repo": "4x1md/phone_rtty_interface",
+      "license": "MIT",
+      "url": "https://github.com/4x1md/phone_rtty_interface"
+    },
+    {
+      "repo": "ronaldsieber/LoRaAmbientMonitor_PCB",
+      "license": "MIT",
+      "url": "https://github.com/ronaldsieber/LoRaAmbientMonitor_PCB"
+    },
+    {
+      "repo": "tomtor/STM32-RFM95-PCB",
+      "license": "GPL-3.0",
+      "url": "https://github.com/tomtor/STM32-RFM95-PCB"
+    },
+    {
+      "repo": "ad-astra-et-ultra/R.F.-Transceiver-PCB",
+      "license": "MIT",
+      "url": "https://github.com/ad-astra-et-ultra/R.F.-Transceiver-PCB"
+    },
+    {
+      "repo": "RayanA04/433MHz-BLE-Radio",
+      "license": "CERN-OHL",
+      "url": "https://github.com/RayanA04/433MHz-BLE-Radio"
+    },
+    {
+      "repo": "Kubranur-code/nrf54-ble-sensor",
+      "license": "CERN-OHL",
+      "url": "https://github.com/Kubranur-code/nrf54-ble-sensor"
+    },
+    {
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "repo": "mlab-modules/RFSWITCH01",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/RFSWITCH01"
+    },
+    {
+      "repo": "mlab-modules/RFSWITCH01",
+      "license": "GNU General Public License v3.0",
+      "url": "https://github.com/mlab-modules/RFSWITCH01"
+    },
+    {
+      "repo": "mlab-modules/RFIQINT02",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/RFIQINT02"
+    },
+    {
+      "repo": "PRIETOsara/TelecomTransceiverPCBDesign",
+      "license": "MIT",
+      "url": "https://github.com/PRIETOsara/TelecomTransceiverPCBDesign"
+    },
+    {
+      "repo": "mlab-modules/RFIQINT01",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/RFIQINT01"
+    },
+    {
+      "repo": "Venky474/STM32_RF_Demo_PCB",
+      "license": "MIT",
+      "url": "https://github.com/Venky474/STM32_RF_Demo_PCB"
+    },
+    {
+      "repo": "pd0wm/simple-sdr",
+      "license": "MIT",
+      "url": "https://github.com/pd0wm/simple-sdr"
+    },
+    {
+      "repo": "zeroerrata/wideband-lna-433",
+      "license": "CERN-OHL",
+      "url": "https://github.com/zeroerrata/wideband-lna-433"
+    },
+    {
+      "repo": "oresat__oresat-c3-rf",
+      "license": "MIT",
+      "url": ""
+    },
+    {
+      "repo": "zeroerrata/wideband-lna-433",
+      "license": "CERN Open Hardware Licence Version 2 - Permissive",
+      "url": "https://github.com/zeroerrata/wideband-lna-433"
+    },
+    {
+      "repo": "mlab-modules/ISM02",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/ISM02"
+    },
+    {
+      "repo": "denysderihlazov/stm32-nrf24-wireless-node",
+      "license": "MIT",
+      "url": "https://github.com/denysderihlazov/stm32-nrf24-wireless-node"
+    },
+    {
+      "repo": "sjperson/audio-transceiver",
+      "license": "MIT",
+      "url": "https://github.com/sjperson/audio-transceiver"
+    },
+    {
+      "repo": "AndreyPodlesni/stm32wl-lora-rf-pcb",
+      "license": "MIT",
+      "url": "https://github.com/AndreyPodlesni/stm32wl-lora-rf-pcb"
+    },
+    {
+      "repo": "AnyLeaf/elrs-hardware",
+      "license": "MIT",
+      "url": "https://github.com/AnyLeaf/elrs-hardware"
+    },
+    {
+      "repo": "jpmlima/scalingRF",
+      "license": "CERN-OHL",
+      "url": "https://github.com/jpmlima/scalingRF"
+    },
+    {
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "repo": "zeroerrata/mast-lna-868",
+      "license": "CERN-OHL",
+      "url": "https://github.com/zeroerrata/mast-lna-868"
+    },
+    {
+      "repo": "cfbird/ULNA-Lband-2S",
+      "license": "MIT",
+      "url": "https://github.com/cfbird/ULNA-Lband-2S"
+    },
+    {
+      "repo": "erikvanzijst/radioclock",
+      "license": "MIT",
+      "url": "https://github.com/erikvanzijst/radioclock"
+    },
+    {
+      "repo": "wa1hco/Synthesizer-VHF",
+      "license": "GPL-3.0",
+      "url": "https://github.com/wa1hco/Synthesizer-VHF"
+    },
+    {
+      "repo": "wa1hco/Synthesizer-VHF",
+      "license": "GNU General Public License v3.0",
+      "url": "https://github.com/wa1hco/Synthesizer-VHF"
+    },
+    {
+      "repo": "mlab-modules/ISM01",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/ISM01"
+    },
+    {
+      "repo": "Isno-Open/OpenSuperRF",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "url": "https://github.com/Isno-Open/OpenSuperRF"
+    },
+    {
+      "repo": "SpaceTeam/STS1_RF_Module",
+      "license": "MIT",
+      "url": "https://github.com/SpaceTeam/STS1_RF_Module"
+    },
+    {
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "repo": "IPrometheusI/Mixer",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/IPrometheusI/Mixer"
+    },
+    {
+      "repo": "DADDesign-Projects/Asynchronous-SPDIF-Mixer",
+      "license": "MIT",
+      "url": "https://github.com/DADDesign-Projects/Asynchronous-SPDIF-Mixer"
+    },
+    {
+      "repo": "ur8us/astra918sdr-felix",
+      "license": "MIT",
+      "url": "https://github.com/ur8us/astra918sdr-felix"
+    },
+    {
+      "repo": "mangobanaani/cirradio",
+      "license": "MIT License",
+      "url": "https://github.com/mangobanaani/cirradio"
+    },
+    {
+      "repo": "galopago/dil-breakout-pcb",
+      "license": "MIT",
+      "url": "https://github.com/galopago/dil-breakout-pcb"
+    },
+    {
+      "repo": "jedwardo-pb/hive-sensor-hardware",
+      "license": "MIT",
+      "url": "https://github.com/jedwardo-pb/hive-sensor-hardware"
+    },
+    {
+      "repo": "wayri/SPIKE",
+      "license": "Apache-2.0",
+      "url": "https://github.com/wayri/SPIKE"
+    },
+    {
+      "repo": "charlieh0tel/emi_magloop",
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/charlieh0tel/emi_magloop"
+    },
+    {
+      "repo": "M17-Project/LinHT-hw",
+      "license": "CC-BY-NC-SA-4.0",
+      "url": "https://github.com/M17-Project/LinHT-hw"
+    },
+    {
+      "repo": "admin-2026/kicad_ems_plugin_pub",
+      "license": "MIT",
+      "url": "https://github.com/admin-2026/kicad_ems_plugin_pub"
+    },
+    {
+      "repo": "etere-ai/etere-diy",
+      "license": "MIT",
+      "url": "https://github.com/etere-ai/etere-diy"
+    },
+    {
+      "repo": "Evans-Kwashie/UART-2-RS-485-PCB",
+      "license": "CERN-OHL",
+      "url": "https://github.com/Evans-Kwashie/UART-2-RS-485-PCB"
+    },
+    {
+      "repo": "mlab-modules/SATABAL01",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/SATABAL01"
+    },
+    {
+      "repo": "Blaze-Pascal/EKA-PiF-MIFA",
+      "license": "MIT",
+      "url": "https://github.com/Blaze-Pascal/EKA-PiF-MIFA"
+    },
+    {
+      "repo": "charlieh0tel/ddf_array",
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/charlieh0tel/ddf_array"
+    },
+    {
+      "repo": "borisnimcevic/embroidery-nfc",
+      "license": "CERN-OHL",
+      "url": "https://github.com/borisnimcevic/embroidery-nfc"
+    },
+    {
+      "repo": "Viniciusom13/esp32-weather-station-pcb",
+      "license": "MIT",
+      "url": "https://github.com/Viniciusom13/esp32-weather-station-pcb"
+    },
+    {
+      "repo": "thomaslr/MultiBand6-ESP32-AtomicBeacon",
+      "license": "CERN-OHL",
+      "url": "https://github.com/thomaslr/MultiBand6-ESP32-AtomicBeacon"
+    },
+    {
+      "repo": "Prateek-elec/elrs-receiver-pcb",
+      "license": "MIT",
+      "url": "https://github.com/Prateek-elec/elrs-receiver-pcb"
+    },
+    {
+      "repo": "MelexinVN/bs_kombo_bs",
+      "license": "GPL-3.0",
+      "url": "https://github.com/MelexinVN/bs_kombo_bs"
+    },
+    {
+      "repo": "wodowiesel/SW-Meter",
+      "license": "CERN-OHL",
+      "url": "https://github.com/wodowiesel/SW-Meter"
+    },
+    {
+      "repo": "srjofficial/satellite-model",
+      "license": "MIT",
+      "url": "https://github.com/srjofficial/satellite-model"
+    },
+    {
+      "repo": "mlab-modules/BP02",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/BP02"
+    },
+    {
+      "repo": "nizarmojab-eng/ESP32-S3-IoT-Board",
+      "license": "CERN-OHL",
+      "url": "https://github.com/nizarmojab-eng/ESP32-S3-IoT-Board"
+    },
+    {
+      "repo": "zmuhammad07/Walky_Talky",
+      "license": "MIT",
+      "url": "https://github.com/zmuhammad07/Walky_Talky"
+    },
+    {
+      "repo": "Vira5413/Kinetic_Switch_Pcb",
+      "license": "CERN-OHL",
+      "url": "https://github.com/Vira5413/Kinetic_Switch_Pcb"
+    },
+    {
+      "repo": "officialayush5839-arch/Wilo-Receiver-PCB",
+      "license": "MIT",
+      "url": "https://github.com/officialayush5839-arch/Wilo-Receiver-PCB"
+    },
+    {
+      "repo": "rigplane/rig-iq",
+      "license": "CERN-OHL",
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "repo": "rigplane/rig-iq",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "repo": "ConnorRigby/underglow2",
+      "license": "Apache-2.0",
+      "url": "https://github.com/ConnorRigby/underglow2"
+    },
+    {
+      "repo": "sergimarsol/CAN-Bus-Car-Lights-PCB",
+      "license": "MIT",
+      "url": "https://github.com/sergimarsol/CAN-Bus-Car-Lights-PCB"
+    },
+    {
+      "repo": "sourabh-devrukhkar/iot-esp32-hw",
+      "license": "MIT",
+      "url": "https://github.com/sourabh-devrukhkar/iot-esp32-hw"
+    },
+    {
+      "repo": "bobberdolle1/SkySweep32",
+      "license": "GPL-3.0",
+      "url": "https://github.com/bobberdolle1/SkySweep32"
+    },
+    {
+      "repo": "grigoredy-gif/qfh-weather-satellite-station-",
+      "license": "MIT",
+      "url": "https://github.com/grigoredy-gif/qfh-weather-satellite-station-"
+    },
+    {
+      "repo": "mlab-modules/QFHMIX01",
+      "license": "GPL-3.0",
+      "url": "https://github.com/mlab-modules/QFHMIX01"
+    },
+    {
+      "repo": "MR-DOS/MWGEN-G1",
+      "license": "GPL-3.0",
+      "url": "https://github.com/MR-DOS/MWGEN-G1"
+    }
+  ],
+  "boards": [
+    {
+      "id": "out__v24_netplace__boards__boddeke__loox-rf__pcb__loox_tx.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/boddeke__loox-rf/pcb/loox_tx.kicad_pcb",
+      "repo": "boddeke/loox-rf",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/boddeke/loox-rf"
+    },
+    {
+      "id": "out__v24_netplace__boards__eugeniobaglieri__LoRa1276-breakout-board__LoRa.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/eugeniobaglieri__LoRa1276-breakout-board/LoRa.kicad_pcb",
+      "repo": "eugeniobaglieri/LoRa1276-breakout-board",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/eugeniobaglieri/LoRa1276-breakout-board"
+    },
+    {
+      "id": "out__v24_netplace__boards__frankie-eight-days__mochiRadio__CoinCellSensor.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/frankie-eight-days__mochiRadio/CoinCellSensor.kicad_pcb",
+      "repo": "frankie-eight-days/mochiRadio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/frankie-eight-days/mochiRadio"
+    },
+    {
+      "id": "out__v24_netplace__boards__josevas72__rf-cc1101-esp32__hardware__pcb-v2__kicad-xiao__rf_cc1101_v2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad-xiao/rf_cc1101_v2.kicad_pcb",
+      "repo": "josevas72/rf-cc1101-esp32",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/josevas72/rf-cc1101-esp32"
+    },
+    {
+      "id": "out__v24_netplace__boards__josevas72__rf-cc1101-esp32__hardware__pcb-v2__kicad__rf_cc1101_v2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb-v2/kicad/rf_cc1101_v2.kicad_pcb",
+      "repo": "josevas72/rf-cc1101-esp32",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/josevas72/rf-cc1101-esp32"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__filter-test-boards__MiniCircuits-LTCC__MiniCircuits-LTCC.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/filter-test-boards/MiniCircuits-LTCC/MiniCircuits-LTCC.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__Dominik-Workshop__wifi-ble-antenna__pcb__wifi-ble-antenna.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Dominik-Workshop__wifi-ble-antenna/pcb/wifi-ble-antenna.kicad_pcb",
+      "repo": "Dominik-Workshop/wifi-ble-antenna",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Dominik-Workshop/wifi-ble-antenna"
+    },
+    {
+      "id": "out__v24_netplace__boards__maelh__radio-frequency-prototype-boards__RF_ProtoBoard__RF_ProtoBoard.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb",
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e2-rfjunction__pcb-e2-rfjunction.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e2-revA-E3__pcb-e2-rfjunction.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__movray__antennas__dipole-868__dipole-868.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/movray__antennas/dipole-868/dipole-868.kicad_pcb",
+      "repo": "movray/antennas",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/movray/antennas"
+    },
+    {
+      "id": "refs__maelh__radio-frequency-prototype-boards__RF_ProtoBoard__RF_ProtoBoard.kicad_pcb",
+      "pcb": "refs/maelh__radio-frequency-prototype-boards/RF_ProtoBoard/RF_ProtoBoard.kicad_pcb",
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e2-rfjunction__pcb-e2-rfjunction.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e2-revA-E3__pcb-e2-rfjunction.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__josevas72__rf-cc1101-esp32__hardware__pcb__kicad__rf_cc1101.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/josevas72__rf-cc1101-esp32/hardware/pcb/kicad/rf_cc1101.kicad_pcb",
+      "repo": "josevas72/rf-cc1101-esp32",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/josevas72/rf-cc1101-esp32"
+    },
+    {
+      "id": "out__v24_netplace__boards__movray__antennas__moxon-868__moxon-868.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/movray__antennas/moxon-868/moxon-868.kicad_pcb",
+      "repo": "movray/antennas",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/movray/antennas"
+    },
+    {
+      "id": "out__v24_netplace__boards__plansf__915-MHz-RF-Bandpass-Filter__hardware__rf915.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/plansf__915-MHz-RF-Bandpass-Filter/hardware/rf915.kicad_pcb",
+      "repo": "plansf/915-MHz-RF-Bandpass-Filter",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/plansf/915-MHz-RF-Bandpass-Filter"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__lpf10.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf10.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__lpf15.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf15.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__lpf20.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf20.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__lpf40.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/lpf40.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__maelh__radio-frequency-prototype-boards__RF_ProtoBoard_Extended__RF_ProtoBoard_Extended.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/maelh__radio-frequency-prototype-boards/RF_ProtoBoard_Extended/RF_ProtoBoard_Extended.kicad_pcb",
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "id": "out__v24_netplace__boards__sposh-science__Color-Mixer-PCB__rgbled.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/sposh-science__Color-Mixer-PCB/rgbled.kicad_pcb",
+      "repo": "sposh-science/Color-Mixer-PCB",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/sposh-science/Color-Mixer-PCB"
+    },
+    {
+      "id": "refs__maelh__radio-frequency-prototype-boards__RF_ProtoBoard_Extended__RF_ProtoBoard_Extended.kicad_pcb",
+      "pcb": "refs/maelh__radio-frequency-prototype-boards/RF_ProtoBoard_Extended/RF_ProtoBoard_Extended.kicad_pcb",
+      "repo": "maelh/radio-frequency-prototype-boards",
+      "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/maelh/radio-frequency-prototype-boards"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_lna_board__proto_lna_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_lna_board/proto_lna_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__DJ2RF__DoppelLoraModul-RaspberryPi-HAT__DoppelLoraModulauf Raspi.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/DJ2RF__DoppelLoraModul-RaspberryPi-HAT/DoppelLoraModulauf Raspi.kicad_pcb",
+      "repo": "DJ2RF/DoppelLoraModul-RaspberryPi-HAT",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/DJ2RF/DoppelLoraModul-RaspberryPi-HAT"
+    },
+    {
+      "id": "out__v24_netplace__boards__Schenktronics__ST04-quad-mixer__hardware__panel__4ch Mixer Faceplate.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/panel/4ch Mixer Faceplate.kicad_pcb",
+      "repo": "Schenktronics/ST04-quad-mixer",
+      "license": "CC-BY-NC-SA-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Schenktronics/ST04-quad-mixer"
+    },
+    {
+      "id": "out__v24_netplace__boards__robbsabolovic__nRF54L15_Rebble_Shield__nRF54L15_Rebble_Shield.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/robbsabolovic__nRF54L15_Rebble_Shield/nRF54L15_Rebble_Shield.kicad_pcb",
+      "repo": "robbsabolovic/nRF54L15_Rebble_Shield",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/robbsabolovic/nRF54L15_Rebble_Shield"
+    },
+    {
+      "id": "out__v24_netplace__boards__robbsabolovic__nRF54L15_Rebble_Shield_ThroughHole__nRF54L15_Rebble_Shield_ThroughHole.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/robbsabolovic__nRF54L15_Rebble_Shield_ThroughHole/nRF54L15_Rebble_Shield_ThroughHole.kicad_pcb",
+      "repo": "robbsabolovic/nRF54L15_Rebble_Shield_ThroughHole",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/robbsabolovic/nRF54L15_Rebble_Shield_ThroughHole"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__lora_nicerf_hat__lora_nicerf_hat.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/lora_nicerf_hat/lora_nicerf_hat.kicad_pcb",
+      "repo": "charlieh0tel/rpi_hats",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/rpi_hats"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ads_bee_rf_board__proto_ads_bee_rf_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ads_bee_rf_board/proto_ads_bee_rf_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "refs__uzzambutt__NorthernStudios-Low-Noise-Amplifier__LNA__LNA.kicad_pcb",
+      "pcb": "refs/uzzambutt__NorthernStudios-Low-Noise-Amplifier/LNA/LNA.kicad_pcb",
+      "repo": "uzzambutt/NorthernStudios-Low-Noise-Amplifier",
+      "license": "MIT License",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/uzzambutt/NorthernStudios-Low-Noise-Amplifier"
+    },
+    {
+      "id": "refs__new_sources__alicjamusial_lna__lna__lna.kicad_pcb",
+      "pcb": "refs/new_sources/alicjamusial_lna/lna/lna.kicad_pcb",
+      "repo": "alicjamusial/LNA",
+      "license": "CC-BY-SA-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/alicjamusial/LNA"
+    },
+    {
+      "id": "refs__tejeez__rf-frontends__lc_bpf__lc_bpf.kicad_pcb",
+      "pcb": "refs/tejeez__rf-frontends/lc_bpf/lc_bpf.kicad_pcb",
+      "repo": "tejeez__rf-frontends",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": ""
+    },
+    {
+      "id": "out__v24_netplace__boards__Eminkaya0__passive-868mhz-backscatter-tag__hardware__v4_flex_ultra_thin__pasif_etiket_v4_flex.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Eminkaya0__passive-868mhz-backscatter-tag/hardware/v4_flex_ultra_thin/pasif_etiket_v4_flex.kicad_pcb",
+      "repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Eminkaya0/passive-868mhz-backscatter-tag"
+    },
+    {
+      "id": "out__v24_netplace__boards__volodymyrburdeinyi__ts850-interface__hardware__tp4_buffer__tp4_buffer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/tp4_buffer/tp4_buffer.kicad_pcb",
+      "repo": "volodymyrburdeinyi/ts850-interface",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/volodymyrburdeinyi/ts850-interface"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__interf_u__interf_u.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/interf_u/interf_u.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "refs__new_sources__hackrf__hardware__LNA915__LNA915.kicad_pcb",
+      "pcb": "refs/new_sources/hackrf/hardware/LNA915/LNA915.kicad_pcb",
+      "repo": "greatscottgadgets/hackrf",
+      "license": "GPL-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "id": "refs__new_sources__lna1109__LNA1109.kicad_pcb",
+      "pcb": "refs/new_sources/lna1109/LNA1109.kicad_pcb",
+      "repo": "greatscottgadgets/hackrf",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "id": "out__v24_netplace__boards__Selim-Jrad__rf-mixer-PCB__rf Mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Selim-Jrad__rf-mixer-PCB/rf Mixer.kicad_pcb",
+      "repo": "Selim-Jrad/rf-mixer-PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Selim-Jrad/rf-mixer-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__Brillar0101__pen-mixer__production__kicad__v1__pen-mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v1/pen-mixer.kicad_pcb",
+      "repo": "Brillar0101/pen-mixer",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Brillar0101/pen-mixer"
+    },
+    {
+      "id": "out__v24_netplace__boards__Eminkaya0__passive-868mhz-backscatter-tag__hardware__v3_pic10lf322__pasif_etiket_v3.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Eminkaya0__passive-868mhz-backscatter-tag/hardware/v3_pic10lf322/pasif_etiket_v3.kicad_pcb",
+      "repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Eminkaya0/passive-868mhz-backscatter-tag"
+    },
+    {
+      "id": "out__v24_netplace__boards__Eminkaya0__passive-868mhz-backscatter-tag__hardware__v4_1_diy_hand_solder__pasif_etiket_v4_diy.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Eminkaya0__passive-868mhz-backscatter-tag/hardware/v4_1_diy_hand_solder/pasif_etiket_v4_diy.kicad_pcb",
+      "repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Eminkaya0/passive-868mhz-backscatter-tag"
+    },
+    {
+      "id": "out__v24_netplace__boards__Brillar0101__pen-mixer__production__kicad__pen-mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/pen-mixer.kicad_pcb",
+      "repo": "Brillar0101/pen-mixer",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Brillar0101/pen-mixer"
+    },
+    {
+      "id": "out__v24_netplace__boards__Brillar0101__pen-mixer__production__kicad__v2__pen-mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Brillar0101__pen-mixer/production/kicad/v2/pen-mixer.kicad_pcb",
+      "repo": "Brillar0101/pen-mixer",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Brillar0101/pen-mixer"
+    },
+    {
+      "id": "out__v24_netplace__boards__Vickyvikranth0712__nRF52-Water-Quality-Monitoring-Platform__hardware__KiCad_Project__AquaSense__AquaSense.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Vickyvikranth0712__nRF52-Water-Quality-Monitoring-Platform/hardware/KiCad_Project/AquaSense/AquaSense.kicad_pcb",
+      "repo": "Vickyvikranth0712/nRF52-Water-Quality-Monitoring-Platform",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Vickyvikranth0712/nRF52-Water-Quality-Monitoring-Platform"
+    },
+    {
+      "id": "out__v24_netplace__boards__Eminkaya0__passive-868mhz-backscatter-tag__hardware__v2_msp430_wisp__pasif_etiket_v2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Eminkaya0__passive-868mhz-backscatter-tag/hardware/v2_msp430_wisp/pasif_etiket_v2.kicad_pcb",
+      "repo": "Eminkaya0/passive-868mhz-backscatter-tag",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Eminkaya0/passive-868mhz-backscatter-tag"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__uhf.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/uhf.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__vhf.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/vhf.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__4x1md__phone_rtty_interface__pcb__phone_rtty_rev_a__phone_rtty_rev_a.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/4x1md__phone_rtty_interface/pcb/phone_rtty_rev_a/phone_rtty_rev_a.kicad_pcb",
+      "repo": "4x1md/phone_rtty_interface",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/4x1md/phone_rtty_interface"
+    },
+    {
+      "id": "out__v24_netplace__boards__ronaldsieber__LoRaAmbientMonitor_PCB__LoRaAmbientMonitor_PCB__LoRaAmbientMonitor_PCB.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/ronaldsieber__LoRaAmbientMonitor_PCB/LoRaAmbientMonitor_PCB/LoRaAmbientMonitor_PCB.kicad_pcb",
+      "repo": "ronaldsieber/LoRaAmbientMonitor_PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/ronaldsieber/LoRaAmbientMonitor_PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__tomtor__STM32-RFM95-PCB__STM-LORA.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/tomtor__STM32-RFM95-PCB/STM-LORA.kicad_pcb",
+      "repo": "tomtor/STM32-RFM95-PCB",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/tomtor/STM32-RFM95-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__4x1md__phone_rtty_interface__pcb__phone_rtty_rev_b__phone_rtty_rev_b.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/4x1md__phone_rtty_interface/pcb/phone_rtty_rev_b/phone_rtty_rev_b.kicad_pcb",
+      "repo": "4x1md/phone_rtty_interface",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/4x1md/phone_rtty_interface"
+    },
+    {
+      "id": "out__v24_netplace__boards__ad-astra-et-ultra__R.F.-Transceiver-PCB__pcb.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/ad-astra-et-ultra__R.F.-Transceiver-PCB/pcb.kicad_pcb",
+      "repo": "ad-astra-et-ultra/R.F.-Transceiver-PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/ad-astra-et-ultra/R.F.-Transceiver-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__tomtor__STM32-RFM95-PCB__AVR-LORA-805.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/tomtor__STM32-RFM95-PCB/AVR-LORA-805.kicad_pcb",
+      "repo": "tomtor/STM32-RFM95-PCB",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/tomtor/STM32-RFM95-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__tomtor__STM32-RFM95-PCB__AVR-LORA.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/tomtor__STM32-RFM95-PCB/AVR-LORA.kicad_pcb",
+      "repo": "tomtor/STM32-RFM95-PCB",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/tomtor/STM32-RFM95-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__RayanA04__433MHz-BLE-Radio__hardware__433MHz-BLE-Radio.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/RayanA04__433MHz-BLE-Radio/hardware/433MHz-BLE-Radio.kicad_pcb",
+      "repo": "RayanA04/433MHz-BLE-Radio",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/RayanA04/433MHz-BLE-Radio"
+    },
+    {
+      "id": "out__v24_netplace__boards__Kubranur-code__nrf54-ble-sensor__nrf54-ble-sensor.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Kubranur-code__nrf54-ble-sensor/nrf54-ble-sensor.kicad_pcb",
+      "repo": "Kubranur-code/nrf54-ble-sensor",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Kubranur-code/nrf54-ble-sensor"
+    },
+    {
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__div_4px2__div_4px2.kicad_pcb",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/div_4px2/div_4px2.kicad_pcb",
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300R__01-Interface__PA300R.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300R/01-Interface/PA300R.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__RFSWITCH01__hw__sch_pcb__RFSWITCH01.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb",
+      "repo": "mlab-modules/RFSWITCH01",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/RFSWITCH01"
+    },
+    {
+      "id": "refs__mlab-modules__RFSWITCH01__hw__sch_pcb__RFSWITCH01.kicad_pcb",
+      "pcb": "refs/mlab-modules__RFSWITCH01/hw/sch_pcb/RFSWITCH01.kicad_pcb",
+      "repo": "mlab-modules/RFSWITCH01",
+      "license": "GNU General Public License v3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/RFSWITCH01"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__RFIQINT02__hw__sch_pcb__RFIQINT02B.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__RFIQINT02/hw/sch_pcb/RFIQINT02B.kicad_pcb",
+      "repo": "mlab-modules/RFIQINT02",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/RFIQINT02"
+    },
+    {
+      "id": "out__v24_netplace__boards__PRIETOsara__TelecomTransceiverPCBDesign__TxCircuitTransPCB__PCBTransceiverTxCirc.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/TxCircuitTransPCB/PCBTransceiverTxCirc.kicad_pcb",
+      "repo": "PRIETOsara/TelecomTransceiverPCBDesign",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PRIETOsara/TelecomTransceiverPCBDesign"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__RFIQINT01__hw__sch_pcb__RFIQINT01B.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__RFIQINT01/hw/sch_pcb/RFIQINT01B.kicad_pcb",
+      "repo": "mlab-modules/RFIQINT01",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/RFIQINT01"
+    },
+    {
+      "id": "refs__tejeez__rf-frontends__wififem__wififem.kicad_pcb",
+      "pcb": "refs/tejeez__rf-frontends/wififem/wififem.kicad_pcb",
+      "repo": "tejeez__rf-frontends",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": ""
+    },
+    {
+      "id": "out__v24_netplace__boards__Venky474__STM32_RF_Demo_PCB__STM32_RF.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Venky474__STM32_RF_Demo_PCB/STM32_RF.kicad_pcb",
+      "repo": "Venky474/STM32_RF_Demo_PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Venky474/STM32_RF_Demo_PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__pd0wm__simple-sdr__pcb__sdr.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/pd0wm__simple-sdr/pcb/sdr.kicad_pcb",
+      "repo": "pd0wm/simple-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/pd0wm/simple-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__zeroerrata__wideband-lna-433__kicad__wideband_lna_saw433.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "repo": "zeroerrata/wideband-lna-433",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/zeroerrata/wideband-lna-433"
+    },
+    {
+      "id": "refs__oresat__oresat-c3-rf__KiCad__amp-PA-GRF5504-with-detect.kicad_pcb",
+      "pcb": "refs/oresat__oresat-c3-rf/KiCad/amp-PA-GRF5504-with-detect.kicad_pcb",
+      "repo": "oresat__oresat-c3-rf",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": ""
+    },
+    {
+      "id": "refs__zeroerrata__wideband-lna-433__kicad__wideband_lna_saw433.kicad_pcb",
+      "pcb": "refs/zeroerrata__wideband-lna-433/kicad/wideband_lna_saw433.kicad_pcb",
+      "repo": "zeroerrata/wideband-lna-433",
+      "license": "CERN Open Hardware Licence Version 2 - Permissive",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/zeroerrata/wideband-lna-433"
+    },
+    {
+      "id": "refs__tejeez__rf-frontends__70cm_2W_PA__70cm_pa.kicad_pcb",
+      "pcb": "refs/tejeez__rf-frontends/70cm_2W_PA/70cm_pa.kicad_pcb",
+      "repo": "tejeez__rf-frontends",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": ""
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__ISM02__hw__sch_pcb__ISM02.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__ISM02/hw/sch_pcb/ISM02.kicad_pcb",
+      "repo": "mlab-modules/ISM02",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/ISM02"
+    },
+    {
+      "id": "out__v24_netplace__boards__denysderihlazov__stm32-nrf24-wireless-node__hardware__revB__kicad__nRF24Radio_STM32G431KB.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/denysderihlazov__stm32-nrf24-wireless-node/hardware/revB/kicad/nRF24Radio_STM32G431KB.kicad_pcb",
+      "repo": "denysderihlazov/stm32-nrf24-wireless-node",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/denysderihlazov/stm32-nrf24-wireless-node"
+    },
+    {
+      "id": "out__v24_netplace__boards__sjperson__audio-transceiver__hardware__kicad__tpg-transceptor.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/sjperson__audio-transceiver/hardware/kicad/tpg-transceptor.kicad_pcb",
+      "repo": "sjperson/audio-transceiver",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/sjperson/audio-transceiver"
+    },
+    {
+      "id": "out__v24_netplace__boards__AndreyPodlesni__stm32wl-lora-rf-pcb__STM32Lora_Tempreture_sensor.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/AndreyPodlesni__stm32wl-lora-rf-pcb/STM32Lora_Tempreture_sensor.kicad_pcb",
+      "repo": "AndreyPodlesni/stm32wl-lora-rf-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/AndreyPodlesni/stm32wl-lora-rf-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__Schenktronics__ST04-quad-mixer__hardware__mixer__4ch Mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/mixer/4ch Mixer.kicad_pcb",
+      "repo": "Schenktronics/ST04-quad-mixer",
+      "license": "CC-BY-NC-SA-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Schenktronics/ST04-quad-mixer"
+    },
+    {
+      "id": "refs__new_sources__anyleaf_elrs__kicad files__single radio pcb.kicad_pcb",
+      "pcb": "refs/new_sources/anyleaf_elrs/kicad files/single radio pcb.kicad_pcb",
+      "repo": "AnyLeaf/elrs-hardware",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/AnyLeaf/elrs-hardware"
+    },
+    {
+      "id": "out__v24_netplace__boards__jpmlima__scalingRF__hardware__poe_module__poe_module.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jpmlima__scalingRF/hardware/poe_module/poe_module.kicad_pcb",
+      "repo": "jpmlima/scalingRF",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jpmlima/scalingRF"
+    },
+    {
+      "id": "refs__new_sources__anyleaf_elrs__kicad files__dual radio pcb.kicad_pcb",
+      "pcb": "refs/new_sources/anyleaf_elrs/kicad files/dual radio pcb.kicad_pcb",
+      "repo": "AnyLeaf/elrs-hardware",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/AnyLeaf/elrs-hardware"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-lora__hardware__kicad__zd-lora.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-lora/hardware/kicad/zd-lora.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__zeroerrata__mast-lna-868__kicad__lna868_mast.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/zeroerrata__mast-lna-868/kicad/lna868_mast.kicad_pcb",
+      "repo": "zeroerrata/mast-lna-868",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/zeroerrata/mast-lna-868"
+    },
+    {
+      "id": "refs__new_sources__ulna_lband__hardware__ULNA_Lband_2S__ULNA_Lband_2S.kicad_pcb",
+      "pcb": "refs/new_sources/ulna_lband/hardware/ULNA_Lband_2S/ULNA_Lband_2S.kicad_pcb",
+      "repo": "cfbird/ULNA-Lband-2S",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/cfbird/ULNA-Lband-2S"
+    },
+    {
+      "id": "refs__new_sources__pocketsdr__FE_2CH__HW__v2.3__pocket_sdr_v2.3.kicad_pcb",
+      "pcb": "refs/new_sources/pocketsdr/FE_2CH/HW/v2.3/pocket_sdr_v2.3.kicad_pcb",
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "id": "out__v24_netplace__boards__erikvanzijst__radioclock__kicad__atomic_clock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/erikvanzijst__radioclock/kicad/atomic_clock.kicad_pcb",
+      "repo": "erikvanzijst/radioclock",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/erikvanzijst/radioclock"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__control.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/control.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__PRIETOsara__TelecomTransceiverPCBDesign__RxCircuitTransPCB__PCBTransceiverRxCirc.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/RxCircuitTransPCB/PCBTransceiverRxCirc.kicad_pcb",
+      "repo": "PRIETOsara/TelecomTransceiverPCBDesign",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PRIETOsara/TelecomTransceiverPCBDesign"
+    },
+    {
+      "id": "out__v24_netplace__boards__wa1hco__Synthesizer-VHF__hardware__Synthesizer-VHF.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "repo": "wa1hco/Synthesizer-VHF",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wa1hco/Synthesizer-VHF"
+    },
+    {
+      "id": "refs__wa1hco__Synthesizer-VHF__hardware__Synthesizer-VHF.kicad_pcb",
+      "pcb": "refs/wa1hco__Synthesizer-VHF/hardware/Synthesizer-VHF.kicad_pcb",
+      "repo": "wa1hco/Synthesizer-VHF",
+      "license": "GNU General Public License v3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wa1hco/Synthesizer-VHF"
+    },
+    {
+      "id": "out__v24_netplace__boards__olegantonov__skywave-sdr__hardware__d1__ecad__hf.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/olegantonov__skywave-sdr/hardware/d1/ecad/hf.kicad_pcb",
+      "repo": "olegantonov/skywave-sdr",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/olegantonov/skywave-sdr"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__ISM01__hw__sch_pcb__ISM01.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__ISM01/hw/sch_pcb/ISM01.kicad_pcb",
+      "repo": "mlab-modules/ISM01",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/ISM01"
+    },
+    {
+      "id": "refs__Isno-Open__OpenSuperRF__hardware__super__isno-super-v1.0.kicad_pcb",
+      "pcb": "refs/Isno-Open__OpenSuperRF/hardware/super/isno-super-v1.0.kicad_pcb",
+      "repo": "Isno-Open/OpenSuperRF",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Isno-Open/OpenSuperRF"
+    },
+    {
+      "id": "refs__new_sources__sts1_rf_module__rf_module__rf_module.kicad_pcb",
+      "pcb": "refs/new_sources/sts1_rf_module/rf_module/rf_module.kicad_pcb",
+      "repo": "SpaceTeam/STS1_RF_Module",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/SpaceTeam/STS1_RF_Module"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_foot_grf_4l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_foot_grf_4l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-lora__archive__v1_lr1121__kicad__zd-lora.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-lora/archive/v1_lr1121/kicad/zd-lora.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__multichannel__multichannel_mixer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/multichannel/multichannel_mixer.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__IPrometheusI__Mixer__v2__PCB__mixer_audio.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/IPrometheusI__Mixer/v2/PCB/mixer_audio.kicad_pcb",
+      "repo": "IPrometheusI/Mixer",
+      "license": "CC-BY-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/IPrometheusI/Mixer"
+    },
+    {
+      "id": "out__v24_netplace__boards__DADDesign-Projects__Asynchronous-SPDIF-Mixer__KiCad__MIxer_SPDIF_V1.0.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/DADDesign-Projects__Asynchronous-SPDIF-Mixer/KiCad/MIxer_SPDIF_V1.0.kicad_pcb",
+      "repo": "DADDesign-Projects/Asynchronous-SPDIF-Mixer",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/DADDesign-Projects/Asynchronous-SPDIF-Mixer"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__panel_proto_lna_board__panel_proto_lna_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/panel_proto_lna_board/panel_proto_lna_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "refs__new_sources__hackrf__hardware__operacake__operacake.kicad_pcb",
+      "pcb": "refs/new_sources/hackrf/hardware/operacake/operacake.kicad_pcb",
+      "repo": "greatscottgadgets/hackrf",
+      "license": "GPL-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "id": "refs__new_sources__pocketsdr__FE_4CH__HW__v3.0__v3.0.kicad_pcb",
+      "pcb": "refs/new_sources/pocketsdr/FE_4CH/HW/v3.0/v3.0.kicad_pcb",
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "id": "out__v24_netplace__boards__volodymyrburdeinyi__ts850-interface__hardware__ts850_shield.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/volodymyrburdeinyi__ts850-interface/hardware/ts850_shield.kicad_pcb",
+      "repo": "volodymyrburdeinyi/ts850-interface",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/volodymyrburdeinyi/ts850-interface"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-uhf__hardware__kicad__zd-uhf.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-uhf/hardware/kicad/zd-uhf.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__ur8us__astra918sdr-felix__KiCAD__astra918sdr-felix.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/ur8us__astra918sdr-felix/KiCAD/astra918sdr-felix.kicad_pcb",
+      "repo": "ur8us/astra918sdr-felix",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/ur8us/astra918sdr-felix"
+    },
+    {
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__v4.1__v4.1.kicad_pcb",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/v4.1/v4.1.kicad_pcb",
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "id": "refs__new_sources__pocketsdr__FE_8CH__HW__v4.0__v4.0.kicad_pcb",
+      "pcb": "refs/new_sources/pocketsdr/FE_8CH/HW/v4.0/v4.0.kicad_pcb",
+      "repo": "osqzss/PocketSDR",
+      "license": "BSD-2-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/osqzss/PocketSDR"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-sdr__hardware__kicad__zd-sdr.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-sdr/hardware/kicad/zd-sdr.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "refs__new_sources__hackrf__hardware__neapolitan__neapolitan.kicad_pcb",
+      "pcb": "refs/new_sources/hackrf/hardware/neapolitan/neapolitan.kicad_pcb",
+      "repo": "greatscottgadgets/hackrf",
+      "license": "GPL-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/greatscottgadgets/hackrf"
+    },
+    {
+      "id": "refs__mangobanaani__cirradio__hardware__cirradio-devboard__cirradio-devboard.kicad_pcb",
+      "pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+      "repo": "mangobanaani/cirradio",
+      "license": "MIT License",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mangobanaani/cirradio"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__microwave__microwave.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/microwave/microwave.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__inductor-coupons__inductor-coupons.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/inductor-coupons/inductor-coupons.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-ring__pcb-c-ring.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-ring-revA-R1__pcb-c-ring.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-ring__pcb-c-ring.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-ring-revA-R1__pcb-c-ring.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__rpi_hat_templates__rpi_hat_template_hat_smt_bot__rpi_hat_template_hat_smt_bot.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_hat_smt_bot/rpi_hat_template_hat_smt_bot.kicad_pcb",
+      "repo": "charlieh0tel/rpi_hats",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/rpi_hats"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__rpi_hat_templates__rpi_hat_template_uhat_smt_bot__rpi_hat_template_uhat_smt_bot.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_uhat_smt_bot/rpi_hat_template_uhat_smt_bot.kicad_pcb",
+      "repo": "charlieh0tel/rpi_hats",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/rpi_hats"
+    },
+    {
+      "id": "out__v24_netplace__boards__galopago__dil-breakout-pcb__ms88sf2__ms88sf2-breakout.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/ms88sf2/ms88sf2-breakout.kicad_pcb",
+      "repo": "galopago/dil-breakout-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/galopago/dil-breakout-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__galopago__dil-breakout-pcb__rak11300__RAK11300_BREAKOUT.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/rak11300/RAK11300_BREAKOUT.kicad_pcb",
+      "repo": "galopago/dil-breakout-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/galopago/dil-breakout-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__galopago__dil-breakout-pcb__rak3172__RAK3172_BREAKOUT.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/rak3172/RAK3172_BREAKOUT.kicad_pcb",
+      "repo": "galopago/dil-breakout-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/galopago/dil-breakout-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__jedwardo-pb__hive-sensor-hardware__pcb__hive-sensor-pcb-v3b3-oshpark.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jedwardo-pb__hive-sensor-hardware/pcb/hive-sensor-pcb-v3b3-oshpark.kicad_pcb",
+      "repo": "jedwardo-pb/hive-sensor-hardware",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jedwardo-pb/hive-sensor-hardware"
+    },
+    {
+      "id": "out__v24_netplace__boards__wayri__SPIKE__examples__public_benchmarks__opensource_usb_pd_buck_pcb__usb_pd_buck.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/wayri__SPIKE/examples/public_benchmarks/opensource_usb_pd_buck_pcb/usb_pd_buck.kicad_pcb",
+      "repo": "wayri/SPIKE",
+      "license": "Apache-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wayri/SPIKE"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__metal-case-front-panel__metal-case-front-panel.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-front-panel/metal-case-front-panel.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__emi_magloop__magloop_coupler__magloop_coupler.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__emi_magloop/magloop_coupler/magloop_coupler.kicad_pcb",
+      "repo": "charlieh0tel/emi_magloop",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/emi_magloop"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__metal-case-back-panel__metal-case-back-panel.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-back-panel/metal-case-back-panel.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__manufacturing__C01__C01-DFM-ONLY.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/manufacturing/C01/C01-DFM-ONLY.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "refs__M17-Project__LinHT-hw__side-pcb__side-pcb.kicad_pcb",
+      "pcb": "refs/M17-Project__LinHT-hw/side-pcb/side-pcb.kicad_pcb",
+      "repo": "M17-Project/LinHT-hw",
+      "license": "CC-BY-NC-SA-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/M17-Project/LinHT-hw"
+    },
+    {
+      "id": "out__v24_netplace__boards__admin-2026__kicad_ems_plugin_pub__boards__patch_array_1x4.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/admin-2026__kicad_ems_plugin_pub/boards/patch_array_1x4.kicad_pcb",
+      "repo": "admin-2026/kicad_ems_plugin_pub",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/admin-2026/kicad_ems_plugin_pub"
+    },
+    {
+      "id": "out__v24_netplace__boards__etere-ai__etere-diy__hardware__knob__pcb__etere-knob.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/knob/pcb/etere-knob.kicad_pcb",
+      "repo": "etere-ai/etere-diy",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/etere-ai/etere-diy"
+    },
+    {
+      "id": "out__v24_netplace__boards__Evans-Kwashie__UART-2-RS-485-PCB__RS 485.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Evans-Kwashie__UART-2-RS-485-PCB/RS 485.kicad_pcb",
+      "repo": "Evans-Kwashie/UART-2-RS-485-PCB",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Evans-Kwashie/UART-2-RS-485-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__SATABAL01__hw__sch_pcb__SATABAL01.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__SATABAL01/hw/sch_pcb/SATABAL01.kicad_pcb",
+      "repo": "mlab-modules/SATABAL01",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/SATABAL01"
+    },
+    {
+      "id": "out__v24_netplace__boards__Blaze-Pascal__EKA-PiF-MIFA__KiCad__AntTest.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Blaze-Pascal__EKA-PiF-MIFA/KiCad/AntTest.kicad_pcb",
+      "repo": "Blaze-Pascal/EKA-PiF-MIFA",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Blaze-Pascal/EKA-PiF-MIFA"
+    },
+    {
+      "id": "out__v24_netplace__boards__etere-ai__etere-diy__hardware__dial__pcb__etere-dial.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/etere-ai__etere-diy/hardware/dial/pcb/etere-dial.kicad_pcb",
+      "repo": "etere-ai/etere-diy",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/etere-ai/etere-diy"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__haptic-dial__encoder__Encoder.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/encoder/Encoder.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_amp_bodge_board__proto_amp_bodge_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_amp_bodge_board/proto_amp_bodge_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__ddf_array__ddf_big_array_antterm__ddf_big_array_antterm.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__ddf_array/ddf_big_array_antterm/ddf_big_array_antterm.kicad_pcb",
+      "repo": "charlieh0tel/ddf_array",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/ddf_array"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__witness__R4-Witness-HOLD.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/witness/R4-Witness-HOLD.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__galopago__dil-breakout-pcb__sa818__SA818_BREAKOUT.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/galopago__dil-breakout-pcb/sa818/SA818_BREAKOUT.kicad_pcb",
+      "repo": "galopago/dil-breakout-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/galopago/dil-breakout-pcb"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_tracking_comparator_board__proto_tracking_comparator_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_tracking_comparator_board/proto_tracking_comparator_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__ecc83__ecc83-pp.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/ecc83/ecc83-pp.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__ecc83__ecc83-pp_v2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/ecc83/ecc83-pp_v2.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__borisnimcevic__embroidery-nfc__hardware__embroidery-nfc.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/borisnimcevic__embroidery-nfc/hardware/embroidery-nfc.kicad_pcb",
+      "repo": "borisnimcevic/embroidery-nfc",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/borisnimcevic/embroidery-nfc"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e5-block__pcb-e5-block.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e5-block/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__handover__H1__v2__ecad__pcb-e5-block__pcb-e5-block.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/handover/H1/v2/ecad/pcb-e5-block/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e5-revA-E5__pcb-e5-block.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e5-revA-E5/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e5-block__pcb-e5-block.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e5-block/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__handover__H1__v2__ecad__pcb-e5-block__pcb-e5-block.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/handover/H1/v2/ecad/pcb-e5-block/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e5-revA-E5__pcb-e5-block.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e5-revA-E5/pcb-e5-block.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300FULL__03-Head__PA300FULL_Head.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/03-Head/PA300FULL_Head.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-rp2350__hardware__PA300-Logic.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-rp2350/hardware/PA300-Logic.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_data_slicer_board__proto_data_slicer_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_data_slicer_board/proto_data_slicer_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__Viniciusom13__esp32-weather-station-pcb__Estacao_ControleIrrigacao.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Viniciusom13__esp32-weather-station-pcb/Estacao_ControleIrrigacao.kicad_pcb",
+      "repo": "Viniciusom13/esp32-weather-station-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Viniciusom13/esp32-weather-station-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__thomaslr__MultiBand6-ESP32-AtomicBeacon__pcb__hole-through__MultiBand6_Beacon_THT.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/hole-through/MultiBand6_Beacon_THT.kicad_pcb",
+      "repo": "thomaslr/MultiBand6-ESP32-AtomicBeacon",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/thomaslr/MultiBand6-ESP32-AtomicBeacon"
+    },
+    {
+      "id": "out__v24_netplace__boards__thomaslr__MultiBand6-ESP32-AtomicBeacon__pcb__smd__MultiBand6_Beacon.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/thomaslr__MultiBand6-ESP32-AtomicBeacon/pcb/smd/MultiBand6_Beacon.kicad_pcb",
+      "repo": "thomaslr/MultiBand6-ESP32-AtomicBeacon",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/thomaslr/MultiBand6-ESP32-AtomicBeacon"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4R__PlasmaBridge_R4R.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4R/PlasmaBridge_R4R.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4M__fit__R4M-Fit-Only-HOLD.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4M/fit/R4M-Fit-Only-HOLD.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4Q__fit__R4Q-Fit-Only-HOLD.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4Q/fit/R4Q-Fit-Only-HOLD.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e-revA-E1__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e-revA-E1/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-e-revA-E1__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e-revA-E1/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__sonde xilinx__sonde xilinx.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/sonde xilinx/sonde xilinx.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__Prateek-elec__elrs-receiver-pcb__hardware__kicad__elrs_receiver.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Prateek-elec__elrs-receiver-pcb/hardware/kicad/elrs_receiver.kicad_pcb",
+      "repo": "Prateek-elec/elrs-receiver-pcb",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Prateek-elec/elrs-receiver-pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__MelexinVN__bs_kombo_bs__pcb__bs_button_v.1.0__bs_button.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/MelexinVN__bs_kombo_bs/pcb/bs_button_v.1.0/bs_button.kicad_pcb",
+      "repo": "MelexinVN/bs_kombo_bs",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/MelexinVN/bs_kombo_bs"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ads_bee_mcu_board__proto_ads_bee_mcu_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ads_bee_mcu_board/proto_ads_bee_mcu_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__MelexinVN__bs_kombo_bs__pcb__bs_base_v.1.0__bs_base.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/MelexinVN__bs_kombo_bs/pcb/bs_base_v.1.0/bs_base.kicad_pcb",
+      "repo": "MelexinVN/bs_kombo_bs",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/MelexinVN/bs_kombo_bs"
+    },
+    {
+      "id": "out__v24_netplace__boards__wodowiesel__SW-Meter__pcb__swmeter.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/wodowiesel__SW-Meter/pcb/swmeter.kicad_pcb",
+      "repo": "wodowiesel/SW-Meter",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wodowiesel/SW-Meter"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__coil-tile__kicad__CoilTile.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/coil-tile/kicad/CoilTile.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__ddf_array__ddf_big_array_antsw__ddf_big_array_antsw.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__ddf_array/ddf_big_array_antsw/ddf_big_array_antsw.kicad_pcb",
+      "repo": "charlieh0tel/ddf_array",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/ddf_array"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__planar-flyback-5w__kicad__PS-FLYBACK-5W.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-flyback-5w/kicad/PS-FLYBACK-5W.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-2g4__hardware__kicad__zd-2g4.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-2g4/hardware/kicad/zd-2g4.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zl-link__hardware__kicad__zl_link.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zl-link/hardware/kicad/zl_link.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__panel_saw_eval_board__panel_saw_eval_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/panel_saw_eval_board/panel_saw_eval_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__srjofficial__satellite-model__hardware__kicad__satellite.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/srjofficial__satellite-model/hardware/kicad/satellite.kicad_pcb",
+      "repo": "srjofficial/satellite-model",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/srjofficial/satellite-model"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__BP02__hw__sch_pcb__BP02.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__BP02/hw/sch_pcb/BP02.kicad_pcb",
+      "repo": "mlab-modules/BP02",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/BP02"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__emi_magloop__magloop_preamp__magloop_preamp.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__emi_magloop/magloop_preamp/magloop_preamp.kicad_pcb",
+      "repo": "charlieh0tel/emi_magloop",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/emi_magloop"
+    },
+    {
+      "id": "out__v24_netplace__boards__nizarmojab-eng__ESP32-S3-IoT-Board__hardware__Raiden S0-1.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/nizarmojab-eng__ESP32-S3-IoT-Board/hardware/Raiden S0-1.kicad_pcb",
+      "repo": "nizarmojab-eng/ESP32-S3-IoT-Board",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/nizarmojab-eng/ESP32-S3-IoT-Board"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__haptic-dial__stator__Stator.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial/stator/Stator.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__zmuhammad07__Walky_Talky__Hardware__WalkieTalkie.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/zmuhammad07__Walky_Talky/Hardware/WalkieTalkie.kicad_pcb",
+      "repo": "zmuhammad07/Walky_Talky",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/zmuhammad07/Walky_Talky"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__vendor__aioc__k1-aioc.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/vendor/aioc/k1-aioc.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__vendor__aioc__k1-aioc.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/vendor/aioc/k1-aioc.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__gaitlite-w1-daily-wearable__pcb_driver__gaitlite_bms_6s_4l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_bms_6s_4l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__Vira5413__Kinetic_Switch_Pcb__Power_Switch.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/Vira5413__Kinetic_Switch_Pcb/Power_Switch.kicad_pcb",
+      "repo": "Vira5413/Kinetic_Switch_Pcb",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/Vira5413/Kinetic_Switch_Pcb"
+    },
+    {
+      "id": "out__v24_netplace__boards__officialayush5839-arch__Wilo-Receiver-PCB__wilo_receiver.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/officialayush5839-arch__Wilo-Receiver-PCB/wilo_receiver.kicad_pcb",
+      "repo": "officialayush5839-arch/Wilo-Receiver-PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/officialayush5839-arch/Wilo-Receiver-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_crutch_ui_2l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_crutch_ui_2l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__field-buck-crossover__kicad__Crossover.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck-crossover/kicad/Crossover.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__haptic-dial-planar__stator__Stator.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/haptic-dial-planar/stator/Stator.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-p-pack-p2__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-p-pack-p2/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-p-pack__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-p-pack/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P1__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P1/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P2__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P2/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P3__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P3/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P4__pcb-p-pack.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P4/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-p-pack-p2__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-p-pack-p2/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-p-pack__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-p-pack/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P1__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P1/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P2__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P2/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P3__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P3/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-p-revA-P4__pcb-p-pack.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-p-revA-P4/pcb-p-pack.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__planar-plasma-300w__design__PA300__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-plasma-300w/design/PA300/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__pic_programmer__pic_programmer.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/pic_programmer/pic_programmer.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-b3__design__PA300__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-b3/design/PA300/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq__rig-iq.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "refs__rigplane__rig-iq__kicad__rig-iq__rig-iq.kicad_pcb",
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq/rig-iq.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__complex_hierarchy__complex_hierarchy.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/complex_hierarchy/complex_hierarchy.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__gaitlite-w1-daily-wearable__pcb_driver__gaitlite_4l_kelvin.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_kelvin.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__royalblue54L_feather__RoyalBlue54L-Feather.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/royalblue54L_feather/RoyalBlue54L-Feather.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__ConnorRigby__underglow2__underglow2-remote__hardware__underglow2-remote.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/ConnorRigby__underglow2/underglow2-remote/hardware/underglow2-remote.kicad_pcb",
+      "repo": "ConnorRigby/underglow2",
+      "license": "Apache-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/ConnorRigby/underglow2"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__lite__hardware__kicad__zerodeck-lite.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/lite/hardware/kicad/zerodeck-lite.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__KiCAD__kv4p-ht__kv4p-ht.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/KiCAD/kv4p-ht/kv4p-ht.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__sergimarsol__CAN-Bus-Car-Lights-PCB__Car_lights.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/sergimarsol__CAN-Bus-Car-Lights-PCB/Car_lights.kicad_pcb",
+      "repo": "sergimarsol/CAN-Bus-Car-Lights-PCB",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/sergimarsol/CAN-Bus-Car-Lights-PCB"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__rpi_hats__rpi_sa8x8hat__rpi_sa8x8hat.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_sa8x8hat/rpi_sa8x8hat.kicad_pcb",
+      "repo": "charlieh0tel/rpi_hats",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/rpi_hats"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__field-buck__kicad__FieldBuck.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/field-buck/kicad/FieldBuck.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-guard__hardware__PA300_Guard.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-guard/hardware/PA300_Guard.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D6__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D6/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D6__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D6/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__planar-gan-60w__kicad__PS-GAN-60W.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/planar-gan-60w/kicad/PS-GAN-60W.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__sourabh-devrukhkar__iot-esp32-hw__ESP32_IOT__ESP32_IOT.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/sourabh-devrukhkar__iot-esp32-hw/ESP32_IOT/ESP32_IOT.kicad_pcb",
+      "repo": "sourabh-devrukhkar/iot-esp32-hw",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/sourabh-devrukhkar/iot-esp32-hw"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ads_bee_detector_board__proto_ads_bee_detector_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ads_bee_detector_board/proto_ads_bee_detector_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__stickhub__StickHub.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/stickhub/StickHub.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D7__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D7/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D7__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D7/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E4__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E4/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E4__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E4/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300FULL__02-Guard__PA300FULL_Guard.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-Guard/PA300FULL_Guard.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__v2.0e__kv4p-ht__kv4p-ht.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.0e/kv4p-ht/kv4p-ht.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D5__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D5/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D5__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D5/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ufl_pi_board__proto_ufl_pi_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ufl_pi_board/proto_ufl_pi_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__v2.1-metal-case__kv4p-ht__kv4p-ht-metal-case.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/kv4p-ht/kv4p-ht-metal-case.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__bobberdolle1__SkySweep32__hardware__rev_c__skysweep32_rev_c.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/bobberdolle1__SkySweep32/hardware/rev_c/skysweep32_rev_c.kicad_pcb",
+      "repo": "bobberdolle1/SkySweep32",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/bobberdolle1/SkySweep32"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300FULL__02-GuardMonitor__PA300FULL_GuardMonitor.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/02-GuardMonitor/PA300FULL_GuardMonitor.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__cm5_minima__CM5_MINIMA_3.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/cm5_minima/CM5_MINIMA_3.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C6__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C6/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C6__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C6/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c1__hardware__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c1/hardware/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c2__hardware__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c2/hardware/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zl-node__hardware__kicad__zl-node.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zl-node/hardware/kicad/zl-node.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C5__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C5/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-revA-C4__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-revA-C4/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C5__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C5/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-c-revA-C4__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-revA-C4/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zl-tap__hardware__kicad__zltap.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zl-tap/hardware/kicad/zltap.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c3__hardware__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3/hardware/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-c3-dfm3__hardware__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-c3-dfm3/hardware/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-a-revA-A18__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-a-revA-A18/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-a-revA-A18__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-a-revA-A18/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__pa300-dfm4__hardware__PA300.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/pa300-dfm4/hardware/PA300.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__wayri__SPIKE__app__public__demo__ebrake1.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/wayri__SPIKE/app/public/demo/ebrake1.kicad_pcb",
+      "repo": "wayri/SPIKE",
+      "license": "Apache-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wayri/SPIKE"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300FULL__01-Main__PA300FULL.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300FULL/01-Main/PA300FULL.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_joint_ring_6l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_joint_ring_6l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__wayri__SPIKE__examples__esp32__source__iot-esp-eth-ind.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/wayri__SPIKE/examples/esp32/source/iot-esp-eth-ind.kicad_pcb",
+      "repo": "wayri/SPIKE",
+      "license": "Apache-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/wayri/SPIKE"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-bus__hardware__kicad__zd-bus.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-bus/hardware/kicad/zd-bus.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_bms_charger_4l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_bms_charger_4l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__kit-dev-coldfire-xilinx_5213__kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/kit-dev-coldfire-xilinx_5213/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-b-revA-B11__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-b-revA-B11/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__superseded__meshsat-pcb-b-revA-B11__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-b-revA-B11/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B12__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B12/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B12__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B12/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-AC120__PlasmaBridge_AC120.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-AC120/PlasmaBridge_AC120.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "refs__new_sources__kv4p_ht__pcb__KiCAD__kv4p-ht-PANEL__kv4p-ht-PANEL.kicad_pcb",
+      "pcb": "refs/new_sources/kv4p_ht/pcb/KiCAD/kv4p-ht-PANEL/kv4p-ht-PANEL.kicad_pcb",
+      "repo": "VanceVagell/kv4p-ht",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/VanceVagell/kv4p-ht"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__heavy-48v-gait-assist__pcb_eda__titanstride_h48_bms_4l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_bms_4l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__heavy-48v-gait-assist__pcb_eda__titanstride_h48_joint_6l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_joint_6l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__video__video.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/video/video.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock-e7__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock-e7/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock-e7__routed__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock-e7/routed/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E6__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E6/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E7__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E7/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E9__pcb-e1-dock.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E9/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock-e7__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock-e7/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock-e7__routed__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock-e7/routed/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-e1-dock__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e1-dock/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E6__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E6/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E7__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E7/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-e-revA-E9__pcb-e1-dock.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-e-revA-E9/pcb-e1-dock.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C17__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C17/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C7__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C7/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C17__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C17/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C7__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C7/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display-c8__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display-c8/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display-c8__routed__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display-c8/routed/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C24__pcb-c-display.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C24/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display-c8__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display-c8/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-c-display-c8__routed__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-display-c8/routed/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-c-revA-C24__pcb-c-display.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-c-revA-C24/pcb-c-display.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__marchello859__DevDeck__modules__zd-lab__hardware__kicad__zd-lab.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/marchello859__DevDeck/modules/zd-lab/hardware/kicad/zd-lab.kicad_pcb",
+      "repo": "marchello859/DevDeck",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/marchello859/DevDeck"
+    },
+    {
+      "id": "out__v24_netplace__boards__grigoredy-gif__qfh-weather-satellite-station-__pcb__qfh_receiver.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb/qfh_receiver.kicad_pcb",
+      "repo": "grigoredy-gif/qfh-weather-satellite-station-",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/grigoredy-gif/qfh-weather-satellite-station-"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__openair-max__One-Air-Max.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/openair-max/One-Air-Max.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-d-aprs-d9__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-d-aprs-d9/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-d-aprs__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-d-aprs/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D10__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D10/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D11__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D11/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D8__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D8/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D9__pcb-d-aprs.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D9/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-d-aprs-d9__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-d-aprs-d9/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-d-aprs__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-d-aprs/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D10__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D10/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D11__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D11/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D8__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D8/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-d-revA-D9__pcb-d-aprs.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-d-revA-D9/pcb-d-aprs.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A20__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A20/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A21__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A21/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A20__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A20/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A21__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A21/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__ConnorRigby__underglow2__hardware__underglow2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/ConnorRigby__underglow2/hardware/underglow2.kicad_pcb",
+      "repo": "ConnorRigby/underglow2",
+      "license": "Apache-2.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/ConnorRigby/underglow2"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__panel_proto_data_slicer_board__panel_proto_data_slicer_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/panel_proto_data_slicer_board/panel_proto_data_slicer_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__proto_ufl_match_board__proto_ufl_match_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/proto_ufl_match_board/proto_ufl_match_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B13__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B13/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B13__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B13/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__mlab-modules__QFHMIX01__hw__sch_pcb__QFHMIX01E.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/mlab-modules__QFHMIX01/hw/sch_pcb/QFHMIX01E.kicad_pcb",
+      "repo": "mlab-modules/QFHMIX01",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/mlab-modules/QFHMIX01"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__exo-12dof-sci-rehab__hardware__eda_kicad_pro__gait_exo_pelvic_hub_8l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/exo-12dof-sci-rehab/hardware/eda_kicad_pro/gait_exo_pelvic_hub_8l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-b-compute__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-b-compute/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B14__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B14/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B15__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B15/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-b-compute__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-b-compute/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B14__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B14/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-b-revA-B15__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-b-revA-B15/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__heavy-48v-gait-assist__pcb_eda__titanstride_h48_hub_8l.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/heavy-48v-gait-assist/pcb_eda/titanstride_h48_hub_8l.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "refs__M17-Project__LinHT-hw__linht-hw.kicad_pcb",
+      "pcb": "refs/M17-Project__LinHT-hw/linht-hw.kicad_pcb",
+      "repo": "M17-Project/LinHT-hw",
+      "license": "CC-BY-NC-SA-4.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/M17-Project/LinHT-hw"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE__PA300ONE.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE/PA300ONE.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__grigoredy-gif__qfh-weather-satellite-station-__pcb_v2__rx2_receiver.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/grigoredy-gif__qfh-weather-satellite-station-/pcb_v2/rx2_receiver.kicad_pcb",
+      "repo": "grigoredy-gif/qfh-weather-satellite-station-",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/grigoredy-gif/qfh-weather-satellite-station-"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A19__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A19/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq-rev07__rig-iq-rev07.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A19__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A19/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__rigplane__rig-iq__kicad__rig-iq-rev07__rig-iq-rev07.kicad_pcb",
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-rev07/rig-iq-rev07.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "out__v24_netplace__boards__JAICHANGPARK__gait-robotics-skills__samples__gaitlite-w1-daily-wearable__pcb_driver__gaitlite_4l_mainboard.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/JAICHANGPARK__gait-robotics-skills/samples/gaitlite-w1-daily-wearable/pcb_driver/gaitlite_4l_mainboard.kicad_pcb",
+      "repo": "JAICHANGPARK/gait-robotics-skills",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/JAICHANGPARK/gait-robotics-skills"
+    },
+    {
+      "id": "out__v24_netplace__boards__KiCad__kicad-source-mirror__demos__tiny_tapeout__tinytapeout-demo.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/tiny_tapeout/tinytapeout-demo.kicad_pcb",
+      "repo": "KiCad/kicad-source-mirror",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/KiCad/kicad-source-mirror"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S1__PA300ONE_S1.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S1/PA300ONE_S1.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S2__PA300ONE_S2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S2/PA300ONE_S2.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__rigplane__rig-iq__kicad__rig-iq-lite__rig-iq-lite.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "refs__new_sources__adsbee__kicad__prototyping__panel_proto_tracking_comparator_board__panel_proto_tracking_comparator_board.kicad_pcb",
+      "pcb": "refs/new_sources/adsbee/kicad/prototyping/panel_proto_tracking_comparator_board/panel_proto_tracking_comparator_board.kicad_pcb",
+      "repo": "PantsForBirds/adsbee",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/PantsForBirds/adsbee"
+    },
+    {
+      "id": "refs__rigplane__rig-iq__kicad__rig-iq-lite__rig-iq-lite.kicad_pcb",
+      "pcb": "refs/rigplane__rig-iq/kicad/rig-iq-lite/rig-iq-lite.kicad_pcb",
+      "repo": "rigplane/rig-iq",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/rigplane/rig-iq"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R5__PlasmaBridge_R5.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R5/PlasmaBridge_R5.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S3__PA300ONE_S3.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S3/PA300ONE_S3.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S4__PA300ONE_S4.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S4/PA300ONE_S4.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__charlieh0tel__ddf_array__ddf_big_array_panel__ddf_big_array_panel.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/charlieh0tel__ddf_array/ddf_big_array_panel/ddf_big_array_panel.kicad_pcb",
+      "repo": "charlieh0tel/ddf_array",
+      "license": "BSD-3-Clause",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/charlieh0tel/ddf_array"
+    },
+    {
+      "id": "out__v24_netplace__boards__MR-DOS__MWGEN-G1__MWGEN-G1.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/MR-DOS__MWGEN-G1/MWGEN-G1.kicad_pcb",
+      "repo": "MR-DOS/MWGEN-G1",
+      "license": "GPL-3.0",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/MR-DOS/MWGEN-G1"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S5__PA300ONE_S5.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S5/PA300ONE_S5.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S6__PA300ONE_S6.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S6/PA300ONE_S6.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PA300ONE-S7J__PA300ONE_S7J.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PA300ONE-S7J/PA300ONE_S7J.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R1__PlasmaBridge_R1.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R1/PlasmaBridge_R1.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R2__PlasmaBridge_R2.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R2/PlasmaBridge_R2.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R3__PlasmaBridge_R3.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R3/PlasmaBridge_R3.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__PlasmaBridge_R4.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/PlasmaBridge_R4.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4G__PlasmaBridge_R4G.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4G/PlasmaBridge_R4G.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4S__PlasmaBridge_R4S.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4S/PlasmaBridge_R4S.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-a-power/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A22__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A22/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-a-power/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A22__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A22/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__jonahsaunders__planar-studio__examples__PlasmaBridge-R4__R4D__PlasmaBridge_R4D.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/PlasmaBridge-R4/R4D/PlasmaBridge_R4D.kicad_pcb",
+      "repo": "jonahsaunders/planar-studio",
+      "license": "MIT",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/jonahsaunders/planar-studio"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power-a23__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-a-power-a23/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A24__pcb-a-power.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A24/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-a-power-a23__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-a-power-a23/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__boards__meshsat-pcb-a-revA-A24__pcb-a-power.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/meshsat-pcb-a-revA-A24/pcb-a-power.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__release__revA__order__superseded__meshsat-pcb-b-revA-B16-quote__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/order/superseded/meshsat-pcb-b-revA-B16-quote/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__release__revA__order__superseded__meshsat-pcb-b-revA-B16-quote__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/order/superseded/meshsat-pcb-b-revA-B16-quote/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "out__v24_netplace__boards__meshsat__meshsat-fieldkit__v2__ecad__pcb-b-compute-b19__pcb-b-compute.kicad_pcb",
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-b-compute-b19/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN-OHL",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    },
+    {
+      "id": "refs__meshsat__meshsat-fieldkit__v2__ecad__pcb-b-compute-b19__pcb-b-compute.kicad_pcb",
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-b-compute-b19/pcb-b-compute.kicad_pcb",
+      "repo": "meshsat/meshsat-fieldkit",
+      "license": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "publish_board_and_full_graph": true,
+      "url": "https://github.com/meshsat/meshsat-fieldkit"
+    }
+  ],
+  "note": "Original board files are not uploaded. Full graphs of boards whose licence does not allow publishing are left out of the public upload."
+}
