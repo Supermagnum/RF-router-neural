@@ -1,0 +1,143 @@
+{
+  "n_written": 5363,
+  "n_source_boards": 32,
+  "n_no_source": 1374,
+  "totals": {
+    "kept_net": 2036692,
+    "null_before": 376802,
+    "no_connect": 372204,
+    "samples_no_parts": 1452,
+    "mechanical": 4598,
+    "samples_unplaced": 168,
+    "source_load_parser": 1
+  },
+  "examples": {
+    "lost": [],
+    "no_connect": [
+      {
+        "ref": "U4",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U4",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U4",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U4",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U4",
+        "pad": "13",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U3",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U3",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U3",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U3",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "J7",
+        "pad": "MP",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "J7",
+        "pad": "MP",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      },
+      {
+        "ref": "U7",
+        "pad": "",
+        "sample_id": "AnyLeaf_elrs-hardware__elrs_2g4__v21_anchor_0__07a287ac"
+      }
+    ],
+    "mechanical": [
+      {
+        "ref": "J12",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J12",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J2",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J2",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__01521a5b"
+      },
+      {
+        "ref": "J12",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1"
+      },
+      {
+        "ref": "J12",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1"
+      },
+      {
+        "ref": "J14",
+        "pad": "",
+        "sample_id": "M17-Project_LinHT-hw__uhf_fe__v21_anchor_0__016d9db1"
+      }
+    ],
+    "unmatched": []
+  },
+  "explanation": "Sample pads with net null were compared with the source board by reference and pad number. A source pad with a real net is a lost net and is restored. A source pad with an empty or unconnected net stays null and is marked no_connect. NPTH or mechanical pads stay null and are marked mechanical. Pads that cannot be matched stay null with unmatched."
+}

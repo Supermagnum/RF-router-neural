@@ -68,17 +68,45 @@ DS11_EXTRA_KEYS = [
 FIXED_FEATURE_KEYS = FEATURE_KEYS + DS11_EXTRA_KEYS
 
 
-def _num(v) -> float:
+def _num(v):
+    """Return a float, or None when the value is missing.
+
+    A real 0.0 stays 0.0. None is never turned into 0.0.
+    Non-numeric values are treated as missing.
+    """
     if v is None:
-        return 0.0
+        return None
     try:
         return float(v)
     except (TypeError, ValueError):
-        return 0.0
+        return None
 
 
-def feat_vec(feat: dict) -> list[float]:
+def is_missing(v) -> bool:
+    return _num(v) is None
+
+
+def missing_flags(feat: dict, keys: list[str] | None = None) -> dict:
+    """Per-feature missing flags. True means the stored value is missing."""
+    keys = list(keys or FEATURE_KEYS)
+    out = {}
+    for k in keys:
+        missing = k not in feat or feat.get(k) is None
+        out[f"{k}_missing"] = bool(missing)
+        if missing:
+            out[f"{k}_missing_reason"] = "missing_key" if k not in feat else "null_value"
+    return out
+
+
+def feat_vec(feat: dict) -> list:
+    """Geometry vector. Missing values stay None. A real 0.0 stays 0.0."""
     return [_num(feat.get(k)) for k in FEATURE_KEYS]
+
+
+def feat_vec_with_missing(feat: dict) -> tuple[list, list[float]]:
+    values = feat_vec(feat)
+    flags = [1.0 if v is None else 0.0 for v in values]
+    return values, flags
 
 
 def band_key(band: str) -> str:
@@ -143,11 +171,73 @@ def fixed_feat_vec(feat: dict, band: str, ideal_abs: dict) -> list[float]:
     return out
 
 
+def abs_s11_from_stage(stage: dict | None) -> float | None:
+    """|S11| from complex values when present, otherwise from S11_dB."""
+    if not stage:
+        return None
+    re = stage.get("S11_re")
+    im = stage.get("S11_im")
+    if re is not None and im is not None:
+        try:
+            return float((float(re) ** 2 + float(im) ** 2) ** 0.5)
+        except (TypeError, ValueError):
+            pass
+    s11_db = stage.get("S11_dB")
+    if s11_db is None:
+        return None
+    try:
+        return float(10.0 ** (float(s11_db) / 20.0))
+    except (TypeError, ValueError):
+        return None
+
+
+def swr_from_abs_s11(abs_s11: float | None) -> float | None:
+    """SWR = (1+|S11|)/(1-|S11|) when |S11| < 1. Otherwise undefined."""
+    if abs_s11 is None:
+        return None
+    if abs_s11 >= 1.0:
+        return None
+    return float((1.0 + abs_s11) / (1.0 - abs_s11))
+
+
 def s11_mesh_artefact(s11_db) -> bool:
-    """True when |S11| > 1, i.e. S11_dB > 0."""
+    """True when |S11| >= 1, i.e. S11_dB >= 0. Missing S11 is not an artefact."""
     if s11_db is None:
         return False
     try:
-        return float(s11_db) > 0.0
+        return float(s11_db) >= 0.0
     except (TypeError, ValueError):
         return False
+
+
+def band_s11_mask(stage: dict | None, band_name: str) -> dict:
+    """Mask only this band. Missing labels and |S11| >= 1 are masked with a reason."""
+    if stage is None or stage.get("S11_dB") is None or stage.get("S21_dB") is None:
+        reason = "missing_1296_label" if str(band_name) == "1296" else "missing_band_label"
+        return {
+            "masked": True,
+            "reason": reason,
+            "abs_S11": None,
+            "SWR": None,
+        }
+    abs_s11 = abs_s11_from_stage(stage)
+    if abs_s11 is None:
+        return {
+            "masked": True,
+            "reason": "missing_S11",
+            "abs_S11": None,
+            "SWR": None,
+        }
+    if abs_s11 >= 1.0:
+        return {
+            "masked": True,
+            "reason": "abs_S11_ge_1",
+            "abs_S11": abs_s11,
+            "SWR": None,
+        }
+    return {
+        "masked": False,
+        "reason": None,
+        "abs_S11": abs_s11,
+        "SWR": swr_from_abs_s11(abs_s11),
+    }

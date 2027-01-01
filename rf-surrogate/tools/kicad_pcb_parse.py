@@ -872,11 +872,24 @@ def attach_pcbnew_geometry(board_rec: dict[str, Any], path: Path) -> dict[str, A
     board = pcbnew.LoadBoard(str(path))
     if board is None:
         return board_rec
-    by_fp = {fp.GetReference(): fp for fp in board.GetFootprints()}
+    unused_fps = list(board.GetFootprints())
     for part in board_rec.get("parts") or []:
-        fp = by_fp.get(part.get("reference") or "")
-        if fp is None:
+        ref = part.get("reference") or ""
+        px = float(part.get("x_mm") or 0.0)
+        py = float(part.get("y_mm") or 0.0)
+        best_i = None
+        best_d = 1e18
+        for i, cand in enumerate(unused_fps):
+            if cand.GetReference() != ref:
+                continue
+            pos = cand.GetPosition()
+            d = (pos.x / 1e6 - px) ** 2 + (pos.y / 1e6 - py) ** 2
+            if d < best_d:
+                best_d = d
+                best_i = i
+        if best_i is None:
             continue
+        fp = unused_fps.pop(best_i)
         kpads = list(fp.Pads())
         pads = part.get("pads") or []
         if len(kpads) == len(pads):
@@ -918,7 +931,7 @@ def attach_pcbnew_geometry(board_rec: dict[str, Any], path: Path) -> dict[str, A
             pad["lx_mm"] = lx
             pad["ly_mm"] = ly
             try:
-                pad["net_name"] = kp.GetNetname() or pad.get("net_name") or ""
+                pad["net_name"] = kp.GetNetname() or ""
             except Exception:
                 pass
         layer = pcbnew.B_CrtYd if fp.IsFlipped() else pcbnew.F_CrtYd

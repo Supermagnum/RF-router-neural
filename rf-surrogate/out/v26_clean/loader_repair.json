@@ -1,0 +1,204 @@
+{
+  "n_fail_before": 21,
+  "n_repaired": 2,
+  "n_fail_after": 19,
+  "fail_before": [
+    {
+      "pcb": "out/v24_netplace/boards/frankie-eight-days__mochiRadio/CoinCellSensor.kicad_pcb",
+      "reason": "outline_area_0.000"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/movray__antennas/dipole-868/dipole-868.kicad_pcb",
+      "reason": "nets_2"
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/movray__antennas/moxon-868/moxon-868.kicad_pcb",
+      "reason": "nets_2"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/panel/4ch Mixer Faceplate.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/RxCircuitTransPCB/PCBTransceiverRxCirc.kicad_pcb",
+      "reason": "outline_area_11.523"
+    },
+    {
+      "pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/microwave/microwave.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/inductor-coupons/inductor-coupons.kicad_pcb",
+      "reason": "nets_2"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_hat_smt_bot/rpi_hat_template_hat_smt_bot.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_uhat_smt_bot/rpi_hat_template_uhat_smt_bot.kicad_pcb",
+      "reason": "nets_0"
+    },
+    {
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-front-panel/metal-case-front-panel.kicad_pcb",
+      "reason": "nets_1"
+    },
+    {
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-back-panel/metal-case-back-panel.kicad_pcb",
+      "reason": "nets_1"
+    },
+    {
+      "pcb": "out/v24_netplace/boards/admin-2026__kicad_ems_plugin_pub/boards/patch_array_1x4.kicad_pcb",
+      "reason": "nets_0"
+    }
+  ],
+  "repaired": [
+    {
+      "pcb": "out/v24_netplace/boards/frankie-eight-days__mochiRadio/CoinCellSensor.kicad_pcb",
+      "before": "outline_area_0.000",
+      "repairs": [
+        "outline_from_footprint_bbox"
+      ]
+    },
+    {
+      "pcb": "out/v24_netplace/boards/PRIETOsara__TelecomTransceiverPCBDesign/RxCircuitTransPCB/PCBTransceiverRxCirc.kicad_pcb",
+      "before": "outline_area_11.523",
+      "repairs": [
+        "outline_area_from_bbox"
+      ]
+    }
+  ],
+  "fail_after": [
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/movray__antennas/dipole-868/dipole-868.kicad_pcb",
+      "reason": "nets_2",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-e2-rfjunction/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-e2-revA-E3/pcb-e2-rfjunction.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/movray__antennas/moxon-868/moxon-868.kicad_pcb",
+      "reason": "nets_2",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/Schenktronics__ST04-quad-mixer/hardware/panel/4ch Mixer Faceplate.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/mangobanaani__cirradio/hardware/cirradio-devboard/cirradio-devboard.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/KiCad__kicad-source-mirror/demos/microwave/microwave.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/jonahsaunders__planar-studio/examples/inductor-coupons/inductor-coupons.kicad_pcb",
+      "reason": "nets_2",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/ecad/pcb-c-ring/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/meshsat__meshsat-fieldkit/v2/release/revA/boards/superseded/meshsat-pcb-c-ring-revA-R1/pcb-c-ring.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_hat_smt_bot/rpi_hat_template_hat_smt_bot.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/charlieh0tel__rpi_hats/rpi_hat_templates/rpi_hat_template_uhat_smt_bot/rpi_hat_template_uhat_smt_bot.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-front-panel/metal-case-front-panel.kicad_pcb",
+      "reason": "nets_1",
+      "repairs": []
+    },
+    {
+      "pcb": "refs/new_sources/kv4p_ht/pcb/v2.1-metal-case/metal-case-back-panel/metal-case-back-panel.kicad_pcb",
+      "reason": "nets_1",
+      "repairs": []
+    },
+    {
+      "pcb": "out/v24_netplace/boards/admin-2026__kicad_ems_plugin_pub/boards/patch_array_1x4.kicad_pcb",
+      "reason": "nets_0",
+      "repairs": []
+    }
+  ]
+}

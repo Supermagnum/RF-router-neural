@@ -83,10 +83,11 @@ def load_graphs(manifest: dict, limit: int | None = None) -> list[dict]:
                 continue
             g = compact_graph(g)
             cache_p.write_text(json.dumps(g) + "\n")
-        outline = g.get("outline") or {}
-        if float(outline.get("area_mm2") or 0) < 20:
-            continue
-        if len(g.get("nets") or {}) < 3:
+        from v26_clean_load import graph_loader_status, repair_graph
+
+        g = repair_graph(g, pcb if pcb.exists() else None)
+        ok, _reason = graph_loader_status(g)
+        if not ok:
             continue
         g["_family"] = family_of(rec)
         g["_id"] = rec["id"]

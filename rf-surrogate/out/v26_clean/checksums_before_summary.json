@@ -1,0 +1,8 @@
+{
+  "n_samples": 74975,
+  "n_labels": 5285,
+  "n_manifests": 5,
+  "n_models": 215,
+  "n_graphs": 360,
+  "combined_sha256": "0ca8d83190174879c04c47ee2e6bb023d53b72ce6726f84188179e14123b34b0"
+}
